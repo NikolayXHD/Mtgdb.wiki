@@ -1,5 +1,5 @@
-Introduction
-------------
+Overview
+--------
 
 Mtgdb.Gui is a windows application to perform tasks related to MTG cards, decks and user collection.
 These include card search, deck and collection management.
