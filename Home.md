@@ -23,23 +23,31 @@ Downloading Images
 Press the red cloud button in top right corner of Mtgdb.Gui window.
 An update window will open where you will see buttons to download images.
 
+![Update window](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/update_window.jpg)
+
 To download images manually 
 * Open etc\Mtgdb.Gui.xml
-* Find the section <ImageLocations>
-* Read the comments above commented <Directory /> tags. There you will find a download link
+* Find the section `<ImageLocations>`
+* Read the comments above commented `<Directory />` tags. There you will find a download link
   and a brief description of images to be downloaded.
-* Uncomment the <Directory /> tags you want
-* Download images to the location specified in <Directory Path="..." />
+* Uncomment the `<Directory />` tags you want
+* Download images to the location specified in `<Directory Path="..." />`
 
-You can also setup <ImageLocations> <Directory /> tags to use your custom images.
+You can also setup `<ImageLocations> <Directory />` tags to use your custom images.
+
+![Edit configuration file](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/Mtgb.Gui.xml.jpg)
 
 How to use images from Mtgdb.Gui in Forge
 -----------------------------------------
 
 In cmd type and execute:
-  Mtgdb.Util.exe -forge
+
+    Mtgdb.Util.exe -forge
+
 or
-  Mtgdb.Util.exe -forge -set AKH
+
+    Mtgdb.Util.exe -forge -set AKH
+
 to replace images only specific set
 
 Forge is a very feature-rich application to play Magic The Gaghering
