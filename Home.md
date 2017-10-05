@@ -17,6 +17,8 @@ Running Mtgdb.Gui
 
 Run Mtgdb.Gui shortcut in the root of extracted .zip
 
+![shortcut](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/shortcut.jpg)
+
 Downloading Images
 ------------------
 
