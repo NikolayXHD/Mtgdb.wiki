@@ -1,7 +1,7 @@
-Search text keyboard shortcuts
+Search input keyboard shortcuts
 ------------------------------
 
-![search input](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/search_input.jpg)
+![search intellisense](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/search_intellisense.jpg)
 
 Show intellisense (a hint based on your input) `Ctrl`+`SPACE` or `Down`
 
