@@ -9,6 +9,8 @@ Deck editing
 Use deck area `main deck` / `sideboard` tabs to switch between main deck and sideboard a.k.a 
 side deck.
 
+![sideboard tab](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/sideboard.jpg)
+
 `Drag-n-drop` card to deck area (bottow area of the window) or use mouse buttons (`Right` and 
 `Middle`) to add/remove 1 card.
 
