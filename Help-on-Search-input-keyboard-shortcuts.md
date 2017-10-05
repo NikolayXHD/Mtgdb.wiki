@@ -1,6 +1,8 @@
 Search text keyboard shortcuts
 ------------------------------
 
+![search input](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/search_input.jpg)
+
 Show intellisense (a hint based on your input) `Ctrl`+`SPACE` or `Down`
 
 Select suggested value from intellisense `Up`/`Down` arrows to choose, `ENTER` to select
