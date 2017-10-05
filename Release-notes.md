@@ -1,3 +1,30 @@
+2.2.3
+-----
+
+Added online wiki reference to help menu
+
+2.2.2
+-----
+
+Fixed Basic Lands image mapping for sets
+- Amonkhet, all basic lands;
+- Duel Decks Divine vs Demonic, two swamps.
+XLHQ image numbers fore these sets do not match mtgjson.com numbers.
+
+2.2.1
+-----
+
+Fixed bug in Update window preventing downloading Artworks
+
+2.2.0
+-----
+
+Minor changes in picture rendering.
+
+Revised mapping XLHQ directories to Mtgjson.com set codes. Sets MMA, RQS, ITP, NMS, CST, CON, MD1 
+have different codes in XLHQ Mega arhive. Mtgdb.Gui images were updated correspondingly. You can 
+download updated small and zoom images from Update window.
+
 2.1.9
 -----
 
