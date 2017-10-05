@@ -41,6 +41,8 @@ actions like checking / unchecking Filter buttons, changing search text and so o
 Buttons in the window header right side
 ---------------------------------------
 
+![header buttons](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/header_buttons.jpg)
+
 `Open deck` from a file, `Save deck` to a file. Supported are deck formats of
 - Magarena https://www.slightlymagic.net/forum/viewforum.php?f=82
 - Forge https://www.slightlymagic.net/forum/viewforum.php?f=26
