@@ -23,3 +23,5 @@ query language used in Search text.
 
 By `Shift`+`Click`ing Search button you can instead NARROW DOWN search result. It is achiveved by 
 adding terms with `+` operator which is almost equivalent to `AND`
+
+![search button effect](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/search_button_result.jpg)
