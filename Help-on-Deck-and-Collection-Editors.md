@@ -36,6 +36,8 @@ Undo / redo buttons
 Are located at the top left of the window in the header. `Undo`, `Redo` apply to many end-user 
 actions like checking / unchecking Filter buttons, changing search text and so on.
 
+![undo](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/undo.jpg)
+
 Buttons in the window header right side
 ---------------------------------------
 
