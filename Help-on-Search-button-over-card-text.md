@@ -1,6 +1,8 @@
 When you hover a mouse over card text you can see a Search icon. It is in most cases followed by 
 Sort icon.
 
+![search button](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/search_button.jpg)
+
 Search button purpose
 ---------------------
 
