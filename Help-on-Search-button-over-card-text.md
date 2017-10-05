@@ -14,6 +14,8 @@ card's mana cost you will see something like
 added to your search string. As a result the search result will only show cards that have mana 
 cost `{3}{W}{W}`
 
+![search button effect](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/search_button_result.jpg)
+
 Clicking Search button several times
 ------------------------------------
 
@@ -23,5 +25,3 @@ query language used in Search text.
 
 By `Shift`+`Click`ing Search button you can instead NARROW DOWN search result. It is achiveved by 
 adding terms with `+` operator which is almost equivalent to `AND`
-
-![search button effect](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/search_button_result.jpg)
