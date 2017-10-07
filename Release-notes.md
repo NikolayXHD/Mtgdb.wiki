@@ -1,8 +1,8 @@
 2.2.4
 -----
 
-Changed transparency key on zoomed image to a color has no matching pixel in any current zoomed 
-image. Previous value was matching some pixels in Hours of Devastation set leading to pixel-size 
+Changed transparency key on zoomed image to a color that has no matching pixel in any current zoomed 
+image. Previous value was matching some pixels in Hours of Devastation set, leading to pixel-size 
 defects in zoom.
 
 2.2.3
