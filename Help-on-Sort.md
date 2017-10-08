@@ -1,7 +1,7 @@
 Sorting search result
 ---------------------
 
-![sort](https://github.com/NikolayXHD/Mtgdb/blob/master/doc/img/sort.jpg)
+![sort](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/sort.jpg)
 
 By default the cards are sorted in the same order they appear in data\AllSets-x.json file. You 
 can sort by most fields you see in search result. To make `sort` button visible move the mouse 
