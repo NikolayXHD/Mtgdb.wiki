@@ -1,9 +1,17 @@
+2.2.5
+-----
+
+Replaced plain-text help with locally stored help website which you can explore in your 
+web-browser. Help website is generated from `.txt` files using Markdown syntax.
+
+In case you need them you can find `.txt` help files in `\help` directory.
+
 2.2.4
 -----
 
-Changed transparency key on zoomed image to a color that has no matching pixel in any current zoomed 
-image. Previous value was matching some pixels in Hours of Devastation set, leading to pixel-size 
-defects in zoom.
+Changed transparency key on zoomed image to a color that has no matching pixel in any current 
+zoomed image. Previous value was matching some pixels in Hours of Devastation set, leading to 
+pixel-size defects in zoom.
 
 2.2.3
 -----
