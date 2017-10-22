@@ -30,3 +30,9 @@ Major features
 - **Filter by Legality** 
 - Possibility to either **show or hide card duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card.
 [![show duplicates](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/show_duplicate.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/show_duplicate.jpg?raw=true)
+
+- **Inplace sort buttons**
+[![sort](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/sort.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/sort.jpg?raw=true)
+
+- **Statistics charts.** Deck mana curve, deck / collection price breakdown, custom reports supported.
+[![mana curve](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true)
