@@ -47,8 +47,8 @@ to track which cards you own.
 | choose between AND / OR operators to combine filters | See [details](3.-Filter-buttons#combining-buttons-with-other-filters) | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg)    |
 | show or hide card duplicates in search result        | Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card. | [![show duplicates](../raw/master/output/help/img/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg) |
 
-### Inplace sort buttons
-See [details](5.-Sort).
+### Sort
+You can sort by most fields. Sort by multiple fields is suppportd. See [details](5.-Sort).
 
 [![sort](../raw/master/output/help/img/sort.jpg)](../raw/master/output/help/img/sort.jpg)
 
@@ -63,6 +63,7 @@ Minor features
 --------------
 
 | feature                                                                             | details                                                        | illustration |
+|-------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------|
 | Zoom                                                                                | see [details](6.-Zoom)                                         | [![zoom](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
 | Showing *card back* for flipped cards or *meld pair* / *melded* card for meld cards | see [details](6.-Zoom)                                         |              |
 | Undo/redo changes in deck, filters and so on                                        | Works even after closing the program and starting it again.    |              |
