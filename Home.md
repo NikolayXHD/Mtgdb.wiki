@@ -1,10 +1,20 @@
-Overview
---------
+[![Mtgdb.Gui user interface](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/Ixalan_small.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/Ixalan_small.jpg?raw=true)
 
 Mtgdb.Gui is a *Windows* application to search MTG cards, build decks and keep track of collection.
-
-[![Mtgdb.Gui user interface](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/Ixalan_small.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/Ixalan_small.jpg?raw=true)
 
 [Download link](http://goo.gl/LuC6ce)
 
 [Forum thread](http://goo.gl/VXv71n) to get support or sumbit your feedback
+
+Major features
+--------------
+
+- **Up-to date cards database** contains all MTG sets up to *Ixalan* and *Commander 2017*.
+- **Import collection from _Magic The Gathering Online_.** You can also Load and save *decks* in MTGO-compatible format.
+- **Drag-n-drop and copy-paste deck to _instantly import deck from websites_** and external applications.
+- **Built-in update capabilites.** Updating images, data and the program itself can be done from whithin `Update` window
+- **Card search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses _fuzzy text matching_. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
+
+[![search intellisense](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/search_intellisense.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/search_intellisense.jpg?raw=true)
+
+- **Deck editor**. Supported deck formats are [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26), [Magarena](http://www.slightlymagic.net/forum/viewforum.php?f=82), [XMage](https://www.slightlymagic.net/forum/viewforum.php?f=70) and [Magic The Gathering Online](https://github.com/NikolayXHD/Mtgdb/wiki/2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online). [Cockatrice](https://cockatrice.github.io/) supports the deck format used by Magarena. To enable compatibility with [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) I posted a patched version of it [here](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467). The patched version supports Forge deck format.
