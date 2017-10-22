@@ -14,7 +14,6 @@ Major features
 - **Drag-n-drop and copy-paste deck to _instantly import deck from websites_** and external applications.
 - **Built-in update capabilites.** Updating images, data and the program itself can be done from whithin `Update` window
 - **Card search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses _fuzzy text matching_. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
-
 [![search intellisense](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/search_intellisense.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/search_intellisense.jpg?raw=true)
 
 - **Deck editor**. Supported deck formats are 
