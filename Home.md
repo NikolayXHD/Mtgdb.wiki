@@ -10,13 +10,13 @@ Major features
 --------------
 
 - **Up-to date cards database** contains all MTG sets up to *Ixalan* and *Commander 2017*.
-- **Import collection from _Magic The Gathering Online_.** You can also Load and save *decks* in MTGO-compatible format.
-- **Drag-n-drop and copy-paste deck to _instantly import deck from websites_** and external applications.
+- **Import collection from _Magic The Gathering Online_.** You can also Load and save *decks* in MTGO-compatible format. See [details](2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online).
+- **Drag-n-drop and copy-paste deck to _instantly import deck from websites_** and external applications. See [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites).
 - **Built-in update capabilites.** Updating images, data and the program itself can be done from whithin `Update` window
-- **Card search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses _fuzzy text matching_. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
+- **Card search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses _fuzzy text matching_. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
 [![search intellisense](../blob/master/output/help/img/search_intellisense.jpg?raw=true)](../blob/master/output/help/img/search_intellisense.jpg?raw=true)
 
-- **Deck editor**. Supported deck formats are 
+- **Deck editor**. See [details](2.-Deck-and-Collection-Editor). Supported deck formats are 
   * [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26)
   * [Magarena](http://www.slightlymagic.net/forum/viewforum.php?f=82)
   * [XMage](https://www.slightlymagic.net/forum/viewforum.php?f=70)
@@ -24,17 +24,17 @@ Major features
   * [Cockatrice](https://cockatrice.github.io/) supports the deck format used by Magarena. 
   * To enable compatibility with [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) I posted a patched version of it [here](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467). The patched version supports Forge deck format.
 - **Collection editor** to track which cards you own.
-- One-click **filter buttons** let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on.
+- One-click **filter buttons** let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. See [details](3.-Filter-buttons).
 [![filter buttons](../blob/master/output/help/img/filter_buttons.jpg?raw=true)](../blob/master/output/help/img/filter_buttons.jpg?raw=true)
 
 - **Filter by Legality** 
 - Possibility to either **show or hide card duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card.
 [![show duplicates](../blob/master/output/help/img/show_duplicate.jpg?raw=true)](../blob/master/output/help/img/show_duplicate.jpg?raw=true)
 
-- **Inplace sort buttons**
+- **Inplace sort buttons.** See [5.-Sort](details).
 [![sort](../blob/master/output/help/img/sort.jpg?raw=true)](../blob/master/output/help/img/sort.jpg?raw=true)
 
-- **Statistics charts.** Deck mana curve, deck / collection price breakdown, custom reports supported.
+- **Statistics charts.** See [details](6.-Statistics-charts).
 [![mana curve](../blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true)](../blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true)
 
 Minor features
