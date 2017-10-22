@@ -31,7 +31,7 @@ Major features
 - Possibility to either **show or hide card duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card.
 [![show duplicates](../blob/master/output/help/img/show_duplicate.jpg?raw=true)](../blob/master/output/help/img/show_duplicate.jpg?raw=true)
 
-- **Inplace sort buttons.** See [5.-Sort](details).
+- **Inplace sort buttons.** See [details](5.-Sort).
 [![sort](../blob/master/output/help/img/sort.jpg?raw=true)](../blob/master/output/help/img/sort.jpg?raw=true)
 
 - **Statistics charts.** See [details](6.-Statistics-charts).
