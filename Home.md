@@ -37,6 +37,8 @@ One-click **filter buttons** let you instantly filter cards by common properties
 
 **Filter by Legality** 
 
+[![filter by legality](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/filter_legality.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/filter_legality.jpg?raw=true)
+
 Possibility to either **show or hide card duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card.
 
 [![show duplicates](../blob/master/output/help/img/show_duplicate.jpg?raw=true)](../blob/master/output/help/img/show_duplicate.jpg?raw=true)
