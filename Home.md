@@ -36,8 +36,8 @@ Major features
 
 - **Statistics charts.** See [details](6.-Statistics-charts).
 
-|   |   |   |
-|---|---|---|
+| mana curve | deck price | custom chart |
+|------------|------------|--------------|
 |[![mana curve](../blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true)](../blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true) | [![deck price](../blob/master/output/help/img/statistics_deck_price.jpg?raw=true)](../blob/master/output/help/img/statistics_deck_price.jpg?raw=true) | [![custom report](../blob/master/output/help/img/statistics_custom.jpg?raw=true)](../blob/master/output/help/img/statistics_custom.jpg?raw=true) |
 
 Minor features
