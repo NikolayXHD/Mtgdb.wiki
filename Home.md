@@ -18,6 +18,7 @@ Major features
 **Built-in update capabilites.** Updating images, data and the program itself can be done from whithin `Update` window
 
 **Card search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses _fuzzy text matching_. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
+
 [![search intellisense](../blob/master/output/help/img/search_intellisense.jpg?raw=true)](../blob/master/output/help/img/search_intellisense.jpg?raw=true)
 
 **Deck editor**. See [details](2.-Deck-and-Collection-Editor). Supported deck formats are 
@@ -31,21 +32,26 @@ Major features
 **Collection editor** to track which cards you own.
 
 One-click **filter buttons** let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. See [details](3.-Filter-buttons).
+
 [![filter buttons](../blob/master/output/help/img/filter_buttons.jpg?raw=true)](../blob/master/output/help/img/filter_buttons.jpg?raw=true)
 
 **Filter by Legality** 
 
 Possibility to either **show or hide card duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card.
+
 [![show duplicates](../blob/master/output/help/img/show_duplicate.jpg?raw=true)](../blob/master/output/help/img/show_duplicate.jpg?raw=true)
 
-**Inplace sort buttons.** See [details](5.-Sort).
+**Inplace sort buttons.** See [details](5.-Sort). 
+
 [![sort](../blob/master/output/help/img/sort.jpg?raw=true)](../blob/master/output/help/img/sort.jpg?raw=true)
 
-**Statistics charts.** See [details](6.-Statistics-charts).
+**Statistics charts.**
 
 | mana curve | deck price | custom chart |
 |------------|------------|--------------|
 |[![mana curve](../blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true)](../blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true) | [![deck price](../blob/master/output/help/img/statistics_deck_price.jpg?raw=true)](../blob/master/output/help/img/statistics_deck_price.jpg?raw=true) | [![custom report](../blob/master/output/help/img/statistics_custom.jpg?raw=true)](../blob/master/output/help/img/statistics_custom.jpg?raw=true) |
+
+See [details](6.-Statistics-charts).
 
 Minor features
 --------------
@@ -59,6 +65,7 @@ Minor features
 **Card text translations to all languages supported by Gatherer** (including russian, spanish, portugal and etc.) _**Temporarily unavailable, only card names are translated. Working on fix.**_
 
 **Printing proxies** is supported by exporting deck to images printable on A4 paper
+
 [![proxy](../blob/master/output/help/img/proxy.jpg?raw=true)](../blob/master/output/help/img/proxy.jpg?raw=true)
 
 **Tooltips** on most user interface elements.
@@ -66,6 +73,7 @@ Minor features
 **This help** can also be considered an important feature
 
 **Search result highlighting**
+
 [![Filter buttons example](../blob/master/output/help/img/Filter_example.jpg?raw=true)](../blob/master/output/help/img/Filter_example.jpg?raw=true)
 
 **Using images from Mtgdb.Gui in Forge.** With High Quality images enything gets prettier :) See [details](9.1-Export-images-to-Forge)
