@@ -35,7 +35,7 @@ See [details](2.-Deck-and-Collection-Editor). Supported deck formats are
 ### Collection editor
 to track which cards you own.
 
-### Filters
+### Lookup features
 
 | Feature                                              | Details                                                               | Illustration |
 |------------------------------------------------------|-----------------------------------------------------------------------|--------------|
@@ -46,11 +46,7 @@ to track which cards you own.
 | filter by cards in your deck                         | to show in search result only cards in current deck                   | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg)    |
 | choose between AND / OR operators to combine filters | See [details](3.-Filter-buttons#combining-buttons-with-other-filters) | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg)    |
 | show or hide card duplicates in search result        | Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card. | [![show duplicates](../raw/master/output/help/img/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg) |
-
-### Sort
-You can sort by most fields. Sort by multiple fields is suppportd. See [details](5.-Sort).
-
-[![sort](../raw/master/output/help/img/sort.jpg)](../raw/master/output/help/img/sort.jpg)
+| sort                                                 | by most fields, sort by *multiple* fields. See [details](5.-Sort).    | [![sort](../raw/master/output/help/img/sort.jpg)](../raw/master/output/help/img/sort.jpg)                                  |
 
 ### Statistics charts
 | mana curve | deck price | custom chart |
