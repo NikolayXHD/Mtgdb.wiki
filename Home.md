@@ -89,9 +89,6 @@ is supported by exporting deck to images printable on A4 paper
 ### Tooltips
 on most user interface elements.
 
-### This help
-can also be considered a feature worth mentioning.
-
 ### Search result highlighting
 [![Filter buttons example](../raw/master/output/help/img/Filter_example.jpg)](../raw/master/output/help/img/Filter_example.jpg)
 
@@ -103,3 +100,6 @@ See [details](9.-Using-custom-images#i-already-have-card-images-somewhere-on-my-
 
 ### Allways showing the last card added/removed to deck in search result
 even if it doesn't matches filter. The people who used Magic Duel's online deck builder will understand me. It is such an annoying thing when you have a filter, then you remove a card, and you cannot quickly undo as the card disappears from search result. This is not going to happen in Mtgdb.Gui!
+
+### This help
+can also be considered a feature worth mentioning.
