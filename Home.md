@@ -8,16 +8,21 @@ Major features
 --------------
 
 #### *Up-to date cards database* contains all MTG sets up to *Ixalan* and *Commander 2017*
+
 [![Mtgdb.Gui user interface](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg)
 
 #### Import collection from *Magic The Gathering Online*
+
 You can also Load and save *decks* in MTGO-compatible format. See [details](2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online).
 
 #### Drag-n-drop and copy-paste deck to _instantly import deck from websites_
+
 and external applications. See [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites).
 
 #### Built-in update capabilites
+
 Updating images, data and the program itself can be done from whithin `Update` window
+
 [![update](../raw/master/output/help/img/update_window.jpg)](../raw/master/output/help/img/update_window.jpg)
 
 **Card search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses _fuzzy text matching_. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
