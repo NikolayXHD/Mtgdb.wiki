@@ -22,11 +22,6 @@ You can also Load and save *decks* in MTGO-compatible format. See [details](2.2-
 ### Drag-n-drop and copy-paste deck to *instantly import deck from websites*
 and external applications. See [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites).
 
-### Card search by text
-in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses *fuzzy* text matching. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
-
-[![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg)
-
 ### Deck editor
 
 See [details](2.-Deck-and-Collection-Editor). Supported deck formats are 
@@ -39,6 +34,11 @@ See [details](2.-Deck-and-Collection-Editor). Supported deck formats are
 
 ### Collection editor 
 to track which cards you own.
+
+### Card search by text
+in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses *fuzzy* text matching. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
+
+[![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg)
 
 ### One-click *filter buttons*
 let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. See [details](3.-Filter-buttons).
