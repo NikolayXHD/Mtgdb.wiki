@@ -52,7 +52,7 @@ Minor features
 - **Tooltips** on most user interface elements.
 - **This help** can also be considered an important feature
 - **Search result highlighting**
-[![Filter buttons example](../../blob/master/output/help/img/Filter_example.jpg?raw=true)](../../blob/master/output/help/img/Filter_example.jpg?raw=true)
+[![Filter buttons example](../blob/master/output/help/img/Filter_example.jpg?raw=true)](../blob/master/output/help/img/Filter_example.jpg?raw=true)
 - **Using images from Mtgdb.Gui in Forge.** You can export images downloaded for Mtgdb.Gui to Forge directory using Mtgdb.Integration.Forge.exe. With High Quality images enything gets prettier :). See [details](9.1-Export-images-to-Forge)
 - **Using card images you already have with Mtgdb.Gui**, see [details](9.2-Using-custom-images).
 - **Allways showing the last card added/removed to deck in search result.** Even if it doesn't matches filter. The people who used Magic Duel's online deck builder will understand me. It is such an annoying thing when you have a filter, then you remove a card, and you cannot quickly undo as the card disappears from search result. This is not going to happen in Mtgdb.Gui!
