@@ -78,8 +78,8 @@ Minor features
 
 [![Filter buttons example](../blob/master/output/help/img/Filter_example.jpg?raw=true)](../blob/master/output/help/img/Filter_example.jpg?raw=true)
 
-**Using images from Mtgdb.Gui in Forge.** With High Quality images enything gets prettier :) See [details](9.1-Export-images-to-Forge)
+**Using images from Mtgdb.Gui in Forge.** With High Quality images enything gets prettier :) See [details](9.-Using-custom-images#export-images-to-forge)
 
-**Using card images you already have with Mtgdb.Gui**, see [details](9.2-Using-custom-images).
+**Using card images you already have with Mtgdb.Gui**, see [details](9-Using-custom-images#i-already-have-card-images-somewhere-on-my-pc-how-do-i-make-mtgdbgui-use-them).
 
 **Allways showing the last card added/removed to deck in search result.** Even if it doesn't matches filter. The people who used Magic Duel's online deck builder will understand me. It is such an annoying thing when you have a filter, then you remove a card, and you cannot quickly undo as the card disappears from search result. This is not going to happen in Mtgdb.Gui!
