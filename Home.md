@@ -7,13 +7,14 @@ Mtgdb.Gui is a *Windows* application to search MTG cards, build decks and keep t
 Major features
 --------------
 
-#### *Up-to date cards database* contains all MTG sets up to *Ixalan* and *Commander 2017*.
+#### *Up-to date cards database* contains all MTG sets up to *Ixalan* and *Commander 2017*
 [![Mtgdb.Gui user interface](../blob/master/output/help/img/Ixalan_small.jpg?raw=true)](../blob/master/output/help/img/Ixalan_small.jpg?raw=true)
 
 #### Import collection from *Magic The Gathering Online*
 You can also Load and save *decks* in MTGO-compatible format. See [details](2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online).
 
-**Drag-n-drop and copy-paste deck to _instantly import deck from websites_** and external applications. See [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites).
+#### Drag-n-drop and copy-paste deck to _instantly import deck from websites_
+and external applications. See [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites).
 
 **Built-in update capabilites.** Updating images, data and the program itself can be done from whithin `Update` window
 
