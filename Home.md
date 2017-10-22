@@ -8,7 +8,7 @@ Major features
 --------------
 
 #### *Up-to date cards database* contains all MTG sets up to *Ixalan* and *Commander 2017*
-[![Mtgdb.Gui user interface](../blob/master/output/help/img/Ixalan_small.jpg?raw=true)](../blob/master/output/help/img/Ixalan_small.jpg?raw=true)
+[![Mtgdb.Gui user interface](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg)
 
 #### Import collection from *Magic The Gathering Online*
 You can also Load and save *decks* in MTGO-compatible format. See [details](2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online).
@@ -22,7 +22,7 @@ Updating images, data and the program itself can be done from whithin `Update` w
 
 **Card search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses _fuzzy text matching_. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
 
-[![search intellisense](../blob/master/output/help/img/search_intellisense.jpg?raw=true)](../blob/master/output/help/img/search_intellisense.jpg?raw=true)
+[![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg)
 
 **Deck editor**. See [details](2.-Deck-and-Collection-Editor). Supported deck formats are 
 * [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26)
@@ -36,7 +36,7 @@ Updating images, data and the program itself can be done from whithin `Update` w
 
 One-click **filter buttons** let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. See [details](3.-Filter-buttons).
 
-[![filter buttons](../blob/master/output/help/img/filter_buttons.jpg?raw=true)](../blob/master/output/help/img/filter_buttons.jpg?raw=true)
+[![filter buttons](../raw/master/output/help/img/filter_buttons.jpg)](../raw/master/output/help/img/filter_buttons.jpg)
 
 **Filter by Legality** 
 
@@ -44,17 +44,17 @@ One-click **filter buttons** let you instantly filter cards by common properties
 
 Possibility to either **show or hide card duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card.
 
-[![show duplicates](../blob/master/output/help/img/show_duplicate.jpg?raw=true)](../blob/master/output/help/img/show_duplicate.jpg?raw=true)
+[![show duplicates](../raw/master/output/help/img/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg)
 
 **Inplace sort buttons.** See [details](5.-Sort). 
 
-[![sort](../blob/master/output/help/img/sort.jpg?raw=true)](../blob/master/output/help/img/sort.jpg?raw=true)
+[![sort](../raw/master/output/help/img/sort.jpg)](../raw/master/output/help/img/sort.jpg)
 
 **Statistics charts.**
 
 | mana curve | deck price | custom chart |
 |------------|------------|--------------|
-|[![mana curve](../blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true)](../blob/master/output/help/img/statisitcs_manacurve.jpg?raw=true) | [![deck price](../blob/master/output/help/img/statistics_deck_price.jpg?raw=true)](../blob/master/output/help/img/statistics_deck_price.jpg?raw=true) | [![custom report](../blob/master/output/help/img/statistics_custom.jpg?raw=true)](../blob/master/output/help/img/statistics_custom.jpg?raw=true) |
+|[![mana curve](../raw/master/output/help/img/statisitcs_manacurve.jpg)](../raw/master/output/help/img/statisitcs_manacurve.jpg) | [![deck price](../raw/master/output/help/img/statistics_deck_price.jpg)](../raw/master/output/help/img/statistics_deck_price.jpg) | [![custom report](../raw/master/output/help/img/statistics_custom.jpg)](../raw/master/output/help/img/statistics_custom.jpg) |
 
 See [details](6.-Statistics-charts).
 
@@ -71,7 +71,7 @@ Minor features
 
 **Printing proxies** is supported by exporting deck to images printable on A4 paper
 
-[![proxy](../blob/master/output/help/img/proxy.jpg?raw=true)](../blob/master/output/help/img/proxy.jpg?raw=true)
+[![proxy](../raw/master/output/help/img/proxy.jpg)](../raw/master/output/help/img/proxy.jpg)
 
 **Tooltips** on most user interface elements.
 
@@ -79,7 +79,7 @@ Minor features
 
 **Search result highlighting**
 
-[![Filter buttons example](../blob/master/output/help/img/Filter_example.jpg?raw=true)](../blob/master/output/help/img/Filter_example.jpg?raw=true)
+[![Filter buttons example](../raw/master/output/help/img/Filter_example.jpg)](../raw/master/output/help/img/Filter_example.jpg)
 
 **Using images from Mtgdb.Gui in Forge.** With High Quality images enything gets prettier :) See [details](9.-Using-custom-images#export-images-to-forge)
 
