@@ -24,6 +24,9 @@ Major features
   * [Cockatrice](https://cockatrice.github.io/) supports the deck format used by Magarena. 
   * To enable compatibility with [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) I posted a patched version of it [here](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467). The patched version supports Forge deck format.
 - **Collection editor** to track which cards you own.
-- **One-click filter buttons** let you instantly filter cards by common properties such as abilities (`Flying`, `Haste`), type, manacost and so on.
+- One-click **filter buttons** let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on.
 [![filter buttons](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/filter_buttons.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/filter_buttons.jpg?raw=true)
 
+- **Filter by Legality** 
+- Possibility to either **show or hide card duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card.
+[![show duplicates](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/show_duplicate.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/show_duplicate.jpg?raw=true)
