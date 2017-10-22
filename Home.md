@@ -23,7 +23,7 @@ Updating images, data and the program itself can be done from whithin `Update` w
 [![update](../raw/master/output/help/img/update_window.jpg)](../raw/master/output/help/img/update_window.jpg)
 
 ### Card search by text
-in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses _fuzzy text matching_. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
+in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses *fuzzy* text matching. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
 
 [![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg)
 
