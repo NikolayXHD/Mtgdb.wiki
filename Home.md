@@ -43,9 +43,7 @@ Minor features
 - **Zoom in** card image by left-clicking it. Zoom out by left-clicking zoomed image.
 - **Showing _card back_ for _flipped_ cards or _meld pair_ / _melded_ card for meld cards.** Can be done by mouse scroll on zoomed card image.
 - **Undo/redo** changes in deck, filters and so on. Works even after closing the program and starting it again.
-- **Card text translations to all languages supported by Gatherer** (including russian, spanish, portugal and etc.)
-
-[Temporarily unavailable, only card names are translated. Working on fix.]
+- **Card text translations to all languages supported by Gatherer** (including russian, spanish, portugal and etc.) _**Temporarily unavailable, only card names are translated. Working on fix.**_
 
 - **Printing proxies** is supported by exporting deck to images printable on A4 paper
 [![proxy](../blob/master/output/help/img/proxy.jpg?raw=true)](../blob/master/output/help/img/proxy.jpg?raw=true)
