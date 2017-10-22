@@ -89,7 +89,8 @@ is supported by exporting deck to images printable on A4 paper
 ### Tooltips
 on most user interface elements.
 
-### This help can also be considered a feature worth mentioning.
+### This help
+can also be considered a feature worth mentioning.
 
 ### Search result highlighting
 [![Filter buttons example](../raw/master/output/help/img/Filter_example.jpg)](../raw/master/output/help/img/Filter_example.jpg)
