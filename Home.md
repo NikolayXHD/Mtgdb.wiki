@@ -32,27 +32,20 @@ See [details](2.-Deck-and-Collection-Editor). Supported deck formats are
 * [Cockatrice](https://cockatrice.github.io/) supports the deck format used by Magarena. 
 * To enable compatibility with [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) I posted a patched version of it [here](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467). The patched version supports Forge deck format.
 
-### Collection editor 
+### Collection editor
 to track which cards you own.
 
-### Card search by text
-in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses *fuzzy* text matching. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_.
+### Filters
 
-[![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg)
-
-### One-click *filter buttons*
-let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. See [details](3.-Filter-buttons).
-
-[![filter buttons](../raw/master/output/help/img/filter_buttons.jpg)](../raw/master/output/help/img/filter_buttons.jpg)
-
-### Filter by Legality
-
-[![filter by legality](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/filter_legality.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/filter_legality.jpg?raw=true)
-
-### Possibility to either *show or hide card duplicates*
-in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card.
-
-[![show duplicates](../raw/master/output/help/img/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg)
+| Feature                                              | Details                                                               | Illustration |
+|------------------------------------------------------|-----------------------------------------------------------------------|--------------|
+| one-click *filter buttons*                           | let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. See [details](3.-Filter-buttons). | [![filter buttons](../raw/master/output/help/img/filter_buttons.jpg)](../raw/master/output/help/img/filter_buttons.jpg) |
+| search by text                                       | in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). See [details](4.1-Search-syntax). Search string supports _syntax highlighting_ and _intellisense_. Intellisense uses *fuzzy* text matching. If you would type _nevin**i**ra_ and press `Ctrl`+`SPACE` the first suggested variant would be _Nevin**y**rral_. | [![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg) |
+| filter by legality                                   |                                                                       | [![filter legality](../raw/master/output/help/img/filter_legality.jpg)](../raw/master/output/help/img/filter_legality.jpg) |
+| filter by cards in your collection                   | to show in search result only cards you own                           | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg)    |
+| filter by cards in your deck                         | to show in search result only cards in current deck                   | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg)    |
+| choose between AND / OR operators to combine filters | See [details](3.-Filter-buttons#combining-buttons-with-other-filters) | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg)    |
+| show or hide card duplicates in search result        | Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card. | [![show duplicates](../raw/master/output/help/img/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg) |
 
 ### Inplace sort buttons
 See [details](5.-Sort).
