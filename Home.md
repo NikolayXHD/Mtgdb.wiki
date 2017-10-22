@@ -17,4 +17,10 @@ Major features
 
 [![search intellisense](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/search_intellisense.jpg?raw=true)](https://github.com/NikolayXHD/Mtgdb/blob/master/output/help/img/search_intellisense.jpg?raw=true)
 
-- **Deck editor**. Supported deck formats are [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26), [Magarena](http://www.slightlymagic.net/forum/viewforum.php?f=82), [XMage](https://www.slightlymagic.net/forum/viewforum.php?f=70) and [Magic The Gathering Online](https://github.com/NikolayXHD/Mtgdb/wiki/2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online). [Cockatrice](https://cockatrice.github.io/) supports the deck format used by Magarena. To enable compatibility with [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) I posted a patched version of it [here](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467). The patched version supports Forge deck format.
+- **Deck editor**. Supported deck formats are 
+  * [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26)
+  * [Magarena](http://www.slightlymagic.net/forum/viewforum.php?f=82)
+  * [XMage](https://www.slightlymagic.net/forum/viewforum.php?f=70)
+  * [Magic The Gathering Online](https://github.com/NikolayXHD/Mtgdb/wiki/2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online).
+  * [Cockatrice](https://cockatrice.github.io/) supports the deck format used by Magarena. 
+  * To enable compatibility with [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) I posted a patched version of it [here](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467). The patched version supports Forge deck format.
