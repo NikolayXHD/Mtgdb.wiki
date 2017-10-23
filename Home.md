@@ -31,7 +31,9 @@ Major features
 | choose between AND / OR operators to combine filters |  | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
 | show or hide card **duplicates** in search result | Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card. |  [![show duplicates](../raw/master/output/help/img/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg) |
 | **Sort**,by most fields, sort by **multiple** fields. [details](5.-Sort) |  | [![sort](../raw/master/output/help/img/sort.jpg)](../raw/master/output/help/img/sort.jpg) |
-| **Statistics charts** [details](6.-Statistics-charts) |  | [![mana curve](../raw/master/output/help/img/statisitcs_manacurve.jpg)](../raw/master/output/help/img/statisitcs_manacurve.jpg) [![deck price](../raw/master/output/help/img/statistics_deck_price.jpg)](../raw/master/output/help/img/statistics_deck_price.jpg) [![custom report](../raw/master/output/help/img/statistics_custom.jpg)](../raw/master/output/help/img/statistics_custom.jpg) |
+| **Statistics charts** | [details](6.-Statistics-charts) | [![mana curve](../raw/master/output/help/img/statisitcs_manacurve.jpg)](../raw/master/output/help/img/statisitcs_manacurve.jpg) |
+|  |  | [![deck price](../raw/master/output/help/img/statistics_deck_price.jpg)](../raw/master/output/help/img/statistics_deck_price.jpg) |
+|  |  | [![custom report](../raw/master/output/help/img/statistics_custom.jpg)](../raw/master/output/help/img/statistics_custom.jpg) |
 
 Minor features
 --------------
