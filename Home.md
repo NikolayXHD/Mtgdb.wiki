@@ -8,11 +8,11 @@ Major features
 --------------
 
 | feature | details |
-|---|---|
+|---------|---------|
 | **Up to date database** contains all MTG sets up to **Ixalan** and **Commander 2017** | [![Mtgdb.Gui user interface](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
 | **Built-in update.** images data and the program itself are updated from `Update` window | [![update](../raw/master/output/help/img/update_window.jpg)](../raw/master/output/help/img/update_window.jpg) |
-| Import collection from _**Magic The Gathering Online**_. You can also Load and save *decks* in MTGO-compatible format. [details](2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online) |  |
-| **Drag-n-drop** and **copy-paste** deck to _**instantly import deck from websites**_ and external applications. [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites) |  |
+| Import collection from _**Magic The Gathering Online**_. You can also Load and save *decks* in MTGO-compatible format. | [details](2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online) |
+| **Drag-n-drop** and **copy-paste** deck to _**instantly import deck from websites**_ and external applications. | [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites) |
 | **Deck editor** | [details](2.-Deck-and-Collection-Editor) |
 | **Collection editor** | [details](2.-Deck-and-Collection-Editor) |
 | **Supported deck formats** |  |
