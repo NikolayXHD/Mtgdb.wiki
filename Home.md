@@ -15,13 +15,7 @@ Major features
 | **Drag-n-drop** and **copy-paste** deck to _**instantly import deck from websites**_ | and external applications. [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites) |  |
 | **Deck editor** | [details](2.-Deck-and-Collection-Editor) |  |
 | **Collection editor** | [details](2.-Deck-and-Collection-Editor) |  |
-| **Supported deck formats** |  |  |
-|  | [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26)
-|  | [Magarena](http://www.slightlymagic.net/forum/viewforum.php?f=82) 
-|  | [XMage](https://www.slightlymagic.net/forum/viewforum.php?f=70) 
-|  | [Magic The Gathering Online](../wiki/2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online)
-|  | [Cockatrice](https://cockatrice.github.io/) | supports the deck format used by Magarena.
-|  | [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) | A [patched version](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467) of it supports Forge deck format. |  |
+| **Supported deck formats** | [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26) [Magarena](http://www.slightlymagic.net/forum/viewforum.php?f=82) [XMage](https://www.slightlymagic.net/forum/viewforum.php?f=70) [Magic The Gathering Online](../wiki/2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online) | [Cockatrice](https://cockatrice.github.io/) | supports the deck format used by Magarena. [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) | A [patched version](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467) of it supports Forge deck format. |
 | **Filters** |  |  |
 | one-click **filter buttons** let you instantly filter cards  | by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. [details](3.-Filter-buttons) | [![filter buttons](../raw/master/output/help/img/filter_buttons.jpg)](../raw/master/output/help/img/filter_buttons.jpg) |
 | **search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). | Search string supports _syntax highlighting_ and _intellisense_. [details](4.1-Search-syntax) | [![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg) |
@@ -31,9 +25,8 @@ Major features
 | choose between AND / OR operators to combine filters |  | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
 | show or hide card **duplicates** in search result |  | Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card. |
 | [![show duplicates](../raw/master/output/help/img/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg) |  |  |
-| **Sort**,by most fields, sort by **multiple** fields. [details](5.-Sort) |  | [![sort](../raw/master/output/help/img/sort.jpg)](../raw/master/output/help/img/sort.jpg) |
-| **Statistics charts** | [details](6.-Statistics-charts) |  |
-| [![mana curve](../raw/master/output/help/img/statisitcs_manacurve.jpg)](../raw/master/output/help/img/statisitcs_manacurve.jpg) | [![deck price](../raw/master/output/help/img/statistics_deck_price.jpg)](../raw/master/output/help/img/statistics_deck_price.jpg) | [![custom report](../raw/master/output/help/img/statistics_custom.jpg)](../raw/master/output/help/img/statistics_custom.jpg) |
+| **Sort** by most fields | sort by **multiple** fields [details](5.-Sort) | [![sort](../raw/master/output/help/img/sort.jpg)](../raw/master/output/help/img/sort.jpg) |
+| **Statistics charts** | [details](6.-Statistics-charts) | [![mana curve](../raw/master/output/help/img/statisitcs_manacurve.jpg)](../raw/master/output/help/img/statisitcs_manacurve.jpg) |
 
 Minor features
 --------------
