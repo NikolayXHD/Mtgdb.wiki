@@ -7,7 +7,7 @@ Mtgdb.Gui is a *Windows* application to search MTG cards, build decks and keep t
 Major features
 --------------
 
-| feature | details |
+| feature |  |
 |---------|---------|
 | database contains all MTG sets up to _**Ixalan**_ and _**Commander 2017**_ | [![Mtgdb.Gui user interface](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
 | **Built-in update.** Images, data and the program itself are updated from `Update` window | [![update](../raw/master/output/help/img/update_window.jpg)](../raw/master/output/help/img/update_window.jpg) |
@@ -36,8 +36,8 @@ Major features
 Minor features
 --------------
 
-| feature                                                                             | details |
-|-------------------------------------------------------------------------------------|---------|
+| feature                                                                             |   |
+|-------------------------------------------------------------------------------------|---|
 | Zoom [details](6.-Zoom) | [![zoom](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
 | Showing *card back* for flipped cards or *meld pair* / *melded* card for meld cards [details](6.-Zoom) |              |
 | Undo / redo changes in deck, filters and so on. Works even after closing the program and starting it again. [details](2.-Deck-and-Collection-Editor#undo--redo-buttons) | [![undo redo](../raw/master/output/help/img/undo.jpg)](../raw/master/output/help/img/undo.jpg) |
@@ -48,4 +48,4 @@ Minor features
 | Using images from Mtgdb.Gui in Forge. With High Quality images enything gets prettier :) [details](9.-Using-custom-images#export-images-to-forge) |  |
 | Using card images you already have with Mtgdb.Gui. [details](9.-Using-custom-images#i-already-have-card-images-somewhere-on-my-pc-how-do-i-make-mtgdbgui-use-them) |  |
 | Showing the last card added / removed to deck in search result even if it doesn't matches filter.  | The people who used Magic Duel's online deck builder will understand me. It is such an annoying thing when you have a filter, then you remove a card, and you cannot quickly undo as the card disappears from search result. This is not going to happen in Mtgdb.Gui! |
-| This help can also be considered a feature worth mentioning |              |
+| This help can also be considered a feature worth mentioning |  |
