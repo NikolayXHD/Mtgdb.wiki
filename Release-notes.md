@@ -1,3 +1,8 @@
+2.3.1
+-----
+
+Fixed missing translations to other languages
+
 2.3.0
 -----
 
