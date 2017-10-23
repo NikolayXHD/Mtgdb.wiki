@@ -32,7 +32,7 @@ Mtgdb.Gui is a *Windows* application to search MTG cards, build decks and keep t
 | Zoom. [details](6.-Zoom) | [![zoom](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
 | Showing *card back* for flipped cards or *meld pair* / *melded* card for meld cards | [details](6.-Zoom) |
 | Undo / redo changes in deck, filters and so on. Works even after closing the program and starting it again. [details](2.-Deck-and-Collection-Editor#undo--redo-buttons) | [![undo redo](../raw/master/output/help/img/undo.jpg)](../raw/master/output/help/img/undo.jpg) |
-| Card text **translations to all languages** supported by Gatherer. Including russian, spanish, portugal and etc. | _**Temporarily unavailable, only card names are translated. Working on fix.**_ |
+| Card text **translations to all languages** supported by Gatherer. Including russian, spanish, portugal and etc. | |
 | Printing proxies  is supported by exporting deck to images printable on A4 paper | [![proxy](../raw/master/output/help/img/proxy.jpg)](../raw/master/output/help/img/proxy.jpg) |
 | Tooltips on most user interface elements |  |
 | Search result highlighting | [![Filter buttons example](../raw/master/output/help/img/Filter_example.jpg)](../raw/master/output/help/img/Filter_example.jpg) |
