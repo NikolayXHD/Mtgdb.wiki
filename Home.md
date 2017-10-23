@@ -4,10 +4,7 @@ Mtgdb.Gui is a *Windows* application to search MTG cards, build decks and keep t
 
 [Forum thread](http://goo.gl/VXv71n) to get support or sumbit your feedback
 
-Major features
---------------
-
-| feature |  |
+| feature |         |
 |---------|---------|
 | database contains all MTG sets up to _**Ixalan**_ and _**Commander 2017**_ | [![Mtgdb.Gui user interface](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
 | **Built-in update.** Images, data and the program itself are updated from `Update` window | [![update](../raw/master/output/help/img/update_window.jpg)](../raw/master/output/help/img/update_window.jpg) |
@@ -32,12 +29,6 @@ Major features
 | Show or hide card **duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card. | [![show duplicates](../raw/master/output/help/img/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg)  |
 | **Sort** by most fields, sort by **multiple** fields [details](5.-Sort) | [![sort](../raw/master/output/help/img/sort.jpg)](../raw/master/output/help/img/sort.jpg) |
 | Statistics charts [details](6.-Statistics-charts) | [![mana curve](../raw/master/output/help/img/statisitcs_manacurve.jpg)](../raw/master/output/help/img/statisitcs_manacurve.jpg) |
-
-Minor features
---------------
-
-| feature                                                                             |   |
-|-------------------------------------------------------------------------------------|---|
 | Zoom [details](6.-Zoom) | [![zoom](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
 | Showing *card back* for flipped cards or *meld pair* / *melded* card for meld cards [details](6.-Zoom) |              |
 | Undo / redo changes in deck, filters and so on. Works even after closing the program and starting it again. [details](2.-Deck-and-Collection-Editor#undo--redo-buttons) | [![undo redo](../raw/master/output/help/img/undo.jpg)](../raw/master/output/help/img/undo.jpg) |
