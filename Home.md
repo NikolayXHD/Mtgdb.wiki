@@ -19,7 +19,7 @@ Major features
 | **Filters** |  |  |
 | one-click **filter buttons** let you instantly filter cards  | by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. [details](3.-Filter-buttons) | [![filter buttons](../raw/master/output/help/img/filter_buttons.jpg)](../raw/master/output/help/img/filter_buttons.jpg) |
 | **search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). | Search string supports _syntax highlighting_ and _intellisense_. [details](4.1-Search-syntax) | [![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg) |
-| filter by **legality** |  | ![filter legality](../raw/master/output/help/img/filter_legality.jpg)](../raw/master/output/help/img/filter_legality.jpg) |
+| filter by **legality** |  | [![filter legality](../raw/master/output/help/img/filter_legality.jpg)](../raw/master/output/help/img/filter_legality.jpg) |
 | filter by **cards in your collection** |  | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
 | filter by **cards in your deck** |  | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
 | choose between AND / OR operators to combine filters |  | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
