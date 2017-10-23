@@ -36,16 +36,16 @@ Major features
 Minor features
 --------------
 
-| feature                                                                             | details                                                        | illustration |
-|-------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------|
-| Zoom                                                                                | [details](6.-Zoom)                                             | [![zoom](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
-| Showing *card back* for flipped cards or *meld pair* / *melded* card for meld cards | [details](6.-Zoom)                                             |              |
-| Undo / redo changes in deck, filters and so on                                      | Works even after closing the program and starting it again. [details](2.-Deck-and-Collection-Editor#undo--redo-buttons)      | [![undo redo](../raw/master/output/help/img/undo.jpg)](../raw/master/output/help/img/undo.jpg) |
-| Card text translations to all languages supported by Gatherer                       | including russian, spanish, portugal and etc. _**Temporarily unavailable, only card names are translated. Working on fix.**_ |  |
-| Printing proxies                                                                    | is supported by exporting deck to images printable on A4 paper | [![proxy](../raw/master/output/help/img/proxy.jpg)](../raw/master/output/help/img/proxy.jpg) |
-| Tooltips                                                                            | on most user interface elements                                |  |
-| Search result highlighting                                                          |                                                                | [![Filter buttons example](../raw/master/output/help/img/Filter_example.jpg)](../raw/master/output/help/img/Filter_example.jpg) |
-| Using images from Mtgdb.Gui in Forge                                                | With High Quality images enything gets prettier :) [details](9.-Using-custom-images#export-images-to-forge)                  |  |
-| Using card images you already have with Mtgdb.Gui                                   | [details](9.-Using-custom-images#i-already-have-card-images-somewhere-on-my-pc-how-do-i-make-mtgdbgui-use-them)              |  |
-| Allways showing the last card added / removed to deck in search result              | even if it doesn't matches filter.  | The people who used Magic Duel's online deck builder will understand me. It is such an annoying thing when you have a filter, then you remove a card, and you cannot quickly undo as the card disappears from search result. This is not going to happen in Mtgdb.Gui! |
-| This help                                                                           | can also be considered a feature worth mentioning              |              |
+| feature                                                                             | details |
+|-------------------------------------------------------------------------------------|---------|
+| Zoom [details](6.-Zoom) | [![zoom](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
+| Showing *card back* for flipped cards or *meld pair* / *melded* card for meld cards [details](6.-Zoom) |              |
+| Undo / redo changes in deck, filters and so on. Works even after closing the program and starting it again. [details](2.-Deck-and-Collection-Editor#undo--redo-buttons) | [![undo redo](../raw/master/output/help/img/undo.jpg)](../raw/master/output/help/img/undo.jpg) |
+| Card text translations to all languages supported by Gatherer. Including russian, spanish, portugal and etc. _**Temporarily unavailable, only card names are translated. Working on fix.**_ |  |
+| Printing proxies  is supported by exporting deck to images printable on A4 paper | [![proxy](../raw/master/output/help/img/proxy.jpg)](../raw/master/output/help/img/proxy.jpg) |
+| Tooltips on most user interface elements |  |
+| Search result highlighting | [![Filter buttons example](../raw/master/output/help/img/Filter_example.jpg)](../raw/master/output/help/img/Filter_example.jpg) |
+| Using images from Mtgdb.Gui in Forge. With High Quality images enything gets prettier :) [details](9.-Using-custom-images#export-images-to-forge) |  |
+| Using card images you already have with Mtgdb.Gui. [details](9.-Using-custom-images#i-already-have-card-images-somewhere-on-my-pc-how-do-i-make-mtgdbgui-use-them) |  |
+| Showing the last card added / removed to deck in search result even if it doesn't matches filter.  | The people who used Magic Duel's online deck builder will understand me. It is such an annoying thing when you have a filter, then you remove a card, and you cannot quickly undo as the card disappears from search result. This is not going to happen in Mtgdb.Gui! |
+| This help can also be considered a feature worth mentioning |              |
