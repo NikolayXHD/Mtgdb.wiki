@@ -1,0 +1,27 @@
+Deck mana curve
+~~~~~~~~~~~~~~~
+
+.. image::  ../raw/master/out/help/l/statisitcs_manacurve.jpg
+   :target: ../raw/master/out/help/l/statisitcs_manacurve.jpg
+
+Deck price breakdown
+~~~~~~~~~~~~~~~~~~~~
+
+.. image::  ../raw/master/out/help/l/statistics_deck_price.jpg
+   :target: ../raw/master/out/help/l/statistics_deck_price.jpg
+
+Collection price breakdown
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image::  ../raw/master/out/help/l/statistics_collection.jpg
+   :target: ../raw/master/out/help/l/statistics_collection.jpg
+
+Custom reports
+~~~~~~~~~~~~~~
+
+.. image::  ../raw/master/out/help/l/statistics_custom.jpg
+   :target: ../raw/master/out/help/l/statistics_custom.jpg
+
+All predesigned reports were built *only* using settings that can be modified in User Inteface. As a
+result you can build your own entirely unique charts like **How many different artists were drawing
+MTG cards every year**

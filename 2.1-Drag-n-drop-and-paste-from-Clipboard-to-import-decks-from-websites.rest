@@ -1,0 +1,58 @@
+Some MTG webistes let you download a deck in ``*.txt`` format. Then you can open it as MTGO .txt 
+deck. However the website ``download deck`` button is not always easy to find, and sometimes there 
+is none. Also it's not that fast to locate the downloaded file in ``Load deck`` dialog.
+
+I implemented Copy-paste & Drag-n-drop deck text features to cut down the hassle as much as I
+can.
+
++--------------------------------------------------+-----------------------------------------------+
+| result                                           | action                                        |
++==================================================+===============================================+
+| create a new deck from Clipboard or dragged text | ``Ctrl`` + ``V``, ``drag-n-drop``             |
++--------------------------------------------------+-----------------------------------------------+
+| add cards to an existing deck instead of         | ``Ctrl`` + ``Shift`` + ``V``,                 |
+| creating new one                                 | ``Shift`` + ``drag-n-drop``                   |
++--------------------------------------------------+-----------------------------------------------+
+
+``Paste`` menu in window header
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image::  ../raw/master/out/help/l/paste_menu.jpg
+   :target: ../raw/master/out/help/l/paste_menu.jpg
+
+Tested on websites
+------------------
+
++------------------------------------+-------------------------------------------------------------+
+| Website                            | Screenshots                                                 |
++====================================+=============================================================+
+| `deckbox.org                       | .. image::  ../raw/master/out/help/s/drag_deckbox.jpg       |
+| <https://deckbox.org/decks/mtg>`_  |    :target: ../raw/master/out/help/l/drag_deckbox.jpg       |
++------------------------------------+-------------------------------------------------------------+
+|                                      .. image::  ../raw/master/out/help/l/deck_deckbox.jpg       |
+|                                         :target: ../raw/master/out/help/l/deck_deckbox.jpg       |
++------------------------------------+-------------------------------------------------------------+
+| `www.mtggoldfish.com               | .. image::  ../raw/master/out/help/s/drag_mtggoldfish.jpg   |
+| <https://www.mtggoldfish.com/>`_   |    :target: ../raw/master/out/help/l/drag_mtggoldfish.jpg   |
++------------------------------------+-------------------------------------------------------------+
+|                                      .. image::  ../raw/master/out/help/l/deck_mtggoldfish.jpg   |
+|                                         :target: ../raw/master/out/help/l/deck_mtggoldfish.jpg   |
++------------------------------------+-------------------------------------------------------------+
+| `sales.starcitygames.com           | .. image::  ../raw/master/out/help/s/drag_starcitygames.jpg |
+| <http://sales.starcitygames.com/   |    :target: ../raw/master/out/help/l/drag_starcitygames.jpg |
+| deckdatabase/>`_                   |                                                             |
++------------------------------------+-------------------------------------------------------------+
+|                                      .. image::  ../raw/master/out/help/l/deck_starcitygames.jpg |
+|                                         :target: ../raw/master/out/help/l/deck_starcitygames.jpg |
++------------------------------------+-------------------------------------------------------------+
+| `magic.wizards.com                 | .. image::  ../raw/master/out/help/s/drag_magicwizards.jpg  |
+| <https://magic.wizards.com/en/     |    :target: ../raw/master/out/help/l/drag_magicwizards.jpg  |
+| articles/archive/top-decks/        |                                                             |
+| what-we-learned-world-championship |                                                             |
+| -2017-10-12>`_                     |                                                             |
++------------------------------------+-------------------------------------------------------------+
+|                                      .. image::  ../raw/master/out/help/l/deck_magicwizards.jpg  |
+|                                         :target: ../raw/master/out/help/l/deck_magicwizards.jpg  |
+|                                                                                                  |
+|                                                                                                  |
++------------------------------------+-------------------------------------------------------------+

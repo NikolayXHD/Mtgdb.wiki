@@ -1,0 +1,171 @@
+| Mtgdb.Gui is a **Windows** application to search MTG cards, build decks and keep track of 
+  collection.
+| It is **free** and **opensource**.
+|
+| `Download link <http://goo.gl/LuC6ce>`_
+| `Forum thread <http://goo.gl/VXv71n>`_ to get support or sumbit your feedback
+|
+
++----------------------------------------------+---------------------------------------------------+
+| Feature                                      | Illustration                                      |
++==============================================+===================================================+
+| Database conains all MTG sets                | .. image::  ../raw/master/out/help/s/             |
+| up to **Ixalan** and                         |             Ixalan_crop.jpg                       |
+| **Commander 2017**                           |    :target: ../raw/master/out/help/l/             |
+|                                              |             Ixalan_crop.jpg                       |
++----------------------------------------------+---------------------------------------------------+
+| **Built-in update.** Images,                 | .. image::  ../raw/master/out/help/s/             |
+| data and the program itself are              |             update_window.jpg                     |
+| updated from `Update` window                 |    :target: ../raw/master/out/help/l/             |
+|                                              |             update_window.jpg                     |
++----------------------------------------------+---------------------------------------------------+
+| Import collection from **Magic               | `details <2.2-Import-collection-&-decks-          |
+| The Gathering Online**. You can              | from-Magic-The-Gathering-Online>`_                |
+| also load and save *decks* in                |                                                   |
+| MTGO-compatible format.                      |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| Drag-n-drop and copy-paste deck              | `details <2.1-Drag-n-drop-and-paste-              |
+| to **instantly import deck from              | import-decks-from-websites>`_                     |
+| websites** and external                      |                                                   |
+| applications                                 |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| Deck editor                                  | `details <2.-Deck-and-Collection-Editor>`_        |
++----------------------------------------------+---------------------------------------------------+
+| Collection editor                            | `details <2.-Deck-and-Collection-Editor           |
+|                                              | #collection-editing>`_                            |
++----------------------------------------------+---------------------------------------------------+
+| Supported deck formats                       | | `Forge <http://www.slightlymagic.net            |
+|                                              |   /forum/viewforum.php?f=26>`_                    |
+|                                              | | `Magarena <http://www.slightlymagic.net         |
+|                                              |   /forum/viewforum.php?f=82>`_                    |
+|                                              | | `XMage <https://www.slightlymagic.net           |
+|                                              |   /forum/viewforum.php?f=70>`_                    |
+|                                              | | `Magic The Gathering Online                     |
+|                                              |   <2.2-Import-collection-&-decks-from-Magic-The-  |
+|                                              |   Gathering-Online>`_                             |
+|                                              | |                                                 |
+|                                              | | `Cockatrice <https://cockatrice.github.io/>`_   |
+|                                              |   supports the deck format used by Magarena       |
+|                                              | |                                                 |
+|                                              | | Patched by me `Riiak's DotP 2014 Deck Builder   |
+|                                              |   <https://www.slightlymagic.net/forum/           |
+|                                              |   viewtopic.php?f=99&t=10999>`_ supports Forge    |
+|                                              |   deck format                                     |
++----------------------------------------------+---------------------------------------------------+
+| **Filters**                                                                                      |
++----------------------------------------------+---------------------------------------------------+
+| One-click **filter buttons**                 | .. image::  ../raw/master/out/help/s/             |
+| let you **instantly filter**                 |             filter_buttons.jpg                    |
+| cards by common properties such              |    :target: ../raw/master/out/help/l/             |
+| as abilities ``Flying``,                     |             filter_buttons.jpg                    |
+| ``Haste``, type, manacost and                |                                                   |
+| so on.                                       |                                                   |
+|                                              |                                                   |
+| `details <3.-Filter-buttons>`_               |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| **Search by text** in `Lucene                | .. image::  ../raw/master/out/help/s/             |
+| query language <https://lucene.              |             search_intellisense.jpg               |
+| apache.org/core/2_9_4/querypars              |    :target: ../raw/master/out/help/l/             |
+| ersyntax.html>`_. Search string              |             search_intellisense.jpg               |
+| supports *syntax highlighting*               |                                                   |
+| and *intellisense*.                          |                                                   |
+|                                              |                                                   |
+| `details <4.-Search-text>`_                  |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| Filter by **legality**                       | .. image::  ../raw/master/out/help/s/             |
+|                                              |             filter_legality.jpg                   |
+|                                              |    :target: ../raw/master/out/help/l/             |
+|                                              |             filter_legality.jpg                   |
++----------------------------------------------+---------------------------------------------------+
+| Filter by                                    | .. image::  ../raw/master/out/help/s/             |
+|                                              |             filter_manager.jpg                    |
+| **cards in your collection**                 |    :target: ../raw/master/out/help/l/             |
+|                                              |             filter_manager.jpg                    |
++----------------------------------------------+---------------------------------------------------+
+| Filter by                                    | .. image::  ../raw/master/out/help/s/             |
+| **cards in your deck**                       |             filter_manager.jpg                    |
+|                                              |    :target: ../raw/master/out/help/l/             |
+|                                              |             filter_manager.jpg                    |
++----------------------------------------------+---------------------------------------------------+
+| Choose between AND / OR                      | .. image::  ../raw/master/out/help/s/             |
+| operators to combine filters                 |             filter_manager.jpg                    |
+|                                              |    :target: ../raw/master/out/help/l/             |
+|                                              |             filter_manager.jpg                    |
++----------------------------------------------+---------------------------------------------------+
+| Show or hide card                            | .. image::  ../raw/master/out/help/s/             |
+| **duplicates** in search                     |             show_duplicate.jpg                    |
+| result. Namesakes can be                     |    :target: ../raw/master/out/help/s/             |
+| confusing when creating a deck               |             show_duplicate.jpg                    |
+| or building some statistics.                 |                                                   |
+| But sometimes you want to put                |                                                   |
+| into your deck a specific                    |                                                   |
+| version of a beautiful island.               |                                                   |
+|                                              |                                                   |
+| Check ``Show duplicates``                    |                                                   |
+| button to show all variants of               |                                                   |
+| a card.                                      |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| **Sort** by most fields, sort                | .. image::  ../raw/master/out/help/s/             |
+| by **multiple** fields.                      |             sort.jpg                              |
+|                                              |    :target: ../raw/master/out/help/l/             |
+| `details <5.-Sort>`_                         |             sort.jpg                              |
++----------------------------------------------+---------------------------------------------------+
+| Statistics charts.                           | .. image::  ../raw/master/out/help/s/             |
+|                                              |             statisitcs_manacurve.jpg              |
+| _`details                                    |    :target: ../raw/master/out/help/l/             |
+| <7.-Statistics-charts>`_                     |             statisitcs_manacurve.jpg              |
++----------------------------------------------+---------------------------------------------------+
+| Zoom.                                        | .. image::  ../raw/master/out/help/s/             |
+| `details <6.-Zoom>`_                         |             Ixalan_small.jpg                      |
+|                                              |    :target: ../raw/master/out/help/l/             |
+|                                              |             Ixalan_small.jpg                      |
++----------------------------------------------+---------------------------------------------------+
+| Showing *card back* for flipped              | `details <6.-Zoom>`_                              |
+| cards or *meld pair* / *melded*              |                                                   |
+| card for meld cards                          |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| **Undo / redo** changes in                   | .. image::  ../raw/master/out/help/s/             |
+| deck, filters and so on. Works               |             undo.jpg                              |
+| even after closing the program               |    :target: ../raw/master/out/help/l/             |
+| and starting it again.                       |             undo.jpg                              |
+|                                              |                                                   |
+| `details <2.-Deck-and-Collectio              |                                                   |
+| n-Editor#undo--redo-buttons>`_               |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| **Translations to all                        | .. image::  ../raw/master/out/help/s/             |
+| languages** supported by                     |             translations.jpg                      |
+| Gatherer. Including russian,                 |    :target: ../raw/master/out/help/l/             |
+| spanish, portugal and etc.                   |             translations.jpg                      |
++----------------------------------------------+---------------------------------------------------+
+| **Printing proxies** on A4                   | .. image::  ../raw/master/out/help/s/             |
+| paper                                        |             proxy.jpg                             |
+|                                              |    :target: ../raw/master/out/help/l/             |
+|                                              |             proxy.jpg                             |
++----------------------------------------------+---------------------------------------------------+
+| **Tooltips** on most user                    |                                                   |
+| interface elements                           |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| Search result **highlighting**               | .. image::  ../raw/master/out/help/s/             |
+|                                              |             Filter_example.jpg                    |
+|                                              |    :target: ../raw/master/out/help/l/             |
+|                                              |             Filter_example.jpg                    |
++----------------------------------------------+---------------------------------------------------+
+| Using images from Mtgdb.Gui in               | `details <9.-Using-custom-images#                 |
+| Forge. With High Quality images              | export-images-to-forge>`_                         |
+| anything gets prettier :)                    |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| Using card images you already                | `details <9.-Using-custom-images#                 |
+| have with Mtgdb.Gui                          | i-already-have-card-images-somewhere-on-my-pc     |
+|                                              | -how-do-i-make-mtgdbgui-use-them>`_               |
++----------------------------------------------+---------------------------------------------------+
+| Showing the last card removed                | The people who used Magic Duel's online deck      |
+| from deck in search result even              | builder will understand me. It is such an         |
+| if it doesn't matches filter                 | annoying thing when you have a filter, then       |
+|                                              | you remove a card, and you cannot quickly         |
+|                                              | undo as the card disappears from search           |
+|                                              | result.                                           |
++----------------------------------------------+---------------------------------------------------+
+| **This help** can also be                    |                                                   |
+| considered a feature worth                   |                                                   |
+| mentioning                                   |                                                   |
++----------------------------------------------+---------------------------------------------------+
