@@ -13,12 +13,12 @@ Mtgdb.Gui is a *Windows* application to search MTG cards, build decks and keep t
 | Deck editor | [details](2.-Deck-and-Collection-Editor) |
 | Collection editor | [details](2.-Deck-and-Collection-Editor) |
 | Supported deck formats |  |
-|  | [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26) |
-|  | [Magarena](http://www.slightlymagic.net/forum/viewforum.php?f=82) |
-|  | [XMage](https://www.slightlymagic.net/forum/viewforum.php?f=70) |
-|  | [Magic The Gathering Online](../wiki/2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online) |
-|  | [Cockatrice](https://cockatrice.github.io/) supports the deck format used by Magarena |
-|  | [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999). [patched version](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467) supports Forge deck format |
+| [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26) ||
+| [Magarena](http://www.slightlymagic.net/forum/viewforum.php?f=82) ||
+| [XMage](https://www.slightlymagic.net/forum/viewforum.php?f=70) ||
+| [Magic The Gathering Online](../wiki/2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online) ||
+| [Cockatrice](https://cockatrice.github.io/) | supports the deck format used by Magarena |
+| [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) | [patched version](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467) supports Forge deck format |
 | **Filters** |  |
 | One-click **filter buttons** let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. [details](3.-Filter-buttons) | [![filter buttons](../raw/master/output/help/img/filter_buttons.jpg)](../raw/master/output/help/img/filter_buttons.jpg) |
 | **Search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). Search string supports _syntax highlighting_ and _intellisense_. [details](4.-Search-text) | [![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg) |
