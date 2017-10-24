@@ -6,8 +6,8 @@ Mtgdb.Gui is a *Windows* application to search MTG cards, build decks and keep t
 
 | feature | illustration |
 |---------|--------------|
-| Database contains all MTG sets up to _**Ixalan**_ and _**Commander 2017**_ | [![Mtgdb.Gui user interface](../raw/master/output/help/img/Ixalan_crop.jpg)](../raw/master/output/help/img/Ixalan_crop.jpg) |
-| **Built-in update.** Images, data and the program itself are updated from `Update` window | [![update](../raw/master/output/help/img/update_window.jpg)](../raw/master/output/help/img/update_window.jpg) |
+| Database contains all MTG sets up to _**Ixalan**_ and _**Commander 2017**_ | [![Mtgdb.Gui user interface](../raw/master/output/help/img_small/Ixalan_crop.jpg)](../raw/master/output/help/img/Ixalan_crop.jpg) |
+| **Built-in update.** Images, data and the program itself are updated from `Update` window | [![update](../raw/master/output/help/img_small/update_window.jpg)](../raw/master/output/help/img/update_window.jpg) |
 | Import collection from _**Magic The Gathering Online**_. You can also load and save *decks* in MTGO-compatible format. | [details](2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online) |
 | Drag-n-drop and copy-paste deck to _**instantly import deck from websites**_ and external applications. | [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites) |
 | Deck editor | [details](2.-Deck-and-Collection-Editor) |
@@ -20,22 +20,22 @@ Mtgdb.Gui is a *Windows* application to search MTG cards, build decks and keep t
 | [Cockatrice](https://cockatrice.github.io/) | supports the deck format used by Magarena |
 | [Riiak's DotP 2014 Deck Builder v1.5.0.3](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999) | [patched version](https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467) supports Forge deck format |
 | **Filters** |  |
-| One-click **filter buttons** let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. [details](3.-Filter-buttons) | [![filter buttons](../raw/master/output/help/img/filter_buttons.jpg)](../raw/master/output/help/img/filter_buttons.jpg) |
-| **Search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). Search string supports _syntax highlighting_ and _intellisense_. [details](4.-Search-text) | [![search intellisense](../raw/master/output/help/img/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg) |
-| Filter by **legality** | [![filter legality](../raw/master/output/help/img/filter_legality.jpg)](../raw/master/output/help/img/filter_legality.jpg) |
-| Filter by **cards in your collection** | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
-| Filter by **cards in your deck** | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
-| Choose between AND / OR operators to combine filters | [![filter manager](../raw/master/output/help/img/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
-| Show or hide card **duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card. | [![show duplicates](../raw/master/output/help/img/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg)  |
-| **Sort** by most fields, sort by **multiple** fields. [details](5.-Sort) | [![sort](../raw/master/output/help/img/sort.jpg)](../raw/master/output/help/img/sort.jpg) |
-| Statistics charts. [details](6.-Statistics-charts) | [![mana curve](../raw/master/output/help/img/statisitcs_manacurve.jpg)](../raw/master/output/help/img/statisitcs_manacurve.jpg) |
-| Zoom. [details](6.-Zoom) | [![zoom](../raw/master/output/help/img/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
+| One-click **filter buttons** let you instantly filter cards by common properties such as abilities `Flying`, `Haste`, type, manacost and so on. [details](3.-Filter-buttons) | [![filter buttons](../raw/master/output/help/img_small/filter_buttons.jpg)](../raw/master/output/help/img/filter_buttons.jpg) |
+| **Search by text** in [Lucene query language](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html). Search string supports _syntax highlighting_ and _intellisense_. [details](4.-Search-text) | [![search intellisense](../raw/master/output/help/img_small/search_intellisense.jpg)](../raw/master/output/help/img/search_intellisense.jpg) |
+| Filter by **legality** | [![filter legality](../raw/master/output/help/img_small/filter_legality.jpg)](../raw/master/output/help/img/filter_legality.jpg) |
+| Filter by **cards in your collection** | [![filter manager](../raw/master/output/help/img_small/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
+| Filter by **cards in your deck** | [![filter manager](../raw/master/output/help/img_small/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
+| Choose between AND / OR operators to combine filters | [![filter manager](../raw/master/output/help/img_small/filter_manager.jpg)](../raw/master/output/help/img/filter_manager.jpg) |
+| Show or hide card **duplicates** in search result. Namesakes can be confusing when creating a deck or building some statistics. But sometimes you want to put into your deck a specific version of a beautiful island. Check `Show duplicates` button to show all variants of a card. | [![show duplicates](../raw/master/output/help/img_small/show_duplicate.jpg)](../raw/master/output/help/img/show_duplicate.jpg)  |
+| **Sort** by most fields, sort by **multiple** fields. [details](5.-Sort) | [![sort](../raw/master/output/help/img_small/sort.jpg)](../raw/master/output/help/img/sort.jpg) |
+| Statistics charts. [details](6.-Statistics-charts) | [![mana curve](../raw/master/output/help/img_small/statisitcs_manacurve.jpg)](../raw/master/output/help/img/statisitcs_manacurve.jpg) |
+| Zoom. [details](6.-Zoom) | [![zoom](../raw/master/output/help/img_small/Ixalan_small.jpg)](../raw/master/output/help/img/Ixalan_small.jpg) |
 | Showing *card back* for flipped cards or *meld pair* / *melded* card for meld cards | [details](6.-Zoom) |
-| Undo / redo changes in deck, filters and so on. Works even after closing the program and starting it again. [details](2.-Deck-and-Collection-Editor#undo--redo-buttons) | [![undo redo](../raw/master/output/help/img/undo.jpg)](../raw/master/output/help/img/undo.jpg) |
+| Undo / redo changes in deck, filters and so on. Works even after closing the program and starting it again. [details](2.-Deck-and-Collection-Editor#undo--redo-buttons) | [![undo redo](../raw/master/output/help/img_small/undo.jpg)](../raw/master/output/help/img/undo.jpg) |
 | **Translations to all languages** supported by Gatherer. Including russian, spanish, portugal and etc. |[![](../raw/master/output/help/img/translations.jpg)](../raw/master/output/help/img/translations.jpg) |
-| Printing proxies  is supported by exporting deck to images printable on A4 paper | [![proxy](../raw/master/output/help/img/proxy.jpg)](../raw/master/output/help/img/proxy.jpg) |
+| Printing proxies  is supported by exporting deck to images printable on A4 paper | [![proxy](../raw/master/output/help/img_small/proxy.jpg)](../raw/master/output/help/img/proxy.jpg) |
 | Tooltips on most user interface elements |  |
-| Search result highlighting | [![Filter buttons example](../raw/master/output/help/img/Filter_example.jpg)](../raw/master/output/help/img/Filter_example.jpg) |
+| Search result highlighting | [![Filter buttons example](../raw/master/output/help/img_small/Filter_example.jpg)](../raw/master/output/help/img/Filter_example.jpg) |
 | Using images from Mtgdb.Gui in Forge. With High Quality images enything gets prettier :) | [details](9.-Using-custom-images#export-images-to-forge) |
 | Using card images you already have with Mtgdb.Gui | [details](9.-Using-custom-images#i-already-have-card-images-somewhere-on-my-pc-how-do-i-make-mtgdbgui-use-them) |
 | Showing the last card added / removed to deck in search result even if it doesn't matches filter | The people who used Magic Duel's online deck builder will understand me. It is such an annoying thing when you have a filter, then you remove a card, and you cannot quickly undo as the card disappears from search result. This is not going to happen in Mtgdb.Gui! |
