@@ -12,7 +12,7 @@ Mtgdb.Gui is a *Windows* application to search MTG cards, build decks and keep t
 | Drag-n-drop and copy-paste deck to _**instantly import deck from websites**_ and external applications. | [details](2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites) |
 | Deck editor | [details](2.-Deck-and-Collection-Editor) |
 | Collection editor | [details](2.-Deck-and-Collection-Editor) |
-| Supported deck formats |  |
+| **Supported deck formats** |  |
 | [Forge](http://www.slightlymagic.net/forum/viewforum.php?f=26) ||
 | [Magarena](http://www.slightlymagic.net/forum/viewforum.php?f=82) ||
 | [XMage](https://www.slightlymagic.net/forum/viewforum.php?f=70) ||
