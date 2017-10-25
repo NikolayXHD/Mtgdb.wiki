@@ -106,18 +106,18 @@
 | a card.                                      |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | **Sort** by most fields, sort                | .. image::  ../raw/master/out/help/s/             |
-| by **multiple** fields.                      |             sort.jpg                              |
+| by **multiple** fields                       |             sort.jpg                              |
 |                                              |    :target: ../raw/master/out/help/l/             |
 | `details <5.-Sort>`_                         |             sort.jpg                              |
 +----------------------------------------------+---------------------------------------------------+
-| Statistics charts.                           | .. image::  ../raw/master/out/help/s/             |
+| Statistics charts                            | .. image::  ../raw/master/out/help/s/             |
 |                                              |             statisitcs_manacurve.jpg              |
 | `details <7.-Statistics-charts>`_            |    :target: ../raw/master/out/help/l/             |
 |                                              |             statisitcs_manacurve.jpg              |
 +----------------------------------------------+---------------------------------------------------+
-| Zoom.                                        | .. image::  ../raw/master/out/help/s/             |
-| `details <6.-Zoom>`_                         |             Ixalan_small.jpg                      |
-|                                              |    :target: ../raw/master/out/help/l/             |
+| Zoom                                         | .. image::  ../raw/master/out/help/s/             |
+|                                              |             Ixalan_small.jpg                      |
+| `details <6.-Zoom>`_                         |    :target: ../raw/master/out/help/l/             |
 |                                              |             Ixalan_small.jpg                      |
 +----------------------------------------------+---------------------------------------------------+
 | Showing *card back* for flipped              | `details <6.-Zoom>`_                              |
