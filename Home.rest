@@ -81,16 +81,16 @@
 |                                              |             filter_manager.jpg                    |
 | **cards in your collection**                 |    :target: ../raw/master/out/help/l/             |
 |                                              |             filter_manager.jpg                    |
-+----------------------------------------------+---------------------------------------------------+
-| Filter by                                    | .. image::  ../raw/master/out/help/s/             |
-| **cards in your deck**                       |             filter_manager.jpg                    |
-|                                              |    :target: ../raw/master/out/help/l/             |
-|                                              |             filter_manager.jpg                    |
-+----------------------------------------------+---------------------------------------------------+
-| Choose between AND / OR                      | .. image::  ../raw/master/out/help/s/             |
-| operators to combine filters                 |             filter_manager.jpg                    |
-|                                              |    :target: ../raw/master/out/help/l/             |
-|                                              |             filter_manager.jpg                    |
++----------------------------------------------+                                                   |
+| Filter by                                    |                                                   |
+| **cards in your deck**                       |                                                   |
+|                                              |                                                   |
+|                                              |                                                   |
++----------------------------------------------+                                                   |
+| Choose between AND / OR                      |                                                   |
+| operators to combine filters                 |                                                   |
+|                                              |                                                   |
+|                                              |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Show or hide card                            | .. image::  ../raw/master/out/help/s/             |
 | **duplicates** in search                     |             show_duplicate.jpg                    |
@@ -144,7 +144,7 @@
 +----------------------------------------------+---------------------------------------------------+
 | **Tooltips** on most user                    |                                                   |
 | interface elements                           |                                                   |
-+----------------------------------------------+---------------------------------------------------+
++----------------------------------------------+                                                   |
 | Search result **highlighting**               | .. image::  ../raw/master/out/help/s/             |
 |                                              |             Filter_example.jpg                    |
 |                                              |    :target: ../raw/master/out/help/l/             |
