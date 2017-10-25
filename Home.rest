@@ -112,8 +112,8 @@
 +----------------------------------------------+---------------------------------------------------+
 | Statistics charts.                           | .. image::  ../raw/master/out/help/s/             |
 |                                              |             statisitcs_manacurve.jpg              |
-| _`details                                    |    :target: ../raw/master/out/help/l/             |
-| <7.-Statistics-charts>`_                     |             statisitcs_manacurve.jpg              |
+| `details <7.-Statistics-charts>`_            |    :target: ../raw/master/out/help/l/             |
+|                                              |             statisitcs_manacurve.jpg              |
 +----------------------------------------------+---------------------------------------------------+
 | Zoom.                                        | .. image::  ../raw/master/out/help/s/             |
 | `details <6.-Zoom>`_                         |             Ixalan_small.jpg                      |
