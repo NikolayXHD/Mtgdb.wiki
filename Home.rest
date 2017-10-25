@@ -94,7 +94,7 @@
 +----------------------------------------------+---------------------------------------------------+
 | Show or hide card                            | .. image::  ../raw/master/out/help/s/             |
 | **duplicates** in search                     |             show_duplicate.jpg                    |
-| result. Namesakes can be                     |    :target: ../raw/master/out/help/s/             |
+| result. Namesakes can be                     |    :target: ../raw/master/out/help/l/             |
 | confusing when creating a deck               |             show_duplicate.jpg                    |
 | or building some statistics.                 |                                                   |
 | But sometimes you want to put                |                                                   |
