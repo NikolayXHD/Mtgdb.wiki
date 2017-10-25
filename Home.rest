@@ -26,7 +26,7 @@
 +----------------------------------------------+---------------------------------------------------+
 | Drag-n-drop and copy-paste deck              | `details <2.1-Drag-n-drop-and-paste-              |
 | to **instantly import deck from              | from-Clipboard-to-import--decks-from              |
-| websites** and external                      | -websites                                         |
+| websites** and external                      | -websites>`_                                      |
 | applications                                 |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Deck editor                                  | `details <2.-Deck-and-Collection-Editor>`_        |
