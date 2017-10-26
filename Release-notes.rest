@@ -412,7 +412,7 @@ Fixed hanging tooltip when the program window is suddenly overlapped by another.
 2.0.3
 -----
 
-Documented possibility to reset filter buttons by ``middle``-``click``ing them. 
+Documented possibility to reset filter buttons by ``middle`` -clicking them. 
 Did you know this? :) It was allways there, but forgotten to mention in help files or tooltip.
 
 When Search string has focus but mouse is over search result or deck ``PageDown`` / ``PageUp`` / 
@@ -556,7 +556,7 @@ New options in new configuration file ``etc\Mtgdb.Gui.Display.xml``
 - ShowDeck Set this option to "False" to hide the deck area in the bottow of the window.
 
 - AllowPartialCards The purpose is to use window space effectively when the window size is small. If
-you want to see only cards that completely fit within the window set the option value to "False".
+  you want to see only cards that completely fit within the window set the option value to "False".
 
 - CardSize Controls the size of card image shown in search result
 
@@ -818,17 +818,18 @@ Search string intellisense bugfixes Increased size of artwork image in zoom
 -------
 
 Search text 
+
 - Added SetName, SetCode, ManaCost to fields looked up when field name not specified in
-search string 
+  search string 
 - Improved speed of applying search text without specifying a field. 
 - Improved painting highligted text to make higlighting of mana symbols clearly distinguishable 
 - Fixed not showing changed count after adding card to collection with ``Alt`` + ``right`` mouse 
-click
+  click
 
 Artwork images in zoom 
 
 - When zooming a card with available artwork image, the artwork image will
-be shown first.
+  be shown first.
 
 NOTE #1 If you'd like to help finding artworks you can upload images you've found to
 https://drive.google.com/drive/folders/0Bya9eEE3vIkEc1d6SFVDQjBFdGM?usp=sharing They will be
@@ -839,7 +840,7 @@ http://www.slightlymagic.net/forum/memberlist.php?mode=viewprofile&u=32434
 
 NOTE #2 Mtgdb.Gui currently does not download artwork images itself. To get the images, download
 them from https://mega.nz/#F!D0oViaiI!o9yX1aVdyDnZ6mPIOHM1VA to
-:raw-latex:`\images`:raw-latex:`\Artworks `directory
+``\images\Artworks`` directory
 
 NOTE #3 Artwork directory was added to config ``\etc\Mtgdb.Gui.xml``. If you have your custom
 ``\etc\Mtgdb.Gui.xml`` with overriden directories, you will need to copy the new directory setting.
@@ -918,7 +919,7 @@ Legality
 Search string fixes 
 
 - Fixed exception when trying to get field list intellisence when value still empty.
-For example typing ``leg:`` move caret left, ``Ctrl`` + ``Space`` would lead to this exception.
+  For example typing ``leg:`` move caret left, ``Ctrl`` + ``Space`` would lead to this exception.
 
 Duplicates
 
@@ -962,7 +963,7 @@ Showing card prices in search result.
 Added card prices to statistics window.
 
 - Added 2 report type buttons to statistics window. The report types are 
-    
+
   - Count In Deck 
   - the old one 
   - Mid Pricing Deck Total 
