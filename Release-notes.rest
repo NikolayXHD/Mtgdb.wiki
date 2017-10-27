@@ -1,3 +1,13 @@
+2.3.3
+-----
+
+Updated cards database from mtgjson.com. Added ``Ixalan block`` to legality menu.
+
+Reduced download size back to 54 Mb from 95Mb after fixing missing translations problem in `2.3.1 <#231>`_.
+
+* by optimizing indexes ~30MB
+* by scaling images myself, thus removing ImageMagick dependency ~ 12MB
+
 2.3.2
 -----
 
