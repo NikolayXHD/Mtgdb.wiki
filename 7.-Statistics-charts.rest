@@ -4,6 +4,12 @@ Deck mana curve
 .. image::  ../raw/master/out/help/l/statisitcs_manacurve.jpg
    :target: ../raw/master/out/help/l/statisitcs_manacurve.jpg
 
+Collection color / type breakdown
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image::  ../raw/master/out/help/l/chart-collection-all.jpg
+   :target: ../raw/master/out/help/l/chart-collection-all.jpg
+
 Deck price breakdown
 ~~~~~~~~~~~~~~~~~~~~
 
