@@ -1,3 +1,22 @@
+2.3.5
+-----
+
+More clipboard and Drag-n-drop commands
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Helps build deck for Sealed Deck match format in Forge, `detais <2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites#paste-menu-in-window-header>`_
+
+Statistics
+~~~~~~~~~~
+
+Added ``Color`` field to **Statistics charts** and **Search text**
+
+Added new **Statistics charts**, `screenshot <7.-Statistics-charts#collection-color--type-breakdown>`_
+
+- deck mana curve / color
+- deck color / type
+- collection color / type
+
 2.3.4
 -----
 
