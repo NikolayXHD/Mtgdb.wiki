@@ -58,8 +58,8 @@ For example you can quickly estimate color distribution within available cards:
 You can further estimate color distribution within the cards that have the synergy you are looking
 for:
 
-.. image::  ../raw/master/out/help/s/chart-narrow-collection.jpg
-   :target: ../raw/master/out/help/l/chart-narrow-collection.jpg
+.. image::  ../raw/master/out/help/s/Chart-narrow-collection.jpg
+   :target: ../raw/master/out/help/l/Chart-narrow-collection.jpg
 
 .. image::  ../raw/master/out/help/s/chart-collection-filtered.jpg
    :target: ../raw/master/out/help/l/chart-collection-filtered.jpg
