@@ -41,7 +41,7 @@ and voila - you are working with the 90 cards from Sealed deck boosters to build
 
 - In Forge select and copy (``Ctrl`` + ``C``) cards in List View mode.
 
-  .. image::  ../raw/master/out/help/s/chart-copy-forge.jpg
+  .. image::  ../raw/master/out/help/l/chart-copy-forge.jpg
      :target: ../raw/master/out/help/l/chart-copy-forge.jpg
 
 - In Mtgdb.Gui 
