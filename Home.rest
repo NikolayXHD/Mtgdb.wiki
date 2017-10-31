@@ -34,6 +34,12 @@
 | Collection editor                            | `details <2.-Deck-and-Collection-Editor           |
 |                                              | #collection-editing>`_                            |
 +----------------------------------------------+---------------------------------------------------+
+| Sample hand, draw and mulligan simulation    | .. image::  ../raw/master/out/help/l/             |
+|                                              |             sample-hand.jpg                       |
+|                                              |    :target: ../raw/master/out/help/l/             |
+| `details <2.-Deck-and-Collection-Editor      |             sample-hand.jpg                       |
+| #sample-hand-draw-and-mulligan-simulation>`_ |                                                   |
++----------------------------------------------+---------------------------------------------------+
 | Supported deck formats                       | | `Forge <http://www.slightlymagic.net            |
 |                                              |   /forum/viewforum.php?f=26>`_                    |
 |                                              | | `Magarena <http://www.slightlymagic.net         |
