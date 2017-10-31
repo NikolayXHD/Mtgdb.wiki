@@ -35,6 +35,12 @@ Collection editing
 | add / remove 4 cards from collection   | ``Ctrl`` + ``Alt`` + ``Right`` / ``Middle`` mouse click |
 +----------------------------------------+---------------------------------------------------------+
 
+Sample hand, Draw and Mulligan simulation
+-----------------------------------------
+
+.. image::  ../raw/master/out/help/l/sample-hand.jpg
+   :target: ../raw/master/out/help/l/sample-hand.jpg
+
 Undo / redo buttons
 -------------------
 
