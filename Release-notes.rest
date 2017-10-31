@@ -1,3 +1,22 @@
+2.3.6
+-----
+
+Random hand and mulligan simulation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+``Sample hand`` tab was added to the right of ``Sideboard`` zone selector. 
+`details <2.-Deck-and-Collection-Editor#sample-hand-draw-and-mulligan-simulation>`_
+
+Prohibit mode in Filter manager
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+For example if Filter buttons are in prohibited mode the search result will only show cards that do *not* match filter buttons.
+
+Fixed replacing *aftermath* card images in Forge
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In Forge these card images have ``»`` separating names.
+
 2.3.5
 -----
 
