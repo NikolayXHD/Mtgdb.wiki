@@ -1,3 +1,10 @@
+2.3.7
+-----
+
+Updated prices
+
+Fixed minor intellisense bugs
+
 2.3.6
 -----
 
