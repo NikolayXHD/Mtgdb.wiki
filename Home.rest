@@ -148,9 +148,11 @@
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             proxy.jpg                             |
 +----------------------------------------------+---------------------------------------------------+
-| **Tooltips** on most user                    |                                                   |
-| interface elements                           |                                                   |
-+----------------------------------------------+                                                   |
+| **Tooltips** on most user                    | .. image::  ../raw/master/out/help/s/             |
+| interface elements                           |             sort.jpg                              |
+|                                              |    :target: ../raw/master/out/help/l/             |
+|                                              |             sort.jpg                              |
++----------------------------------------------+---------------------------------------------------+
 | Search result **highlighting**               | .. image::  ../raw/master/out/help/s/             |
 |                                              |             Filter_example.jpg                    |
 |                                              |    :target: ../raw/master/out/help/l/             |
