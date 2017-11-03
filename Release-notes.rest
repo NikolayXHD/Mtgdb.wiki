@@ -4,13 +4,19 @@
 Added some missing card prices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-for ~700 cards including all aftermath cards. These cards have no ``mciNumber`` in data from mtgjson.com, but they have 
+for ~700 cards including all aftermath cards. These cards have no ``mciNumber`` in data from mtgjson.com, but they do have 
 actual pages in `magiccards.info <http://magiccards.info>`_ with urls derived from ``number`` field.
 
 Search input
 ~~~~~~~~~~~~
 
 Fixed caret positioning on first click.
+
+Special meaning of wildcards ``?`` and ``*`` in range query even when it's not numeric but textual. ::
+
+    releasedate: [2017\-01\-01 TO *]
+
+is interpreted as ``ReleaseDate >= 2017-01-01`` rather than ``2017-01-01 <= ReleaseDate <= *``, with * meaning literally star character.
 
 Redrawn zoom icon
 ~~~~~~~~~~~~~~~~~
