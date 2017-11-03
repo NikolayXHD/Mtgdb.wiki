@@ -1,3 +1,22 @@
+2.3.8
+-----
+
+Added some missing card prices
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+for ~700 cards including all aftermath cards. These cards have no ``mciNumber`` in data from mtgjson.com, but they have 
+actual pages in `magiccards.info <http://magiccards.info>`_ with urls derived from ``number`` field.
+
+Search input
+~~~~~~~~~~~~
+
+Fixed caret positioning on first click.
+
+Redrawn zoom icon
+~~~~~~~~~~~~~~~~~
+
+to make it more distinguishable over card pictures.
+
 2.3.7
 -----
 
