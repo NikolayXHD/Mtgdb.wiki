@@ -10,7 +10,7 @@ actual pages in `magiccards.info <http://magiccards.info>`_ with urls derived fr
 Search input
 ~~~~~~~~~~~~
 
-Fixed caret positioning on first click.
+Fixed caret positioning on first click
 
 Fixed ``Esc`` not hiding intellisense
 
