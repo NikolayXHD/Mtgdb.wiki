@@ -12,6 +12,8 @@ Search input
 
 Fixed caret positioning on first click.
 
+Fixed ``Esc`` not hiding intellisense
+
 Special meaning of wildcards ``?`` and ``*`` in range query even when it's not numeric but textual. ::
 
     releasedate: [2017\-01\-01 TO *]
