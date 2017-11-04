@@ -18,7 +18,7 @@ or
 
     Mtgdb.Util.exe -forge -set AKH
 
-to replace images only specific set
+to replace images in a specific set
 
 Forge is a very feature-rich application to play Magic The Gaghering see more at
 http://www.slightlymagic.net/forum/viewforum.php?f=26
