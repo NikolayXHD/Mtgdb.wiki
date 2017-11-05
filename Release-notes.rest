@@ -17,8 +17,11 @@ Drag-n-drop files and text over tabs
 
 - Deck zone switches when dragging a file or text over it. Previously this only worked when dragging a card from Mtgdb.Gui.
 - The same works with tab headers in window title.
-- Fixed crash when dropping deck before the cards loading is complete. Now loading the decks from dropped files or text
-is delayed until the card loading process completes.
+
+Fixed crash when dropping deck file or text before cards are loaded
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Now loading the decks is delayed until the loading process completes.
 
 Fixed requiring deck name 
 ~~~~~~~~~~~~~~~~~~~~~~~~~
