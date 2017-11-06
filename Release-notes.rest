@@ -1,3 +1,8 @@
+2.4.0
+-----
+
+Fixed obsolete legalities for Standard format in mtgjson.com data
+
 2.3.9
 -----
 
