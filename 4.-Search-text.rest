@@ -64,7 +64,7 @@ Syntax
 |                          |                                      | inclusive boundary. square     |
 |                          |                                      | ``]`` brace makes it inclusive:|
 |                          |                                      |                                |
-|                          |                                      | ``0 < ManaCost <= 2``          |
+|                          |                                      | 0 < ``ManaCost`` <= 2          |
 +--------------------------+--------------------------------------+--------------------------------+
 | range search with text   | ``Name:[a TO ced]``                  | any word which lies between    |
 |                          |                                      | 'a' and 'ced' in               |
