@@ -4,7 +4,8 @@
 Syntax
 ------
 
-| Search text uses `Lucene query language <https://lucene.apache.org/core/2_9_4/queryparsersyntax.html>`_.
+| Search text uses `Lucene query language <https://lucene.apache.org/core/4_0_0/queryparser/org/
+                   apache/lucene/queryparser/classic/package-summary.html#package_description>`_.
 | Searching is case-INsensitive.
 |
 
