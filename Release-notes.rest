@@ -1,3 +1,25 @@
+3.0.0
+-----
+
+Search text migrated from Lucene.Net 3.0.2 to 4.0.8
+---------------------------------------------------
+
+- Search by **regular expression**: ``nameen:/[ab]nge.{1,2}|demon/``. forward slashes ``/`` delimit
+regular expression boundaries.
+
+- Mixing open and closed boundaries in range query:
+``ManaCost:{0 TO 2]`` means 0 < ``ManaCost`` <= 2
+
+- fixed some minor intellisense bugs
+
+- fixed incorrectly parsing escaped wildcard. In query: ``power:*\*`` escaped wildcard was
+treated as non escaped.
+
+mana symbol icons
+-----------------
+
+Added icons for ``{½}`` ``{∞}`` ``{100}`` ``{1000000}``
+
 2.4.0
 -----
 
@@ -20,7 +42,8 @@ The same scope applies to ``clear`` button in window title.
 Drag-n-drop files and text over tabs
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-- Deck zone switches when dragging a file or text over it. Previously this only worked when dragging a card from Mtgdb.Gui.
+- Deck zone switches when dragging a file or text over it. Previously this only worked when 
+  dragging a card from Mtgdb.Gui.
 - The same works with tab headers in window title.
 
 Fixed crash when dropping deck file or text before cards are loaded
@@ -39,8 +62,9 @@ when loading a deck in XMage format.
 Added some missing card prices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-for ~700 cards including all aftermath cards. These cards have no ``mciNumber`` in data from mtgjson.com, but they do have 
-actual pages in `magiccards.info <http://magiccards.info>`_ with urls derived from ``number`` field.
+for ~700 cards including all aftermath cards. These cards have no ``mciNumber`` in data from 
+mtgjson.com, but they do have actual pages in `magiccards.info <http://magiccards.info>`_ with 
+urls derived from ``number`` field.
 
 Search input
 ~~~~~~~~~~~~
@@ -49,11 +73,13 @@ Fixed wrong caret (user input) location on first click
 
 Fixed ``Esc`` not hiding intellisense
 
-Special meaning of wildcards ``?`` and ``*`` in range query even when it's not numeric but textual. ::
+Special meaning of wildcards ``?`` and ``*`` in range query even when it's not numeric but textual.
+ ::
 
     releasedate: [2017\-01\-01 TO *]
 
-is interpreted as ``ReleaseDate >= 2017-01-01`` rather than ``2017-01-01 <= ReleaseDate <= *``, with * meaning literally star character.
+is interpreted as ``ReleaseDate >= 2017-01-01`` rather than ``2017-01-01 <= ReleaseDate <= *``, 
+with * meaning literally star character.
 
 Redrawn zoom icon
 ~~~~~~~~~~~~~~~~~
@@ -79,7 +105,8 @@ Random hand and mulligan simulation
 Prohibit mode in Filter manager
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-For example if Filter buttons are in prohibited mode the search result will only show cards that do *not* match filter buttons.
+For example if Filter buttons are in prohibited mode the search result will only show cards that 
+do *not* match filter buttons.
 
 Fixed replacing *aftermath* card images in Forge
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -92,7 +119,8 @@ In Forge these card images have ``»`` separating names.
 More clipboard and Drag-n-drop commands
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Helps build deck for Sealed Deck match format in Forge, `detais <2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites#paste-menu-in-window-header>`_
+Helps build deck for Sealed Deck match format in Forge,
+`detais <2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites#paste-menu-in-window-header>`_
 
 Statistics
 ~~~~~~~~~~
