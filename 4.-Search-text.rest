@@ -56,7 +56,7 @@ Syntax
 | Range search             | ``powerNum:[1 TO 4]``                | correctly filters number       |
 |                          |                                      | fields. No power 11 cards will |
 |                          |                                      | appear between 1 and 4         |
-|                          |--------------------------------------+--------------------------------+
+|                          +--------------------------------------+--------------------------------+
 |                          | ``PricingMid:{100 TO *}``            | searches cards with price      |
 |                          |                                      | strictly > than 100$           |
 |                          +--------------------------------------+--------------------------------+
