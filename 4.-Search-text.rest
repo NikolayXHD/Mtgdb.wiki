@@ -37,8 +37,8 @@ Syntax
 | character                |                                      | ``su`` that has at least 6     |
 |                          |                                      | characters                     |
 +--------------------------+--------------------------------------+--------------------------------+
-| Search by regular        | ``search: nameen:/[ab]nge.{1,2}|     | forward slashes ``/`` delimit  |
-| expression               |   demon/``                           | regular expression boundaries  |
+| Search by **regular      | ``nameen:/[ab]nge.{1,2}|demon/``     | forward slashes ``/`` delimit  |
+| expression**             |                                      | regular expression boundaries  |
 +--------------------------+--------------------------------------+--------------------------------+
 | search by approximate    | ``nevniniral~``                      | returns                        |
 | spelling                 |                                      | Nevin\ **Y**\ rral's Disk and  |
