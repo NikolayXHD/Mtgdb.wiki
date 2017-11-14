@@ -2,7 +2,7 @@
 -----
 
 Search text migrated from Lucene.Net 3.0.2 to 4.0.8
----------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - Search by **regular expression**: ``nameen:/[ab]nge.{1,2}|demon/``. forward slashes ``/`` delimit
 regular expression boundaries.
@@ -16,7 +16,7 @@ regular expression boundaries.
 treated as non escaped.
 
 mana symbol icons
------------------
+~~~~~~~~~~~~~~~~~
 
 Added icons for ``{½}`` ``{∞}`` ``{100}`` ``{1000000}``
 
