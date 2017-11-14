@@ -4,18 +4,26 @@
 Search text migrated from Lucene.Net 3.0.2 to 4.0.8
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-- Search by **regular expression**: ``nameen:/[ab]nge.{1,2}|demon/``. forward slashes ``/`` delimit
-regular expression boundaries.
+- Search by **regular expression** :: 
+    
+   nameen:/[ab]nge.{1,2}|demon/
 
-- Mixing open and closed boundaries in range query:
-``ManaCost:{0 TO 2]`` means 0 < ``ManaCost`` <= 2
+  forward slashes ``/`` delimit regular expression boundaries.
+- Mixing open and closed boundaries in range query ::
+    
+   ManaCost:{0 TO 2]
+  
+  means 0 < ``ManaCost`` <= 2
 
-- fixed some minor intellisense bugs
+- Fixed some minor intellisense bugs
 
-- fixed incorrectly parsing escaped wildcard. In query: ``power:*\*`` escaped wildcard was
-treated as non escaped.
+- Fixed incorrectly parsing escaped wildcard. In query ::
 
-mana symbol icons
+   power:*\* 
+  
+  escaped wildcard were treated as non escaped.
+
+Mana symbol icons
 ~~~~~~~~~~~~~~~~~
 
 Added icons for ``{½}`` ``{∞}`` ``{100}`` ``{1000000}``
