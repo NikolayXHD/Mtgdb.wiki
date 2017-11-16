@@ -3,7 +3,7 @@
 
 Fixed performance issue introduced in 3.0.0
 
-With non-empty search text e.g. ``angel*`` scrolling search result was extremely slow - many seconds
+With non-field-specific search text e.g. ``angel*`` scrolling search result was extremely slow - many seconds
 per page.
 
 3.0.0
