@@ -6,6 +6,19 @@
 +======================================+===============================+
 | zoom card image                      | ``left`` click                |
 +--------------------------------------+-------------------------------+
+| context menu on zoomed card.         | ``right`` click               |
+| use menu to                          |                               |
+|                                      |                               |
+| * edit or open in explorer the image |                               |
+| * enable / disable card duplicates   |                               |
+|   when cycling image variants        |                               |
+|                                      |                               |
+| Card duplicates are cards with the   |                               |
+| same name as zoomed one. Basic lands |                               |
+| always have duplicates in the same   |                               |
+| set. Many cards have duplicates in   |                               |
+| other sets                           |                               |
++--------------------------------------+-------------------------------+
 | zoom out                             | ``left`` click again          |
 +--------------------------------------+-------------------------------+
 | cycle card image variants            | mouse ``wheel`` when zoomed   |
