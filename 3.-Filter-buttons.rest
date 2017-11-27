@@ -30,6 +30,16 @@ Resetting
 
 To reset filter buttons group to it's default state click it using ``middle`` mouse button.
 
+Simplified checking / unchecking
+--------------------------------
+
+When ``Left`` clicking a value in some ``Button filters`` Mtgdb.Gui tries to apply complicated 
+usability logic. Use ``Right`` click to simply check / uncheck a value without affecting other values.
+
+Some filters apply complicated usability logic when you check / uncheck their values.
+For example when checking {R} in filter by ``ManaCost`` you also get checked phyrexian red {R/P}
+and mixed variants {R/2}, {R/W} and so on.
+
 Combining buttons with other filters
 ------------------------------------
 
