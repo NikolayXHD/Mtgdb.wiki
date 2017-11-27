@@ -6,8 +6,8 @@
 +======================================+===============================+
 | zoom card image                      | ``left`` click                |
 +--------------------------------------+-------------------------------+
-| context menu on zoomed card.         | ``right`` click               |
-| use menu to                          |                               |
+| Context menu on zoomed card.         | ``right`` click               |
+| Use menu to                          |                               |
 |                                      |                               |
 | * edit or open in explorer the image |                               |
 | * enable / disable card duplicates   |                               |
