@@ -25,9 +25,6 @@ Collection price breakdown
 Custom reports
 ~~~~~~~~~~~~~~
 
-.. image::  ../raw/master/out/help/l/statistics_custom.jpg
-   :target: ../raw/master/out/help/l/statistics_custom.jpg
-
 All predesigned reports were built *only* using settings that can be modified in User Inteface. As a
 result you can build your own entirely unique charts like **How many different artists were drawing
 MTG cards every year**
@@ -45,3 +42,7 @@ To create a custom report
 
 * setup sorting by argument / series / aggregate fields by clicking field captions
 * click ``Build!``
+
+
+.. image::  ../raw/master/out/help/l/statistics_custom.jpg
+   :target: ../raw/master/out/help/l/statistics_custom.jpg
