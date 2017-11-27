@@ -31,3 +31,17 @@ Custom reports
 All predesigned reports were built *only* using settings that can be modified in User Inteface. As a
 result you can build your own entirely unique charts like **How many different artists were drawing
 MTG cards every year**
+
+Customizing report is similar to creating Pivot Graph in **Microsoft Excel** or **Libre Office Calc**.
+
+To create a custom report
+
+* setup Argument fields - correspond to X axis
+* setup Series fields - correspond to different stacks in stacked bars.
+* setup Aggregate fields - aggreate field is used to produce Y value
+
+  - select aggregate type you need: ``sum``, ``count``, ``min``, ``max``, ``average`` by clicking
+    summary field caption
+
+* setup sorting by argument / series / aggregate fields by clicking field captions
+* click ``Build!``
