@@ -41,7 +41,7 @@ To create a custom report
 * setup Aggregate fields - aggreate field is used to produce Y value
 
   - select aggregate type you need: ``sum``, ``count``, ``min``, ``max``, ``average`` by clicking
-    summary field caption
+    aggregate field caption
 
 * setup sorting by argument / series / aggregate fields by clicking field captions
 * click ``Build!``
