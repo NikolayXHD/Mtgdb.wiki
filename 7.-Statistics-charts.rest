@@ -31,7 +31,7 @@ MTG cards every year**
 
 Customizing report is conceptually similar to creating Pivot Grid / Pivot Graph in **Microsoft Excel**
 or **Libre Office Calc**. In case you are not familiar with Pivot grids there is a 
-[Wikipedia page about pivot table](https://en.wikipedia.org/wiki/Pivot_table)
+`Wikipedia page about pivot table <https://en.wikipedia.org/wiki/Pivot_table>`_
 
 To create a custom graph
 
