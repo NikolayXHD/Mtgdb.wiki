@@ -1,3 +1,33 @@
+3.0.4
+-----
+
+Artwork scaling fix
+~~~~~~~~~~~~~~~~~~~
+
+Fixed an error in image scaling algorithm leading to some Artworks being shown in their original
+huge size.
+
+Search text bugfixes
+~~~~~~~~~~~~~~~~~~~~
+
+Fixed not parsing ``releasedate:[2016 TO *]`` query.
+
+Fixed search result highlighting issue when search text contains non-indexed characters e.g ``,``.
+
+Fixed syntax highlighting bug in search text on empty regular expression: ``texten://``.
+
+Snow Mana
+~~~~~~~~~
+
+Added ``{S}`` to ``GeneratedMana`` field.
+
+Improved ``GeneratedMana`` analyzing algorithm. 
+~30 more cards now have properly recognized generated mana.
+
+Added ``{S}`` to button filters by ``GeneratedMana`` and ``ManaAbility`` fields.
+
+Added ``{S}``, ``{hw}``, ``{hr}`` icons.
+
 3.0.3
 -----
 
