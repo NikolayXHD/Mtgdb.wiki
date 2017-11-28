@@ -41,9 +41,9 @@ To create a custom graph
     This way you can use all the filters like ``Search text``, ``Filter buttons``, 
     ``Filter by Legality`` and so on to confine the data used when building a graph.
 
-* setup Argument fields - correspond to X axis
-* setup Series fields - correspond to different stacks in stacked bars.
-* setup Aggregate fields - aggreate field is used to produce Y value
+* setup **Argument fields** - correspond to X axis
+* setup **Series** fields - correspond to different stacks in stacked bars.
+* setup **Aggregate** fields - aggreate field is used to produce Y value
 
   - select aggregate type: ``sum``, ``count``, ``min``, ``max``, ``average`` by clicking
     aggregate field caption
