@@ -1,3 +1,14 @@
+3.0.7
+-----
+
+Added ``C`` to generated mana for cards create mana by copying it
+
+Added any color button to filter by ``GeneratedMana``
+
+All mana symbols in ``GeneratedMana`` field are stored as separate words. Enables queries like 
+``generatedmana: \{any\}``. Otherwise you would have to type ``generatedmana: *\{any\}*`` which is
+too unusable.
+
 3.0.6
 -----
 
