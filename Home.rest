@@ -1,15 +1,11 @@
-Links
-=====
-
-`Download link <http://goo.gl/LuC6ce>`_
-
-`Forum thread <http://goo.gl/VXv71n>`_ to get support or sumbit your feedback
-
 Overview
 ========
 
+| `Download link <http://goo.gl/LuC6ce>`_
+| `Forum thread <http://goo.gl/VXv71n>`_ to get support or sumbit your feedback
+|
 **Mtgdb.Gui** is a *free* and *opensource* **Windows** application to help **Magic the Gathering** players build
-their decks using some well-thought, powerful and intutive card search features. Users may limit the search to the 
+decks using some well-thought, powerful and intutive card search features. Users may limit the search to the 
 cards from collection they own.
 
 Collections and decks can be created
@@ -18,11 +14,11 @@ Collections and decks can be created
 * Copied from external applications and websites using *drag-n-drop* as well as *copy* and *paste* operations
 * Loaded from file created in other MTG-related applications
 
-While working on your deck or collection you can use graphical diagrams to get a high-level understanding of what is 
-your current workset like. An example of a prebuilt diagram type is *mana curve*.
+You can use graphical diagrams to get a high-level understanding of what is your current workset like.
+An example of a prebuilt diagram is *mana curve*.
 
-You can easily analyze your data from different angles by *building your own diagram*. It is conceptually the same as
-building *pivot table* or *pivot diagram* in Excel.
+You can analyze your data from different angles by *building your own diagram*. 
+It is conceptually the same as building *pivot table* or *pivot diagram* in Excel.
 
 Feature list
 ============
