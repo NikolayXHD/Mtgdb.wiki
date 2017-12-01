@@ -1,9 +1,27 @@
-| Mtgdb.Gui is a **Windows** application to search MTG cards, build decks and keep track of collection. 
-| It is **free** and **opensource**.
-|
-| `Download link <http://goo.gl/LuC6ce>`_
-| `Forum thread <http://goo.gl/VXv71n>`_ to get support or sumbit your feedback
-|
+Overview
+========
+
+**Mtgdb.Gui** is *free* and *opensource* **Windows** application to help **Magic the Gathering** players build their decks
+using well-thought, powerful and intutive card search features. Users can may limit the search to the cards from 
+collection they own.
+
+Collections and decks can be created
+
+* By manual user input
+* Copied from external applications and websites using *copy* and *paste* operations ``Ctrl`` + ``C``, ``Ctrl`` + ``V`` or ``Drag-n-drop``
+* Loaded from file created in other MTG-related applications
+
+While working on your deck or collection you can use graphical diagrams to get a high-level understanding of what is 
+your current workset like. An example of a prebuilt diagram type is ``Deck mana curve``. You can easily analyze your
+data from different angles by building your own diagrams. It is conceptually the same as building *pivot table* or 
+*pivot diagram* in Excel.
+
+`Download <http://goo.gl/LuC6ce>`_ current version of Mtgdb.Gui
+
+`Forum thread <http://goo.gl/VXv71n>`_ to get support or sumbit your feedback
+
+Feature list
+============
 
 +----------------------------------------------+---------------------------------------------------+
 | Feature                                      | Illustration                                      |
@@ -178,22 +196,22 @@
 +----------------------------------------------+---------------------------------------------------+
 
 
-SEO
-===
+SEO phrases
+-----------
 
-These are some SEO phrases to make this page more visible to search engines
+I put the phrases below to make this page more visible to search engines
 
 Phrases
--------
+~~~~~~~
 
 Mtgdb.Gui is a free windows application software for MTG Magic the Gathering advanced card search in card database
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+``````````````````````````````````````````````````````````````````````````````````````````````````````````````````
 
 Mtgdb.Gui is a free windows application software for MTG Magic the Gathering deck building and deck analisys
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+````````````````````````````````````````````````````````````````````````````````````````````````````````````
 
 Mtgdb.Gui is a free windows application software for MTG Magic the Gathering inventory management 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+`````````````````````````````````````````````````````````````````````````````````````````````````
 
 Mtgdb.Gui is a free windows application software for MTG Magic the Gathering collection tracking
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+````````````````````````````````````````````````````````````````````````````````````````````````
