@@ -13,7 +13,7 @@ Mtgdb.Gui supports several ways to input decks and collections. Some of them are
 Graphical diagrams give you a high-level understanding of what is your current workset like.
 The simplest example of a diagram is *mana curve*.
 
-You can analyze your data from different angles by *building your own diagram*. 
+You can analyze your deck or collection from different angles by *building your own diagram*. 
 It is conceptually the same as building *pivot table* or *pivot diagram* in Excel.
 
 Feature list
