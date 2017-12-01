@@ -8,7 +8,7 @@ Overview
 decks using some well-thought, powerful and intutive card search features. Users may limit the search to the 
 cards from collection they own.
 
-Mtgdb.Gui supports several ways to input data. Some of them are blazingly fast like *drag-n-drop* as well as *copy* and *paste* operations from other applications or websites.
+Mtgdb.Gui supports several ways of data input. Some of them are blazingly fast like *drag-n-drop* as well as *copy* and *paste* operations from other applications or websites.
 
 You can use graphical diagrams to get a high-level understanding of what is your current workset like.
 The simplest example of a diagram is *mana curve*.
