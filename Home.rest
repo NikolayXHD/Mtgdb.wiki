@@ -10,6 +10,9 @@ from their own collection.
 
 Mtgdb.Gui supports several ways to input decks and collections. Some of them are blazingly fast like *drag-n-drop* as well as *copy* and *paste* operations from other applications or websites.
 
+Decks can be saved in various formats compatible with other MTG-related applications such as
+Magic the Gathering Online, Forge or XMage.
+
 Graphical diagrams give you a high-level understanding of what is your current workset like.
 The simplest example of a diagram is *mana curve*.
 
