@@ -6,7 +6,7 @@ Overview
 |
 **Mtgdb.Gui** is a *free* and *opensource* **Windows** application to help **Magic the Gathering** players build
 decks. Card search features are well-thought, powerful and intutive. Users may limit the search to the cards
-from collection they own.
+from their own collection.
 
 Mtgdb.Gui supports several ways of data input. Some of them are blazingly fast like *drag-n-drop* as well as *copy* and *paste* operations from other applications or websites.
 
