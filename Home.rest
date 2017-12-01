@@ -1,4 +1,4 @@
-| Mtgdb.Gui is a **Windows** application to search MTG cards, build decks and keep track of 
+| Mtgdb.Gui is a **Windows** application to search **Magic the Gathering** cards, build decks and keep track of 
   collection.
 | It is **free** and **opensource**.
 |
