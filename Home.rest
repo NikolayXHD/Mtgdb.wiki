@@ -15,8 +15,7 @@ Collections and decks can be created
 * Loaded from file created in other MTG-related applications
 
 You can use graphical diagrams to get a high-level understanding of what is your current workset like.
-Examples of a prebuilt diagram include *mana curve*, *deck price breakown*, *collection price breakdown*,
-*collection breakdown by color and spell type*.
+The simplest example of a diagram is *mana curve*
 
 You can analyze your data from different angles by *building your own diagram*. 
 It is conceptually the same as building *pivot table* or *pivot diagram* in Excel.
