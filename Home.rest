@@ -26,8 +26,8 @@ Feature list
 | Feature                                      | Illustration                                      |
 +==============================================+===================================================+
 | Database conains all MTG sets                | .. image::  ../raw/master/out/help/s/             |
-| up to **Ixalan** and                         |             Ixalan_crop.jpg                       |
-| **Commander 2017**                           |    :target: ../raw/master/out/help/l/             |
+| up to **Unstable**                           |             Ixalan_crop.jpg                       |
+|                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             Ixalan_crop.jpg                       |
 +----------------------------------------------+---------------------------------------------------+
 | **Built-in update.** Images,                 | .. image::  ../raw/master/out/help/s/             |
