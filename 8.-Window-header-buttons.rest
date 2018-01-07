@@ -13,7 +13,8 @@ Buttons in the window header right side
 .. image:: ../raw/master/out/help/l/header_buttons.jpg
    :target: ../raw/master/out/help/l/header_buttons.jpg
 
-``Load deck`` or ``collection`` from a file, ``Save deck`` or ``collection`` to a file.
+Load or save deck or collection
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Supported are formats of 
 
 - `Forge <https://www.slightlymagic.net/forum/viewforum.php?f=26>`_
@@ -31,27 +32,42 @@ Supported are formats of
   <https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467>`_
   supporting Forge deck format
 
-``Deck statistics``. Opens `statistics charts window <7.-Statistics-charts>`_. Use it to view mana curve, price breakdown,
+Deck statistics
+~~~~~~~~~~~~~~~
+Opens `statistics charts window <7.-Statistics-charts>`_. Use it to view mana curve, price breakdown,
 or create a custom report by specifying ``argument``, ``series`` and ``summary`` fields.
 
-``Print deck``. The print buttons doesn't actually print, instead it creates images of cards
+Print deck
+~~~~~~~~~~
+The print buttons doesn't actually print, instead it creates images of cards
 by groups of 8 that can be printed on A4 paper.
 
-``Clear deck``. Use it to start creating a new deck from scratch
+Clear deck
+~~~~~~~~~~
+Use it to start creating a new deck from scratch
 
-``Help`` menu. This is how you probably got to read this file.
+Help
+~~~~
+This is how you probably got to read this file.
 
-``Enable / disable tooltips``. Tooltips are helpful but also annoying.
+Enable / disable tooltips
+~~~~~~~~~~~~~~~~~~~~~~~~~
+Tooltips are helpful but also annoying.
 
-``Edit configuration file`` Use it to tell the program where to find your custom card images
+Edit configuration file
+~~~~~~~~~~~~~~~~~~~~~~~
+Use it to tell the program where to find your custom card images
 or tweak some other settings.
 
 NOTE: To apply your changes save the modified configuration file and restart the program.
 
-``Language selector``. The Language selector affects the cards' texts only. The User Interface
-is allways in English.
+Language selector
+~~~~~~~~~~~~~~~~~
+The Language selector affects the cards' texts only. The User Interface is allways in English.
 
-``Update`` Shows `update window <1.-Get-started#downloading-images>`_ where you can 
+Update
+~~~~~~
+Shows `update window <1.-Get-started#downloading-images>`_ where you can 
 
 - Check for a new version of Mtgdb.Gui 
 - Download the most recent cards database from Mtgjson.com 
