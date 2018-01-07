@@ -51,13 +51,12 @@ within the match.
 .. image::  ../raw/master/out/help/l/sample-hand.jpg
    :target: ../raw/master/out/help/l/sample-hand.jpg
 
-`window header buttons <8.-Window-header-buttons>`_ are mostly related to editing deck / collection
+Window header buttons
+---------------------
 
-https://github.com/NikolayXHD/Mtgdb/
++-----------------------------------------------+---------------------------------------------------------+
+| .. image::  ../raw/master/out/help/s/undo.jpg | .. image::  ../raw/master/out/help/s/header_buttons.jpg |
+|    :target: ../raw/master/out/help/l/undo.jpg |    :target: ../raw/master/out/help/l/header_buttons.jpg |
++-----------------------------------------------+---------------------------------------------------------+
 
-.. image::  ../raw/master/out/help/s/undo.jpg
-   :target: ../raw/master/out/help/l/undo.jpg
-
-.. image::  ../raw/master/out/help/s/header_buttons.jpg
-   :target: ../raw/master/out/help/l/header_buttons.jpg
-
+These are described in a `separate page <8.-Window-header-buttons>`_.
