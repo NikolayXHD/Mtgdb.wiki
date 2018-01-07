@@ -44,7 +44,7 @@ by groups of 8 that can be printed on A4 paper.
 
 Clear deck
 ~~~~~~~~~~
-Use it to start creating a new deck from scratch
+Use it to start creating a new deck from scratch.
 
 Help
 ~~~~
