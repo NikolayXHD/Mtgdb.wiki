@@ -1,12 +1,16 @@
 I already have card images somewhere on my PC. How do I make Mtgdb.Gui use them?
 --------------------------------------------------------------------------------
 
-Edit the configuration file ``\etc\Mtgdb.Gui.xml``
+Edit the configuration file ``\etc\Mtgdb.Gui.xml``. You will find more details in XML comments within the file.
+
 
 Export images to Forge
 ----------------------
 
-In cmd.exe type and execute:
+In console window (``Win`` + ``R`` cmd.exe ``Enter``) navigate to ``\bin\<Latest version>\`` subdirectory
+of Mtgdb.Gui
+
+and execute:
 
 ::
 
