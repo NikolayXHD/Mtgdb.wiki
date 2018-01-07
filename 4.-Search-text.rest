@@ -23,23 +23,6 @@ to search by partial word.
 +--------------------------+--------------------------------------+--------------------------------+
 | feature                  | example                              | comment                        |
 +==========================+======================================+================================+
-| **NOTE**                 | ``angel OR demon``                   | *will not* match words like    |
-|                          |                                      | ``angelic``. Use wildcards     |
-|                          |                                      | ``*`` and ``?`` to search by   |
-|                          |                                      | partial word                   |
-+--------------------------+--------------------------------------+--------------------------------+
-| **NOTE**                 | ``name: shivan dragon``              | *will not* search cards with   |
-|                          |                                      | name **shivan dragon**         |
-|                          |                                      |                                |
-|                          |                                      | The query to the left is       |
-|                          |                                      | equivalent to                  |
-|                          |                                      | ``name: shivan OR *:dragon``   |
-|                          |                                      | where ``*`` means **any field**|
-|                          |                                      |                                |
-|                          |                                      | Use quotes to specify multiple |
-|                          |                                      | words in search term:          |
-|                          |                                      | ``name: "shivan dragon"``      |
-+--------------------------+--------------------------------------+--------------------------------+
 | Boolean operators and    | ``((angel OR demon) AND legendary)`` |                                |
 | nesting                  |                                      |                                |
 +--------------------------+--------------------------------------+--------------------------------+
