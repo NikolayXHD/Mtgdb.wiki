@@ -51,62 +51,13 @@ within the match.
 .. image::  ../raw/master/out/help/l/sample-hand.jpg
    :target: ../raw/master/out/help/l/sample-hand.jpg
 
-Undo / redo buttons
--------------------
+`window header buttons <8.-Window-header-buttons>`_ are mostly related to editing deck / collection
 
-Are located at the top left of the window in the header. ``Undo``, ``Redo`` apply to many
-end-user actions like checking / unchecking Filter buttons, changing search text and so on.
+https://github.com/NikolayXHD/Mtgdb/
 
-.. image:: ../raw/master/out/help/l/undo.jpg
+.. image::  ../raw/master/out/help/s/undo.jpg
    :target: ../raw/master/out/help/l/undo.jpg
 
-Buttons in the window header right side
----------------------------------------
-
-.. image:: ../raw/master/out/help/l/header_buttons.jpg
+.. image::  ../raw/master/out/help/s/header_buttons.jpg
    :target: ../raw/master/out/help/l/header_buttons.jpg
 
-``Load deck`` or ``collection`` from a file, ``Save deck`` or ``collection`` to a file.
-Supported are formats of 
-
-- `Forge <https://www.slightlymagic.net/forum/viewforum.php?f=26>`_
-- `Magarena <https://www.slightlymagic.net/forum/viewforum.php?f=82>`_
-- `XMage <http://www.xmage.de>`_
-- `Magic The Gathering Online 
-  <https://magic.wizards.com/en/content/magic-online-products-game-info>`_ 
-  \*.txt deck and  collection files
-- `Decked Builder <http://www.deckedbuilder.com/>`_
-- `Cockatrice <https://cockatrice.github.io/>`_ supports the format used by Magarena
-- To use your decks with
-  `Riiak's DotP 2014 Deck Builder
-  <https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999>`_ use a 
-  `modified version
-  <https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467>`_
-  supporting Forge deck format
-
-``Deck statistics``. Opens `statistics charts window <7.-Statistics-charts>`_. Use it to view mana curve, price breakdown,
-or create a custom report by specifying ``argument``, ``series`` and ``summary`` fields.
-
-``Print deck``. The print buttons doesn't actually print, instead it creates images of cards
-by groups of 8 that can be printed on A4 paper.
-
-``Clear deck``. Use it to start creating a new deck from scratch
-
-``Help`` menu. This is how you probably got to read this file.
-
-``Enable / disable tooltips``. Tooltips are helpful but also annoying.
-
-``Edit configuration file`` Use it to tell the program where to find your custom card images
-or tweak some other settings.
-
-NOTE: To apply your changes save the modified configuration file and restart the program.
-
-``Language selector``. The Language selector affects the cards' texts only. The User Interface
-is allways in English.
-
-``Update`` Shows `update window <1.-Get-started#downloading-images>`_ where you can 
-
-- Check for a new version of Mtgdb.Gui 
-- Download the most recent cards database from Mtgjson.com 
-- Download card images 
-- Download artworks
