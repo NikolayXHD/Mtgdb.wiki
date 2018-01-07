@@ -54,8 +54,9 @@ area with larger size in pixels. To avoid blurness
 -  do not download small images from ``Update`` window. Zoomed will be automatically used instead of
    small ones.
 -  in case you already downloaded LQ images you may
--  either remove or rename LQ images directory ``\images\Mtgdb.Pictures\LQ``
--  or disable using LQ images in ``etc\Mtgdb.Gui.xml`` by uncommenting
+
+   -  either remove or rename LQ images directory ``\images\Mtgdb.Pictures\LQ``
+   -  or disable using LQ images in ``etc\Mtgdb.Gui.xml`` by uncommenting
 
    .. code:: xml
 
