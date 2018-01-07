@@ -75,7 +75,7 @@ Supported are formats of
 - `Magic The Gathering Online 
   <https://magic.wizards.com/en/content/magic-online-products-game-info>`_ 
   \*.txt deck and  collection files
-- `Cockatrice <https://cockatrice.github.io/>`__ supports the format used by Magarena
+- `Cockatrice <https://cockatrice.github.io/>`_ supports the format used by Magarena
 - To use your decks with
   `Riiak's DotP 2014 Deck Builder
   <https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999>`_ use a 
@@ -83,7 +83,7 @@ Supported are formats of
   <https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467>`_
   supporting Forge deck format
 
-``Deck statistics``. Opens a Pivot report window. Use it to view mana curve, price breakdown,
+``Deck statistics``. Opens `Statistics charts window <../7.-Statistics-charts>`_. Use it to view mana curve, price breakdown,
 or create a custom report by specifying ``argument``, ``series`` and ``summary`` fields.
 
 ``Print deck``. The print buttons doesn't actually print, instead it creates images of cards
