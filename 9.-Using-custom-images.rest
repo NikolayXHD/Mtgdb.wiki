@@ -24,8 +24,7 @@ or
 
 to replace images in a specific set
 
-Forge is a very feature-rich application to play Magic The Gaghering see more at
-http://www.slightlymagic.net/forum/viewforum.php?f=26
+`Forge <http://www.slightlymagic.net/forum/viewforum.php?f=26>`_ is a very feature-rich application to play Magic The Gaghering.
 
 Using www.slightlymagic.net card image collections
 --------------------------------------------------
