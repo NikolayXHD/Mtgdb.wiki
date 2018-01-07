@@ -4,18 +4,41 @@
 Syntax
 ------
 
-| Search text uses `Lucene query language <https://lucene.apache.org/core/4_0_0/queryparser/org/
-                   apache/lucene/queryparser/classic/package-summary.html#package_description>`_.
-| Searching is case-INsensitive.
-|
+Search text works in `Lucene query language 
+<https://lucene.apache.org/core/4_0_0/queryparser/org/apache/lucene/queryparser/classic/
+package-summary.html#package_description>`_.
+
+Searching is case-INsensitive.
+
+The default operator is ``OR``.
+
+Use quotes ``""`` to search the entire phrase.
+
+NOTE ``name: shivan dragon`` *will not* search cards with name **shivan dragon** because the 
+query is equivalent to ``name: shivan OR *:dragon`` where ``*`` means **any field**.
+
+NOTE ``angel OR demon`` *will not* match words like ``angelic``. Use wildcards ``*`` and ``?`` 
+to search by partial word.
 
 +--------------------------+--------------------------------------+--------------------------------+
 | feature                  | example                              | comment                        |
 +==========================+======================================+================================+
-| **IMPORTANT**            | ``angel OR demon``                   | *will not* match words like    |
+| **NOTE**                 | ``angel OR demon``                   | *will not* match words like    |
 |                          |                                      | ``angelic``. Use wildcards     |
 |                          |                                      | ``*`` and ``?`` to search by   |
 |                          |                                      | partial word                   |
++--------------------------+--------------------------------------+--------------------------------+
+| **NOTE**                 | ``name: shivan dragon``              | *will not* search cards with   |
+|                          |                                      | name **shivan dragon**         |
+|                          |                                      |                                |
+|                          |                                      | The query to the left is       |
+|                          |                                      | equivalent to                  |
+|                          |                                      | ``name: shivan OR *:dragon``   |
+|                          |                                      | where ``*`` means **any field**|
+|                          |                                      |                                |
+|                          |                                      | Use quotes to specify multiple |
+|                          |                                      | words in search term:          |
+|                          |                                      | ``name: "shivan dragon"``      |
 +--------------------------+--------------------------------------+--------------------------------+
 | Boolean operators and    | ``((angel OR demon) AND legendary)`` |                                |
 | nesting                  |                                      |                                |
