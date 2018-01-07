@@ -83,7 +83,7 @@ Supported are formats of
   <https://www.slightlymagic.net/forum/viewtopic.php?f=99&t=10999&start=270#p213467>`_
   supporting Forge deck format
 
-``Deck statistics``. Opens `Statistics charts window <../7.-Statistics-charts>`_. Use it to view mana curve, price breakdown,
+``Deck statistics``. Opens `Statistics charts window <7.-Statistics-charts>`_. Use it to view mana curve, price breakdown,
 or create a custom report by specifying ``argument``, ``series`` and ``summary`` fields.
 
 ``Print deck``. The print buttons doesn't actually print, instead it creates images of cards
