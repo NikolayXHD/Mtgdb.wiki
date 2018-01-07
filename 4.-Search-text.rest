@@ -14,10 +14,10 @@ The default operator is ``OR``.
 
 Use quotes ``""`` to search the entire phrase.
 
-NOTE ``name: shivan dragon`` *will not* search cards with name **shivan dragon** because the 
+NOTE: ``name: shivan dragon`` *will not* search cards with name **shivan dragon** because the 
 query is equivalent to ``name: shivan OR *:dragon`` where ``*`` means **any field**.
 
-NOTE ``angel OR demon`` *will not* match words like ``angelic``. Use wildcards ``*`` and ``?`` 
+NOTE: ``angel OR demon`` *will not* match words like ``angelic``. Use wildcards ``*`` and ``?`` 
 to search by partial word.
 
 +--------------------------+--------------------------------------+--------------------------------+
