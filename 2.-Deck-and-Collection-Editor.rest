@@ -103,7 +103,7 @@ NOTE: To apply your changes save the modified configuration file and restart the
 ``Language selector``. The Language selector affects the cards' texts only. The User Interface
 is allways in English.
 
-``Update`` Shows a window where you can 
+``Update`` Shows `update window <1.-Get-started#downloading-images>`_ where you can 
 
 - Check for a new version of Mtgdb.Gui 
 - Download the most recent cards database from Mtgjson.com 
