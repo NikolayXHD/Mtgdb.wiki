@@ -140,8 +140,8 @@ Clicking Search button several times
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 When you add more than one search terms you are *adding more cards to search result*. This is 
-because when no logical operator such as ``AND``, ``OR`` is used it is interpreted as ``OR`` in 
-Lucene query language used in Search text.
+because *when* no logical operator such as ``AND``, ``OR`` is used *then* default operator ``OR``
+is applied.
 
 By ``Shift``\ +\ ``Click``\ ing Search button you can instead *narrow down search result*. It is 
 achiveved by adding terms with ``+`` operator which is almost equivalent to ``AND``.
