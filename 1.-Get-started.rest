@@ -3,7 +3,7 @@ Prerequisites
 
 The program requires **.NET Framework v4.0**. Most people have it already
 installed, in case you don't download it `here 
-<https://www.microsoft.com/en-gb/download/details.aspx?id=17851>`_
+<https://www.microsoft.com/en-gb/download/details.aspx?id=17851>`_.
 
 .NET Framework v4.0 itself can run on **Windows XP** or newer versions
 of MS Windows
