@@ -75,6 +75,7 @@ Supported are formats of
 - `Magic The Gathering Online 
   <https://magic.wizards.com/en/content/magic-online-products-game-info>`_ 
   \*.txt deck and  collection files
+- `Decked Builder <http://www.deckedbuilder.com/>`_
 - `Cockatrice <https://cockatrice.github.io/>`_ supports the format used by Magarena
 - To use your decks with
   `Riiak's DotP 2014 Deck Builder
