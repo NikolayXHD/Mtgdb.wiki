@@ -2,6 +2,7 @@
 -------
 
 Deck visibility, Textual fields visibility, Partial cards visibility
+
 - apply to all tabs
 - are undo / redo - able
 - are restored when restarting
