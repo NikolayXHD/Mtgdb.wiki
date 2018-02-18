@@ -67,7 +67,7 @@ for:
 Unfortunately there is a last-moment issue: Forge version 1.6.4-r-1 failed to import
 result to Deck editor in Sealed Deck mode.
 
-The bug is fixed in next  coming Forge release 1.6.6
+The bug was fixed in Forge release 1.6.6.
 
 Paste from various websites
 ---------------------------
