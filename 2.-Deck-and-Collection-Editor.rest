@@ -43,6 +43,15 @@ Collection editing
 +----------------------------------------+---------------------------------------------------------+
 | add / remove 4 cards from collection   | ``Ctrl`` + ``Alt`` + ``Right`` / ``Middle`` mouse click |
 +----------------------------------------+---------------------------------------------------------+
+| observe cards in collection            | Filter search result by cards from Collection. You may  |
+|                                        | may want keep a separate tab just for this - displaying |
+|                                        | collection cards.                                       |
+|                                        |                                                         |
+|                                        | .. image::  ../raw/master/out/help/l/                   |
+|                                        |             filter_collection.jpg                       |
+|                                        |    :target: ../raw/master/out/help/l/                   |
+|                                        |             filter_collection.jpg                       |
++----------------------------------------+---------------------------------------------------------+
 
 Sample hand, Draw and Mulligan simulation
 -----------------------------------------
