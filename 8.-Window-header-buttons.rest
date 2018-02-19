@@ -47,7 +47,9 @@ Clear deck
 Use it to start creating a new deck from scratch.
 
 When ``Main deck`` zone is selected the button clears *all deck zones*.
-When ``Sideboard`` or ``Sample hand`` zones are selected, only *selected zone* gets cleared.
+
+When ``Sideboard`` or ``Sample hand`` zones are selected, only *selected zone*
+gets cleared.
 
 Help
 ~~~~
