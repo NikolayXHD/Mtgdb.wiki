@@ -27,7 +27,7 @@ NOTE: Searching is case-INsensitive.
 Syntax
 ------
 
-Search text query language is `Lucene 
+Query language used in search text is `Lucene 
 <https://lucene.apache.org/core/4_0_0/queryparser/org/apache/lucene/queryparser/classic/
 package-summary.html#package_description>`_.
 
