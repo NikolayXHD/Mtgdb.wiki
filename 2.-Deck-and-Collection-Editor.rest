@@ -20,6 +20,9 @@ Deck editing
 |                                        |    :target: ../raw/master/out/help/l/tabs.jpg           |
 +----------------------------------------+---------------------------------------------------------+
 | create a new tab while ``draggig``     | ``dragging`` card to ``+`` button in window header      |
+|                                        |                                                         |
+|                                        | .. image::  ../raw/master/out/help/l/tabs.jpg           |
+|                                        |    :target: ../raw/master/out/help/l/tabs.jpg           |
 +----------------------------------------+---------------------------------------------------------+
 | add / remove 4 cards                   | ``Ctrl`` + ``drag-n-drop`` or                           |
 |                                        | ``Ctrl`` + ``Right`` / ``Middle`` mouse click           |
