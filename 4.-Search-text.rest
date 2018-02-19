@@ -1,24 +1,35 @@
 .. image::  ../raw/master/out/help/l/search_intellisense.jpg
    :target: ../raw/master/out/help/l/search_intellisense.jpg
 
-Syntax
-------
+Basic examples
+--------------
 
-Search text works in `Lucene query language 
-<https://lucene.apache.org/core/4_0_0/queryparser/org/apache/lucene/queryparser/classic/
-package-summary.html#package_description>`_.
+``llanowar elves`` yields cards that have *either* **llanowar** *OR* **elves** in *any field*.
 
-Searching is case-INsensitive.
+``"llanowar elves"`` in contrast yelds the card that contain *both words in
+exactly same order* in some field.
 
-The default operator is ``OR``.
+``name:"llanowar elves"`` restricts the search to name field only.
 
-Use quotes ``""`` to search the entire phrase.
+``llanowar AND elves`` requres both words to be present without restricting the order of words
+nor requiring them to appear in the same field.
 
 NOTE: ``name: shivan dragon`` *will not* search cards with name **shivan dragon** because the 
 query is equivalent to ``name: shivan OR *:dragon`` where ``*`` means **any field**.
 
+Each unquoted word is a separate term joined to others by ``OR`` unless you write ``AND`` between them.
+
 NOTE: ``angel OR demon`` *will not* match words like ``angelic``. Use wildcards ``*`` and ``?`` 
 to search by partial word.
+
+NOTE: Searching is case-INsensitive.
+
+Syntax
+------
+
+Search text query language is `Lucene 
+<https://lucene.apache.org/core/4_0_0/queryparser/org/apache/lucene/queryparser/classic/
+package-summary.html#package_description>`_.
 
 +--------------------------+--------------------------------------+--------------------------------+
 | feature                  | example                              | comment                        |
