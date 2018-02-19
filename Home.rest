@@ -73,7 +73,7 @@ Feature list
 |                                              |   viewtopic.php?f=99&t=10999>`_ supports Forge    |
 |                                              |   deck format                                     |
 |                                              | |                                                 |
-|                                              | | [Decked Builder](windows.deckedbuilder.com)     |
+|                                              | | `Decked Builder <windows.deckedbuilder.com>`_   |
 +----------------------------------------------+---------------------------------------------------+
 | **Filters**                                                                                      |
 +----------------------------------------------+---------------------------------------------------+
