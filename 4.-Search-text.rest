@@ -26,11 +26,15 @@ Caveats
 |                               |                                                                  |
 |                               | Each unquoted word is a separate term joined to others by ``OR`` |
 |                               | unless you write ``AND`` between them.                           |
+|                               |                                                                  |
+|                               | Correct queries would be ``name: "shivan dragon"`` or            |
+|                               | ``name:(shivan OR dragon)``                                      |
 +-------------------------------+------------------------------------------------------------------+
 | ``angel OR demon``            | *will not* match words like ``angelic``. Use wildcards ``*`` and |
 |                               | ``?`` to search by partial word, e.g. ``angel*``                 |
 +-------------------------------+------------------------------------------------------------------+
-|                               | Searching is case-INsensitive.                                   |
+|                               | Search is case-INsensitive. However boolean operators ``AND``    |
+|                               | ``OR`` ``NOT`` must be written uppercase.                        |
 +-------------------------------+------------------------------------------------------------------+
 
 Syntax
