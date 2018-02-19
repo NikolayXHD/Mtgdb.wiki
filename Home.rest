@@ -72,6 +72,8 @@ Feature list
 |                                              |   <https://www.slightlymagic.net/forum/           |
 |                                              |   viewtopic.php?f=99&t=10999>`_ supports Forge    |
 |                                              |   deck format                                     |
+|                                              | |                                                 |
+|                                              | | [Decked Builder](windows.deckedbuilder.com)     |
 +----------------------------------------------+---------------------------------------------------+
 | **Filters**                                                                                      |
 +----------------------------------------------+---------------------------------------------------+
