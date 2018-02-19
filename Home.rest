@@ -64,6 +64,8 @@ Feature list
 |                                              | | `Magic The Gathering Online                     |
 |                                              |   <2.2-Import-collection-&-decks-from-Magic-The-  |
 |                                              |   Gathering-Online>`_                             |
+|                                              | | `Decked Builder <https://windows.deckedbuilder  |
+|                                              |   .com>`_                                         |
 |                                              | |                                                 |
 |                                              | | `Cockatrice <https://cockatrice.github.io/>`_   |
 |                                              |   supports the deck format used by Magarena       |
@@ -72,8 +74,6 @@ Feature list
 |                                              |   <https://www.slightlymagic.net/forum/           |
 |                                              |   viewtopic.php?f=99&t=10999>`_ supports Forge    |
 |                                              |   deck format                                     |
-|                                              | |                                                 |
-|                                              | | `Decked Builder <windows.deckedbuilder.com>`_   |
 +----------------------------------------------+---------------------------------------------------+
 | **Filters**                                                                                      |
 +----------------------------------------------+---------------------------------------------------+
