@@ -13,6 +13,12 @@ Buttons in the window header right side
 .. image:: ../raw/master/out/help/l/header_buttons.jpg
    :target: ../raw/master/out/help/l/header_buttons.jpg
 
+Clipboard operations
+~~~~~~~~~~~~~~~~~~~~
+
+Opens a menu to copy / paste deck or collection cards. See detailed description
+`here <2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites#paste-menu-in-window-header>`_
+
 Load or save deck or collection
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Supported are formats of 
