@@ -16,8 +16,8 @@ Buttons in the window header right side
 Clipboard operations
 ~~~~~~~~~~~~~~~~~~~~
 
-Opens a menu to copy / paste deck or collection cards. See detailed description
-`here <2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites#paste-menu-in-window-header>`_
+Opens a menu to copy / paste deck or collection cards.
+`Detailed description <2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites#paste-menu-in-window-header>`_.
 
 Load or save deck or collection
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
