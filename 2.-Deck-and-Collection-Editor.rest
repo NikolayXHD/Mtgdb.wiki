@@ -77,4 +77,4 @@ Window header buttons
 |    :target: ../raw/master/out/help/l/undo.jpg |    :target: ../raw/master/out/help/l/header_buttons.jpg |
 +-----------------------------------------------+---------------------------------------------------------+
 
-These are described in a `separate page <8.-Window-header-buttons>`_.
+These are described in a `separate page <2.3.-Window-header-buttons>`_.
