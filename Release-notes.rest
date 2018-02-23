@@ -1,3 +1,8 @@
+3.1.0.9
+-------
+
+A warning when card count in main + sideboard exceeds maximum 4 or count in collection.
+
 3.1.0.8
 -------
 
