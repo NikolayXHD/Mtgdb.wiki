@@ -68,8 +68,10 @@ Tooltips are helpful but also annoying.
 
 Advanced settings
 ~~~~~~~~~~~~~~~~~
-Use it to tell the program where to find your custom card images
-or tweak some other settings.
+
+Opens configuration file.
+
+Use it to tell the program where to find your custom card images or tweak some other settings.
 
 NOTE: Configuration file is opened by whatever application you have associated with *.xml files. 
 If it's Internet Explorer, you need to assign *.xml extension to a text editor instead. I recommend 
