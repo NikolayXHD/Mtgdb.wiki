@@ -73,8 +73,8 @@ Opens configuration file.
 
 Use it to tell the program where to find your custom card images or tweak some other settings.
 
-NOTE: Configuration file is opened by whatever application you have associated with *.xml files. 
-If it's Internet Explorer, you need to assign *.xml extension to a text editor instead. I recommend 
+NOTE: Configuration file is opened by whatever application you have associated with `*.xml` files. 
+If it's Internet Explorer, you need to assign `*.xml` extension to a text editor instead. I recommend 
 using an editor with XML syntax highlighting e.g. `Notepad++ <https://notepad-plus-plus.org/>`_.
 
 NOTE: To apply your changes save the modified configuration file and restart the program.
