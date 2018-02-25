@@ -1,3 +1,8 @@
+3.2.1.0
+-------
+
+Fixed ``Attack each turn`` keyword definition to also match ``Attacks each combat`` and etc.
+
 3.2.0.0
 -------
 
