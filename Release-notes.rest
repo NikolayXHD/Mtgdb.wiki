@@ -2,7 +2,7 @@
 -------
 
 ``Drag-n-dropping`` the card between deck zones now removes the card from the zone it was dragged 
-from. The change does not apply ``when drag-n-dropping`` between different windows or to ``sample 
+from. The change does not apply when ``drag-n-dropping`` between different windows or to ``sample 
 hand`` zone.
 
 Fixed a bug allowing to reorder the deck cards using ``drag-n-drop`` while the dragged card was 
