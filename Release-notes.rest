@@ -1,7 +1,7 @@
 3.2.1.1
 -------
 
-Fixed ``Attack each turn`` keyword again
+Now really fixed ``Attack each turn`` keyword
 
 3.2.1.0
 -------
