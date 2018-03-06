@@ -1,3 +1,9 @@
+3.2.1.3
+-------
+
+Fixed not working ``Append to Deck from Clipboard`` button in Clipboard oprations menu.
+The corresponding keyboard shortcut ``Ctrl`` + ``Shift`` + ``V`` was not broken.
+
 3.2.1.2
 -------
 
