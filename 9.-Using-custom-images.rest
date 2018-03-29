@@ -2,6 +2,7 @@ I already have card images somewhere on my PC. How do I make Mtgdb.Gui use them?
 --------------------------------------------------------------------------------
 
 Prerequisites
+~~~~~~~~~~~~~
 
 - Understanding XML syntax and how to comment and uncomment XML sections.
 - A good text editor with XML syntax highlighting and syntax validation. Personally I use Notepad++.
@@ -9,6 +10,7 @@ Prerequisites
   Use `update window <1.-Get-started#downloading-images>`_ instead.
 
 Solution
+~~~~~~~~
 
 Edit the configuration file ``\etc\Mtgdb.Gui.xml``. You will find more details in XML comments within the file.
 
