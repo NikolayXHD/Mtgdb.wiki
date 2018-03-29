@@ -25,6 +25,20 @@ update window will open where you will see buttons to download images.
 .. image:: ../raw/master/out/help/s/update_window.jpg
    :target: ../raw/master/out/help/l/update_window.jpg
 
+509 error from `mega.nz <https://mega.nz>`_
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Some people (including myself) faced a problem when downloading images. The process was interrupted 
+with a message.
+
+``ERROR: Download failed for ...some file... Data download failed: Server returned 509``
+
+The reason for 509 error is that you have exceeded mega.nz traffic quota. When it happens you have 2
+options
+
+- wait 1 day and try again. Most probably downloading will proceed without error.
+- download images manually as shown `here <9.-Using-custom-images#using-wwwslightlymagicnet-card-image-collections>`_.
+
 Support
 -------
 
