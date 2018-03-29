@@ -6,7 +6,7 @@ Prerequisites
 - Understanding XML syntax and how to comment and uncomment XML sections.
 - A good text editor with XML syntax highlighting and syntax validation. Personally I use Notepad++.
 - If the points above contain a lot of unfamiliar words to you, then don't continue, it's not worth it :) 
-Use `update window <1.-Get-started#downloading-images>`_ instead.
+  Use `update window <1.-Get-started#downloading-images>`_ instead.
 
 Solution
 
