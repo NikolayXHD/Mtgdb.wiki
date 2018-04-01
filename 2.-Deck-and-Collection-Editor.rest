@@ -81,7 +81,7 @@ text. It also suppresses tooltips.
 Press ``Esc`` or ``click`` on non-text area within search result to remove text selection. Useful if you
 want to ``Ctrl`` + ``C`` your deck into cliboard instead of currently selected text.
 
-You can also select text from tooltips on card texts. This is helpful when the field is small or the text 
+The texts on tooltips on card text are also selectable. This is helpful when the field is small or the text 
 is too long.
 
 Window header buttons
