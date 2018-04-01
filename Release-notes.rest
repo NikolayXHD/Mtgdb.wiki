@@ -13,7 +13,7 @@ select all text in a hovered field.
 When selecting text in small fields hold ``Alt`` to suppress showing ``Sort`` and ``Search`` 
 buttons over text.
 
-Press Esc or click on non-text area within search result to remove text selection. Useful if
+Press ``Esc`` or ``click`` on non-text area within search result to remove text selection. Useful if
 you want to ``Ctrl`` + ``C`` your deck into cliboard instead of currently selected text.
 
 Suppressing tooltips when ``Alt`` key is down
