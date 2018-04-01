@@ -8,9 +8,9 @@ If you want to copy some text into Clipboard, it's no longer necessary to select
 from tooltips. Just select the text you want directly in search result.
 
 If you want to select some text that does not fit into field area use ``Ctrl`` + ``A`` to 
-select all text in hovered field.
+select all text in a hovered field.
 
-When selecting text in small fields Hold ``Alt`` to suppress showing ``Sort`` and ``Search`` 
+When selecting text in small fields hold ``Alt`` to suppress showing ``Sort`` and ``Search`` 
 buttons over text.
 
 Press Esc or click on non-text area within search result to remove text selection. Useful if
