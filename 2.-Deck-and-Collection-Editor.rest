@@ -69,6 +69,18 @@ within the match.
 .. image::  ../raw/master/out/help/l/sample-hand.jpg
    :target: ../raw/master/out/help/l/sample-hand.jpg
 
+Selecting text in search result
+-------------------------------
+
+If you want to select some text that does not fit into field area use ``Ctrl`` + ``A`` to select all text
+in a hovered field.
+
+When selecting text in small fields hold ``Alt`` to suppress showing ``Sort`` and ``Search`` buttons over
+text. It also suppresses tooltips.
+
+Press ``Esc`` or ``click`` on non-text area within search result to remove text selection. Useful if you
+want to ``Ctrl`` + ``C`` your deck into cliboard instead of currently selected text.
+
 Window header buttons
 ---------------------
 
