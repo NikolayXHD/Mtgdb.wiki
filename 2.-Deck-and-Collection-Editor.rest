@@ -72,8 +72,8 @@ within the match.
 Selecting text in Search result
 -------------------------------
 
-``Ctrl`` + ``A`` selects all text in a hovered field. Use it to select some text that does not fit into 
-field area.
+``Ctrl`` + ``A`` selects all text in a hovered field. Useful to select some text not fitting into field
+area.
 
 When selecting text in small fields hold ``Alt`` to suppress showing ``Sort`` and ``Search`` buttons over
 text. It also suppresses tooltips.
