@@ -10,13 +10,11 @@ from tooltips. Just select the text you want directly in search result.
 If you want to select some text that does not fit into field area use ``Ctrl`` + ``A`` to 
 select all text in hovered field.
 
-- Card text can be selected using mouse by dragging text selection area
-- Hover mouse pointer over text and press ``Ctrl`` + ``A`` to select all text in a field,
-  including invisible due to small field size
-- Hold ``Alt`` When selecting text in small fields to suppress showing ``Sort`` and 
-  ``Search`` buttons over text
-- When some text is selected ``Ctrl`` + ``C`` copies it into Clipboard instead of copying Deck
-- Press Esc or click on non-text area within search result to remove text selection
+When selecting text in small fields Hold ``Alt`` to suppress showing ``Sort`` and ``Search`` 
+buttons over text.
+
+Press Esc or click on non-text area within search result to remove text selection. Useful if
+you want to ``Ctrl`` + ``C`` your deck into cliboard instead of currently selected text.
 
 Suppressing tooltips when ``Alt`` key is down
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
