@@ -69,8 +69,8 @@ within the match.
 .. image::  ../raw/master/out/help/l/sample-hand.jpg
    :target: ../raw/master/out/help/l/sample-hand.jpg
 
-Selecting text in Search result
--------------------------------
+Selecting card text in Search result
+------------------------------------
 
 ``Ctrl`` + ``A`` selects all text in a hovered field. Useful to select some text not fitting into field
 area.
