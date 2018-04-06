@@ -12,7 +12,7 @@ show more similar cards first unless there is another sorting by some field.
 Correctly higlighting matched phrases in Search result
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-For a query like ``search: text: "your hand"`` the entire phrase is highligted.
+For a query like ``text: "your hand"`` the entire phrase is highligted.
 Previously words ``your`` and ``hand`` would be highlighted separately.
 
 Remove term from search input when clicking search button over card text second time
