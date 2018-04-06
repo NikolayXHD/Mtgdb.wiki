@@ -65,7 +65,7 @@ Search similar cards
     | ``like: "predator ooze" ~0.75`` | To reduce or increase count of cards in search result change   |
     |                                 | similarity in slop modifier, e.g. ``~0.8``. Default is ``0.6``.|
     +---------------------------------+----------------------------------------------------------------+
-    | Istead of typing the query      | .. image::  ../raw/master/out/help/s/like_query.jpg            |
+    | Instead of typing the query     | .. image::  ../raw/master/out/help/s/like_query.jpg            |
     | manually, click the button on   |     :target: ../raw/master/out/help/l/like_query.jpg           |
     | top-right corner of card image. |                                                                |
     |                                 |                                                                |
