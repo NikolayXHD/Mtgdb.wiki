@@ -49,6 +49,8 @@ cards query will be added to search input.
 .. image::  ../raw/master/out/help/s/like_query.jpg
    :target: ../raw/master/out/help/l/like_query.jpg
 
+
+
 .. table:: Similar cards query syntax
     :widths: 40 60
 
@@ -57,7 +59,7 @@ cards query will be added to search input.
     |                                 | compared by ``Text`` and ``GeneratedMana`` fields.             |
     | ``like: "thalia's lieutenant"`` |                                                                |
     |                                 | Colon must be followed by a card name e.g ``displace``.        |
-    | ``like: "predator ooze" ~0.75`` |                                                                |
+    | ``like: "predator ooze"~0.75``  |                                                                |
     |                                 | Name containing whitespace must be quoted ``"``.               |
     |                                 |                                                                |
     |                                 | To reduce or increase count of cards in search result change   |
