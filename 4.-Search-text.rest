@@ -1,4 +1,4 @@
-.. image::  ../raw/master/out/help/l/search_intellisense.jpg
+.. image::  ../raw/master/out/help/s/search_intellisense.jpg
    :target: ../raw/master/out/help/l/search_intellisense.jpg
 
 Basic examples
