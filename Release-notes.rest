@@ -9,6 +9,9 @@ Example query: ``like: rancor``. When looking for similar cards only ``Text``
 and ``Generated mana`` fields are considered. Search result is ordered to
 show more similar cards first unless there is another sorting by some field.
 
+There is a new button on top-right corner of card image to add similar cards query
+to search input.
+
 Correctly higlighting matched phrases in Search result
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
