@@ -28,9 +28,9 @@ Caveats
 |                               | unless you write ``AND`` between them.                           |
 |                               |                                                                  |
 |                               | Correct queries would be ``name: "shivan dragon"`` or            |
-|                               | ``name:(shivan OR dragon)``                                      |
+|                               | ``name:(shivan AND dragon)``                                     |
 +-------------------------------+------------------------------------------------------------------+
-| ``angel OR demon``            | *will not* match words like ``angelic``. Use wildcards ``*`` and |
+| ``angel``                     | *will not* match words like ``angelic``. Use wildcards ``*`` and |
 |                               | ``?`` to search by partial word, e.g. ``angel*``                 |
 +-------------------------------+------------------------------------------------------------------+
 |                               | Search is case-INsensitive. However boolean operators ``AND``    |
