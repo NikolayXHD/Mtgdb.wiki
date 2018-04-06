@@ -24,7 +24,7 @@ to search input.
 Showing entire card name in intellisense
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Previously intellisense for card name was showing only separate words from name.
+Previously intellisense on card name was showing only separate words from name.
 
 Fixed intellisense bug
 ~~~~~~~~~~~~~~~~~~~~~~
