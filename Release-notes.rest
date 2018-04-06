@@ -7,7 +7,7 @@ Search similar cards
 Search text supports syntax for looking for cards similar to a given card.
 Example query: ``like: rancor``. When looking for similar cards only ``Text`` 
 and ``Generated mana`` fields are considered. Search result is ordered to
-show more similar cards first unles there is another sorting by some field.
+show more similar cards first unless there is another sorting by some field.
 
 Correctly higlighting matched phrases in Search result
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
