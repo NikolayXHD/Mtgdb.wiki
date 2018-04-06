@@ -68,9 +68,13 @@ Search similar cards
     | Istead of typing the query      | .. image::  ../raw/master/out/help/s/like_query.jpg            |
     | manually, click the button on   |     :target: ../raw/master/out/help/l/like_query.jpg           |
     | top-right corner of card image. |                                                                |
-    |                                 | Search result is ordered to show most similar cards first      |
-    | The query will be added to      | unless it is sorted by some fields                             |
+    |                                 |                                                                |
+    | The query will be added to      |                                                                |
     | search input.                   |                                                                |
+    |                                 |                                                                |
+    | Search result is ordered to show|                                                                |
+    | most similar cards first unless |                                                                |
+    | it is sorted by some card fields|                                                                |
     +---------------------------------+----------------------------------------------------------------+
 
 More syntax details
