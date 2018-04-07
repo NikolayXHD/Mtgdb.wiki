@@ -1,5 +1,7 @@
-3.4.0.0
+3.5.0.0
 -------
+
+Buttons over card image to edit Deck and Collection
 
 Search similar cards
 ~~~~~~~~~~~~~~~~~~~~
