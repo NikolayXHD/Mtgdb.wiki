@@ -3,6 +3,8 @@
 
 Buttons over card image to edit Deck and Collection
 
+3.4.0.0
+
 Search similar cards
 ~~~~~~~~~~~~~~~~~~~~
 
