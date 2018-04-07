@@ -4,7 +4,7 @@ Basic examples
 | ``llanowar elves``            | yields cards that have *either* **llanowar** *OR* **elves**  in  |
 |                               | *any field*                                                      |
 +-------------------------------+------------------------------------------------------------------+
-| ``"llanowar elves"``          | in contrast yelds the card that contain *both words in exactly   |
+| ``"llanowar elves"``          | in contrast yelds cards that contain *both words in exactly      |
 |                               | same order* in *some field*                                      |
 +-------------------------------+------------------------------------------------------------------+
 | ``name:"llanowar elves"``     | restricts the search to *name* field only                        |
