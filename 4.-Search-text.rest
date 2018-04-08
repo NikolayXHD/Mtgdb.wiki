@@ -101,7 +101,7 @@ package-summary.html#package_description>`_.
 |                          |                                      | Rogue OR Rat                   |
 +--------------------------+--------------------------------------+--------------------------------+
 | ``*`` means 0 or more    | ``Subtype:(*ngel OR dem*             | control whether you search by  |
-| characters               | OR human NOT rogue)``                | word's prefix, suffix or you   |
+| characters               | OR human)``                          | word's prefix, suffix or you   |
 |                          |                                      | need exact word                |
 +--------------------------+--------------------------------------+--------------------------------+
 | ``?`` means any one      | ``su????*``                          | searches a word starting with  |
@@ -109,15 +109,15 @@ package-summary.html#package_description>`_.
 |                          |                                      | characters                     |
 +--------------------------+--------------------------------------+--------------------------------+
 | Search by **regular      | ``nameen:/[ab]nge.{1,2}|demon/``     | forward slashes ``/`` delimit  |
-| expression**             |                                      | regular expression boundaries  |
+| expression**             |                                      | regular expression             |
 +--------------------------+--------------------------------------+--------------------------------+
 | Search by approximate    | ``nevniniral~``                      | returns                        |
 | spelling                 |                                      | Nevin\ **Y**\ rral's Disk and  |
 |                          |                                      | other cards mentioning         |
 |                          |                                      | Nevinyrral in text             |
 +--------------------------+--------------------------------------+--------------------------------+
-| Desired minimum          | | ``nevniniral~0.2``                 | default similarity is 0.5      |
-| similarity               | | ``nevniniral~0.9``                 | min is 0, max is 1             |
+| Desired minimum          | | ``neviniral~0.2``                  | default similarity is 0.5      |
+| similarity               | | ``neviniral~0.9``                  | min is 0, max is 1             |
 +--------------------------+--------------------------------------+--------------------------------+
 | Proximity search         | ``"Mana color"~2``                   | searches for text where words  |
 |                          |                                      | mana and color have 2 or less  |
