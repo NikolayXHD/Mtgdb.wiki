@@ -130,7 +130,7 @@ package-summary.html#package_description>`_.
 |                          | ``PricingMid:{100 TO *}``            | searches cards with price      |
 |                          |                                      | strictly > than 100$           |
 |                          +--------------------------------------+--------------------------------+
-|                          | ``ManaCost:{0 TO 2]``                | curly brace ``{`` makes non-   |
+|                          | ``Cmc:{0 TO 2]``                     | curly brace ``{`` makes non-   |
 |                          |                                      | inclusive boundary. square     |
 |                          |                                      | ``]`` brace makes it inclusive:|
 |                          |                                      |                                |
