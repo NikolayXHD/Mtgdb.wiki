@@ -9,8 +9,8 @@ Basic examples
 +-------------------------------+------------------------------------------------------------------+
 | ``name:"llanowar elves"``     | restricts the search to *name* field only                        |
 +-------------------------------+------------------------------------------------------------------+
-| ``llanowar AND elves``        | requres both words to be present without restricting the order of|
-|                               | words nor requiring them to appear in the same field             |
+| ``llanowar AND elves``        | requires both words to be present without restricting the order  |
+|                               | of words nor requiring them to appear in the same field          |
 +-------------------------------+------------------------------------------------------------------+
 
 Intellisense
