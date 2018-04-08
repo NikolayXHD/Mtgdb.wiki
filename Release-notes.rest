@@ -1,3 +1,17 @@
+3.5.0.1
+-------
+
+Better support for searching by keyword abilities
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Added ``Keywords:`` field to search text, supports ~150 MTG keyword abilities. 
+Previously the only way to search by keywords were Filter buttons with only ~50 values.
+
+Search input examples menu
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Can be opened by a book icon at right boundary of search text input.
+
 3.5.0.0
 -------
 
