@@ -95,9 +95,9 @@ package-summary.html#package_description>`_.
 +--------------------------+--------------------------------------+--------------------------------+
 | Searh in any field       | ``disk``                             |                                |
 +--------------------------+--------------------------------------+--------------------------------+
-| search the entire phrase | ``"Llanowar elves"``                 | using quotes                   |
+| Search the entire phrase | ``"Llanowar elves"``                 | using quotes                   |
 +--------------------------+--------------------------------------+--------------------------------+
-| default operator is OR   | ``Type:(Rogue Rat)``                 | matches any card of types      |
+| Default operator is OR   | ``Type:(Rogue Rat)``                 | matches any card of types      |
 |                          |                                      | Rogue OR Rat                   |
 +--------------------------+--------------------------------------+--------------------------------+
 | ``*`` means 0 or more    | ``Subtype:(*ngel OR dem*             | control whether you search by  |
@@ -111,12 +111,12 @@ package-summary.html#package_description>`_.
 | Search by **regular      | ``nameen:/[ab]nge.{1,2}|demon/``     | forward slashes ``/`` delimit  |
 | expression**             |                                      | regular expression boundaries  |
 +--------------------------+--------------------------------------+--------------------------------+
-| search by approximate    | ``nevniniral~``                      | returns                        |
+| Search by approximate    | ``nevniniral~``                      | returns                        |
 | spelling                 |                                      | Nevin\ **Y**\ rral's Disk and  |
 |                          |                                      | other cards mentioning         |
 |                          |                                      | Nevinyrral in text             |
 +--------------------------+--------------------------------------+--------------------------------+
-| desired minimum          | | ``nevniniral~0.2``                 | default similarity is 0.5      |
+| Desired minimum          | | ``nevniniral~0.2``                 | default similarity is 0.5      |
 | similarity               | | ``nevniniral~0.9``                 | min is 0, max is 1             |
 +--------------------------+--------------------------------------+--------------------------------+
 | Proximity search         | ``"Mana color"~2``                   | searches for text where words  |
@@ -136,13 +136,13 @@ package-summary.html#package_description>`_.
 |                          |                                      |                                |
 |                          |                                      | 0 < ``ManaCost`` <= 2          |
 +--------------------------+--------------------------------------+--------------------------------+
-| range search with text   | ``Name:[a TO ced]``                  | any word which lies between    |
+| Range search with text   | ``Name:[a TO ced]``                  | any word which lies between    |
 |                          |                                      | 'a' and 'ced' in               |
 |                          |                                      | alphanumerical order           |
 +--------------------------+--------------------------------------+--------------------------------+
-| term boosting            | ``Angel^3 OR Demon``                 | ^3 booster to Angel term is    |
-|                          |                                      | ignored. Term boosting is      |
-|                          |                                      | *not* supported                |
+| Term boosting            | ``Angel^3 OR Demon``                 | ^3 booster affects sort result |
+|                          |                                      | order favoring angel matches   |
+|                          |                                      | over demon by a factor of 3    |
 +--------------------------+--------------------------------------+--------------------------------+
 
 Search input keyboard shortcuts
