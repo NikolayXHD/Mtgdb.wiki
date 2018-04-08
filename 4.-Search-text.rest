@@ -140,7 +140,7 @@ package-summary.html#package_description>`_.
 |                          |                                      | 'a' and 'ced' in               |
 |                          |                                      | alphanumerical order           |
 +--------------------------+--------------------------------------+--------------------------------+
-| Term boosting            | ``Angel^3 OR Demon``                 | ^3 booster affects sort result |
+| Term boosting            | ``Angel^3 OR Demon``                 | booster 3 affects search result|
 |                          |                                      | order favoring angel matches   |
 |                          |                                      | over demon by a factor of 3    |
 +--------------------------+--------------------------------------+--------------------------------+
