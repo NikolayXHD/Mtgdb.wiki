@@ -108,10 +108,10 @@ package-summary.html#package_description>`_.
 | character                |                                      | ``su`` that has at least 6     |
 |                          |                                      | characters                     |
 +--------------------------+--------------------------------------+--------------------------------+
-| Search by **regular      | ``nameen:/[ab]nge.{1,2}|demon/``     | forward slashes ``/`` delimit  |
-| expression**             |                                      | regular expression             |
+| Search by *regular       | ``nameen:/[ab]nge.{1,2}|demon/``     | forward slashes ``/`` delimit  |
+| expression*              |                                      | regular expression             |
 +--------------------------+--------------------------------------+--------------------------------+
-| Search by approximate    | ``nevniniral~``                      | returns                        |
+| Search by approximate    | ``neviniral~``                       | returns                        |
 | spelling                 |                                      | Nevin\ **Y**\ rral's Disk and  |
 |                          |                                      | other cards mentioning         |
 |                          |                                      | Nevinyrral in text             |
