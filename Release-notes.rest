@@ -1,3 +1,14 @@
+3.5.0.2
+-------
+
+Showing currently sorted fields in status bar below search result
+
+Reduced intellisense lag
+
+Fix broken Search result alignment buttons
+
+Minor improvements in search input higlighting
+
 3.5.0.1
 -------
 
