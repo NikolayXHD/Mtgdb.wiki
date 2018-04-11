@@ -7,7 +7,7 @@ Reduced intellisense lag
 
 Fix broken Search result alignment buttons
 
-Minor improvements in search input higlighting
+Minor improvements in search input highlighting
 
 3.5.0.1
 -------
