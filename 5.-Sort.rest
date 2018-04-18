@@ -1,9 +1,12 @@
 Sorting search result
 ---------------------
 
-By default the cards are sorted in the same order they appear in ``data\AllSets-x.json`` file. You
-can sort by most fields you see in search result. To make ``sort`` button visible move the mouse
-over a field you want to sort.
+By default the cards are sorted in the same order they appear in ``data\AllSets-x.json`` file. 
+When you apply search text, the result is sorted by relevance to the query. Cards with same relevance
+follow the initial order from ``data\AllSets-x.json``.
+
+You can sort by most fields you see in search result. To see ``sort`` button move the mouse over a field
+you want to sort.
 
 .. image::  ../raw/master/out/help/l/sort.jpg
    :target: ../raw/master/out/help/l/sort.jpg
