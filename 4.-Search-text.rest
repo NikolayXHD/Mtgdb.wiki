@@ -140,9 +140,10 @@ package-summary.html#package_description>`_.
 |                          |                                      | 'a' and 'ced' in               |
 |                          |                                      | alphanumerical order           |
 +--------------------------+--------------------------------------+--------------------------------+
-| Term boosting            | ``Angel^3 OR Demon``                 | booster affects search result  |
-|                          |                                      | order favoring angel matches   |
-|                          |                                      | over demon by a factor of 3    |
+| Term boosting            | ``Angel^3 OR Demon``                 | booster ``^3`` affects search  |
+|                          |                                      | result sort order. It          |
+|                          |                                      | multiplies relevance for angel |
+|                          |                                      | matches by 3                   |
 +--------------------------+--------------------------------------+--------------------------------+
 
 Search input keyboard shortcuts
