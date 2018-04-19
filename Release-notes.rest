@@ -1,3 +1,11 @@
+3.5.0.5
+-------
+
+New sets
+
+- DOM - Dominaria
+- DDU - Duel Decks: Elves vs. Inventors
+
 3.5.0.2
 -------
 
