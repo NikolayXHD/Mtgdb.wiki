@@ -28,7 +28,7 @@ Feature list
 | Feature                                      | Illustration                                      |
 +==============================================+===================================================+
 | Database conains all MTG sets                | .. image::  ../raw/master/out/help/s/             |
-| up to **Rivals of Ixalan**                   |             Ixalan_crop.jpg                       |
+| up to **Dominaria**                          |             Ixalan_crop.jpg                       |
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             Ixalan_crop.jpg                       |
 +----------------------------------------------+---------------------------------------------------+
