@@ -1,3 +1,8 @@
+3.5.0.6
+-------
+
+Changed image storage from Mega.nz to Google Drive to improve download speed.
+
 3.5.0.5
 -------
 
