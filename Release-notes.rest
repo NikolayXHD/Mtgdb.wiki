@@ -1,3 +1,8 @@
+3.5.0.7
+-------
+
+Dominaria translations
+
 3.5.0.6
 -------
 
