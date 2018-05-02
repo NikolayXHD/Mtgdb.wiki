@@ -1,7 +1,7 @@
 3.5.0.8
 -------
 
-More accurate keyword patterns e.g. ``Megamorph`` is recognized as ``Morph`` keyword variant.
+More accurate keyword patterns e.g. ``Megamorph`` is recognized as a ``Morph`` keyword variant.
 
 Some new keywords e.g. ``Can't be countered``, ``Can't be regenerated``.
 
