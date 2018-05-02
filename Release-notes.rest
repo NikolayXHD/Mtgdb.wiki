@@ -1,3 +1,14 @@
+3.5.0.8
+-------
+
+More accurate keyword patterns e.g. ``Megacycling`` is recognized as ``Cycling`` keyword variant.
+
+Some new keywords e.g. ``Can't be countered``, ``Can't be regenerated``.
+
+More accurate undo / redo behavior in Search text input.
+
+In search text input ``Alt`` + ``Down`` / ``Up`` cycles field value in alphabetical order without opening intellisense menu.
+
 3.5.0.7
 -------
 
