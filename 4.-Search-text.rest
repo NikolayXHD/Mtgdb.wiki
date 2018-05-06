@@ -1,4 +1,4 @@
-Basic examples
+index/Basic examples
 --------------
 +-------------------------------+------------------------------------------------------------------+
 | ``llanowar elves``            | yields cards that have *either* **llanowar** *OR* **elves**  in  |
@@ -165,6 +165,10 @@ Search input keyboard shortcuts
 |                                      | ``Ctrl``\ +\ ``SPACE`` when search text is empty          |
 +--------------------------------------+-----------------------------------------------------------+
 | Intellisense on value                | Type something, press ``Ctrl+SPACE``                      |
++--------------------------------------+-----------------------------------------------------------+
+| Cycle field value alphabetically     | - Move cursor to the field *value* to be cycled.          |
+| without intellisense menu            | - ``Alt``\ + \ ``Down`` to replace with next value        |
+|                                      | - ``Alt``\ + \ ``Up`` to replace with previous value      |
 +--------------------------------------+-----------------------------------------------------------+
 | Intellisense on specific field's     | Type field name, type ``:``, hit ``Ctrl``\ +\ ``SPACE``   |
 | value                                |                                                           |
