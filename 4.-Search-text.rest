@@ -166,12 +166,12 @@ Search input keyboard shortcuts
 +--------------------------------------+-----------------------------------------------------------+
 | Intellisense on value                | Type something, press ``Ctrl+SPACE``                      |
 +--------------------------------------+-----------------------------------------------------------+
+| Intellisense on specific field's     | Type field name, type ``:``, hit ``Ctrl``\ +\ ``SPACE``   |
+| value                                |                                                           |
++--------------------------------------+-----------------------------------------------------------+
 | Cycle field value alphabetically     | - Move cursor to the field *value* to be cycled.          |
 | without intellisense menu            | - ``Alt``\ + \ ``Down`` to replace with next value        |
 |                                      | - ``Alt``\ + \ ``Up`` to replace with previous value      |
-+--------------------------------------+-----------------------------------------------------------+
-| Intellisense on specific field's     | Type field name, type ``:``, hit ``Ctrl``\ +\ ``SPACE``   |
-| value                                |                                                           |
 +--------------------------------------+-----------------------------------------------------------+
 | Erase one word                       | ``Ctrl``\ +\ ``Backspace``                                |
 +--------------------------------------+-----------------------------------------------------------+
