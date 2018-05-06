@@ -169,9 +169,9 @@ Search input keyboard shortcuts
 | Intellisense on specific field's     | Type field name, type ``:``, hit ``Ctrl``\ +\ ``SPACE``   |
 | value                                |                                                           |
 +--------------------------------------+-----------------------------------------------------------+
-| Cycle field value alphabetically     | |Move cursor to the field *value* to be cycled            |
-| without intellisense menu            | |``Alt``\ + \ ``Down`` to replace with next value         |
-|                                      | |``Alt``\ + \ ``Up`` to replace with previous value       |
+| Cycle field value alphabetically     | | Move cursor to the field *value* to be cycled           |
+| without intellisense menu            | | ``Alt``\ + \ ``Down`` to replace with next value        |
+|                                      | | ``Alt``\ + \ ``Up`` to replace with previous value      |
 +--------------------------------------+-----------------------------------------------------------+
 | Erase one word                       | ``Ctrl``\ +\ ``Backspace``                                |
 +--------------------------------------+-----------------------------------------------------------+
