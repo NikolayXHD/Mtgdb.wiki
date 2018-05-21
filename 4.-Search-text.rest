@@ -106,8 +106,6 @@ Query language used in search text is `Lucene
 +--------------------------+--------------------------------------+--------------------------------+
 | Search the entire phrase | ``"Llanowar elves"``                 | using quotes                   |
 +--------------------------+--------------------------------------+--------------------------------+
-
-+--------------------------+--------------------------------------+--------------------------------+
 | Default operator is OR   | ``Type:(Rogue Rat)``                 | matches any card of types      |
 |                          |                                      | Rogue OR Rat                   |
 +--------------------------+--------------------------------------+--------------------------------+
@@ -156,6 +154,20 @@ Query language used in search text is `Lucene
 |                          |                                      | multiplies relevance for angel |
 |                          |                                      | matches by 3                   |
 +--------------------------+--------------------------------------+--------------------------------+
+
+In addition to basic Lucene query syntax, complex phrases are allowed:
+
++-------------------------------------------+------------------------------------------------------+
+| ``text: "/counters?/ (on OR from) it"``   | First word in a phrase is defined by a regular       |
+|                                           | expression subquery, second by a boolean subquery.   |
+|                                           | Third word ``it`` is defined like in regular phrase. |
++-------------------------------------------+------------------------------------------------------+
+| ``text: "/counters?/ (on OR from) it"~2`` | Modifier ``~2`` allows up to 2 words between phrase  |
+|                                           | terms.                                               |
++-------------------------------------------+------------------------------------------------------+
+| ``text: "/deal(s|t)?/ damage"~0.5``       | Use fractional modifier to allow reverse order of    |
+|                                           | words in matched text.                               |
++-------------------------------------------+------------------------------------------------------+
 
 Search input keyboard shortcuts
 -------------------------------
