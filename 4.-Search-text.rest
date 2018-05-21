@@ -53,7 +53,7 @@ Search by keyword ability
 
 Filter buttons above search input do the same but provide far less keywords.
 
-+------------------------------ +------------------------------------------------------------------+
++-------------------------------+------------------------------------------------------------------+
 | ``keywords: "deal damage"``   | Values containing whitespace must be quoted                      |
 +-------------------------------+------------------------------------------------------------------+
 
