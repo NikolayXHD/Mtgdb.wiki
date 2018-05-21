@@ -51,8 +51,6 @@ Caveats
 Search by keyword ability
 -------------------------
 
- provide far less keywords.
-
 +-------------------------------+------------------------------------------------------------------+
 | ``keywords: "deal damage"``   | Filter buttons above search input do the same but provide far    |
 |                               | less keywords.                                                   |
