@@ -53,9 +53,9 @@ Search by keyword ability
 
 Filter buttons above search input do the same but provide far less keywords.
 
-+------------------------------------------+-------------------------------------------------------+
-| ``keywords: "deal damage"``              | Values containint whitespace must be quoted           |
-+------------------------------------------+-------------------------------------------------------+
++------------------------------ +------------------------------------------------------------------+
+| ``keywords: "deal damage"``   | Values containing whitespace must be quoted                      |
++-------------------------------+------------------------------------------------------------------+
 
 Search similar cards
 --------------------
