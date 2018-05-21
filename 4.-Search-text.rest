@@ -51,10 +51,13 @@ Caveats
 Search by keyword ability
 -------------------------
 
-Filter buttons above search input do the same but provide far less keywords.
+ provide far less keywords.
 
 +-------------------------------+------------------------------------------------------------------+
-| ``keywords: "deal damage"``   | Values containing whitespace must be quoted                      |
+| ``keywords: "deal damage"``   | Filter buttons above search input do the same but provide far    |
+|                               | less keywords.                                                   |
+|                               |                                                                  |
+|                               | Values containing whitespace must be quoted.                     |
 +-------------------------------+------------------------------------------------------------------+
 
 Search similar cards
