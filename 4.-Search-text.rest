@@ -91,8 +91,7 @@ More syntax details
 -------------------
 
 Query language used in search text is `Lucene 
-<https://lucene.apache.org/core/4_0_0/queryparser/org/apache/lucene/queryparser/classic/
-package-summary.html#package_description>`_.
+<https://lucene.apache.org/core/7_3_1/queryparser/org/apache/lucene/queryparser/classic/package-summary.html#package.description>`_.
 
 +--------------------------+--------------------------------------+--------------------------------+
 | feature                  | example                              | comment                        |
@@ -106,6 +105,8 @@ package-summary.html#package_description>`_.
 | Searh in any field       | ``disk``                             |                                |
 +--------------------------+--------------------------------------+--------------------------------+
 | Search the entire phrase | ``"Llanowar elves"``                 | using quotes                   |
++--------------------------+--------------------------------------+--------------------------------+
+
 +--------------------------+--------------------------------------+--------------------------------+
 | Default operator is OR   | ``Type:(Rogue Rat)``                 | matches any card of types      |
 |                          |                                      | Rogue OR Rat                   |
