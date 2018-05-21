@@ -1,4 +1,4 @@
-index/Basic examples
+Basic examples
 --------------
 +-------------------------------+------------------------------------------------------------------+
 | ``llanowar elves``            | yields cards that have *either* **llanowar** *OR* **elves**  in  |
@@ -47,6 +47,15 @@ Caveats
 |                               | Search is case-INsensitive. However boolean operators ``AND``    |
 |                               | ``OR`` ``NOT`` must be written uppercase.                        |
 +-------------------------------+------------------------------------------------------------------+
+
+Search by keyword ability
+-------------------------
+
+Filter buttons above search input do the same but provide far less keywords.
+
++------------------------------------------+-------------------------------------------------------+
+| ``keywords: "deal damage"``              | Values containint whitespace must be quoted           |
++------------------------------------------+-------------------------------------------------------+
 
 Search similar cards
 --------------------
