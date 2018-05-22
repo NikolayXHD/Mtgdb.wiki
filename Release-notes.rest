@@ -19,7 +19,7 @@ Use fractional modifier (new feature) to allow reverse order of words: ``text: "
 Filter buttons
 ~~~~~~~~~~~~~~
 
-Only show left or bottom row of icons in default state. Value in second row is shown when selected or hovered.
+Left and bottom rows of icons are hidden in default state. Value in second row is shown when selected or hovered.
 
 New filter buttons group to filter by card *Layout*.
 
