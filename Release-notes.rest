@@ -10,7 +10,7 @@ First word is specified by a regular expression subquery ``/counters?/``.
 
 Second word is specified by a boolean subquery ``on OR from``.
 
-Third word is specified simply as in a regular phrase query.
+Third word ``it`` is specified simply as in a regular phrase query.
 
 As allways use modifier to allow non-zero words count between the words in phrase query: ``text: "counter target spell"~3``.
 
