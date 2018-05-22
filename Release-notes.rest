@@ -1,3 +1,32 @@
+3.6.0.0
+-------
+
+Complex phrase query
+~~~~~~~~~~~~~~~~~~~~
+
+Subqueries can now be used inside phrase query: ``text: "/counters?/ (on OR from) it"``
+
+First word is specified by a regular expression subquery ``/counters?/``.
+
+Second word is specified by a boolean subquery ``on OR from``.
+
+Third word is specified simply as in a regular phrase query.
+
+As allways use modifier to allow non-zero words count between the words in phrase query: ``text: "counter target spell"~3``.
+
+Use fractional modifier (new feature) to allow reverse order of words in matched text: ``"dealt damage"~2.5``
+
+Filter buttons
+~~~~~~~~~~~~~~
+
+Only show left or bottom row of icons in default state. Value in second row is shown when selected or hovered.
+
+New filter buttons group to filter by card *Layout*.
+
+More keyword abilities filter buttons.
+
+Keyword abilities button group was split in 2 groups. New group is for *mana related* abilities.
+
 3.5.0.9
 -------
 
