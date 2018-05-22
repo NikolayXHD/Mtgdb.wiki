@@ -163,17 +163,17 @@ In addition to basic Lucene query syntax, complex phrases are allowed:
 .. table::
     :widths: 40 60
 
-  +-------------------------------------------+------------------------------------------------------+
-  | ``text: "/counters?/ (on OR from) it"``   | First word in a phrase is defined by a regular       |
-  |                                           | expression subquery, second by a boolean subquery.   |
-  |                                           | Third word ``it`` is defined like in regular phrase. |
-  +-------------------------------------------+------------------------------------------------------+
-  | ``text: "/counters?/ (on OR from) it"~2`` | Modifier ``~2`` allows up to 2 words between phrase  |
-  |                                           | terms.                                               |
-  +-------------------------------------------+------------------------------------------------------+
-  | ``text: "/deal(s|t)?/ damage"~0.5``       | Use fractional modifier to allow reverse order of    |
-  |                                           | words in matched text.                               |
-  +-------------------------------------------+------------------------------------------------------+
+    +-------------------------------------------+------------------------------------------------------+
+    | ``text: "/counters?/ (on OR from) it"``   | First word in a phrase is defined by a regular       |
+    |                                           | expression subquery, second by a boolean subquery.   |
+    |                                           | Third word ``it`` is defined like in regular phrase. |
+    +-------------------------------------------+------------------------------------------------------+
+    | ``text: "/counters?/ (on OR from) it"~2`` | Modifier ``~2`` allows up to 2 words between phrase  |
+    |                                           | terms.                                               |
+    +-------------------------------------------+------------------------------------------------------+
+    | ``text: "/deal(s|t)?/ damage"~0.5``       | Use fractional modifier to allow reverse order of    |
+    |                                           | words in matched text.                               |
+    +-------------------------------------------+------------------------------------------------------+
 
 Search input keyboard shortcuts
 -------------------------------
