@@ -161,7 +161,7 @@ Complex phrase query
 In addition to basic Lucene query syntax, complex phrases are allowed:
 
 .. table::
-    :widths: 50 50
+    :widths: 45 55
 
     +-------------------------------------------+------------------------------------------------------+
     | ``text: "/counters?/ (on OR from) it"``   | First word in a phrase is defined by a regular       |
