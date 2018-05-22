@@ -25,7 +25,7 @@ Added buttons group to filter by *layout* field.
 
 Added more *keyword ability* buttons.
 
-Keyword ability buttons were split in 2 groups. New group is for *mana related* abilities.
+Keyword ability buttons were split in 2 groups. New group is for *cast related* abilities such as ``Cascade`` or ``Improvise``.
 
 3.5.0.9
 -------
