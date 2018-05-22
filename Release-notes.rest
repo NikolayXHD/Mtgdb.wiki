@@ -21,7 +21,7 @@ Filter buttons
 
 Left and bottom rows of icons are hidden in default state. Value in second row is shown when selected or hovered.
 
-New filter buttons group to filter by card *Layout*.
+Added buttons group to filter by *Layout*.
 
 More keyword abilities filter buttons.
 
