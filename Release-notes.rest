@@ -27,8 +27,8 @@ Added more *keyword ability* buttons.
 
 Keyword ability buttons were split in 2 groups. New group is for *cast related* abilities such as ``Cascade`` or ``Improvise``.
 
-Tooltip on card Text field
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+Tooltip on Text field
+~~~~~~~~~~~~~~~~~~~~~
 
 *Text* field tooltip also shows ``Keywords`` and ``Layout`` values.
 
