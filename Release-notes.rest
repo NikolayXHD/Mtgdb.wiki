@@ -14,7 +14,7 @@ Third word ``it`` is specified simply as in a regular phrase query.
 
 Use modifier to allow non-zero words count between the words in phrase query: ``text: "counter target spell"~3``.
 
-Use fractional modifier (new feature) to allow reverse order of words in matched text: ``"dealt damage"~2.5``
+Use fractional modifier (new feature) to allow reverse order of words: ``text: "dealt damage"~2.5``
 
 Filter buttons
 ~~~~~~~~~~~~~~
