@@ -131,6 +131,10 @@ Query language used in search text is `Lucene
 | Proximity search         | ``"Mana color"~2``                   | searches for text where words  |
 |                          |                                      | mana and color have 2 or less  |
 |                          |                                      | words between them             |
+|                          +--------------------------------------+--------------------------------+
+|                          | ``"dealt damage"~2.5``               | Use fractional modifier to     |
+|                          |                                      | allow reverse words order in   |
+|                          |                                      | matched text.                  |
 +--------------------------+--------------------------------------+--------------------------------+
 | Range search             | ``powerNum:[1 TO 4]``                | correctly filters number       |
 |                          |                                      | fields. No power 11 cards will |
