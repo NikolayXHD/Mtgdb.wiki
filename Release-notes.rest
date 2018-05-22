@@ -17,7 +17,7 @@ Use fractional modifier (new feature) to allow reverse order of words: ``text: "
 Filter buttons
 ~~~~~~~~~~~~~~
 
-Left and bottom rows of icons are hidden in default state. Value in second row is shown when selected or hovered.
+Left and bottom rows of icons are hidden in default state. Value icon in these rows is shown when selected or hovered.
 
 Added buttons group to filter by *layout* field.
 
