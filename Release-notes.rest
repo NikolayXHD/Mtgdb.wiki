@@ -21,11 +21,11 @@ Filter buttons
 
 Left and bottom rows of icons are hidden in default state. Value in second row is shown when selected or hovered.
 
-Added buttons group to filter by *Layout*.
+Added buttons group to filter by *layout* field.
 
-More keyword abilities filter buttons.
+Added more *keyword ability* buttons.
 
-Keyword abilities button group was split in 2 groups. New group is for *mana related* abilities.
+Keyword ability buttons were split in 2 groups. New group is for *mana related* abilities.
 
 3.5.0.9
 -------
