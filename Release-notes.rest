@@ -1,3 +1,19 @@
+3.6.0.5
+-------
+
+New sets
+
+- BBD - Battlebond
+- CM2 - Commander Anthology 2018
+- GS1 - Global Series: Jiang Yanggu and Mu Yanling
+- SS1 - Signature Spellbook: Jace
+
+New keywords ``Assist``, ``Support``. Search string example: ``keywords: (assist OR support)``
+
+Show ``GeneratedMana`` and ``Number`` values in tooltip over ``Text`` field
+
+Option to hide / show artworks in zoomed card's context menu
+
 3.6.0.3
 -------
 
