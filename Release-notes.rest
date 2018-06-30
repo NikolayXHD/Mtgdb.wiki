@@ -28,9 +28,8 @@ Current Limitations of ``Deck list`` feature
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - Only 2 ``Deck`` fields are available to search against - ``Name`` and ``Mana``.
-
-- There is no way to mass-import decks into Deck List tab. Decks must be opened
-from a file and saved into deck list one by one.
+- There is no way to mass-import decks into Deck List tab. Decks must be opened from a 
+  file and saved into deck list one by one.
 
 These limitations are to be addressed in future releases of Mtgdb.Gui.
 
