@@ -24,7 +24,7 @@ combining
 
 you are effectively filtering cards by presence of *Wishlist* or *For sale* tags on them.
 
-Current Limitations of ``Deck list`` feature
+Current limitations of ``Deck list`` feature
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - Only 2 ``Deck`` fields are available to search against - ``Name`` and ``Mana``.
