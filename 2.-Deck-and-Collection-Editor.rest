@@ -87,7 +87,7 @@ is too long.
 ``Deck list`` tab
 -----------------
 
-.. image::  ../raw/master/out/help/s/deck_list.jpg
+.. image::  ../raw/master/out/help/l/deck_list.jpg
    :target: ../raw/master/out/help/l/deck_list.jpg
 
 It is basically the list of decks saved within application. The first deck is the current opened deck.
@@ -97,7 +97,7 @@ current deck use ``save`` button below current deck's name field. This will add 
 There is a separate search text input to filter the list of saved decks. Filtering decks can be used to 
 search cards based on their presence in certain decks.
 
-.. image::  ../raw/master/out/help/s/filter_by_deck.jpg
+.. image::  ../raw/master/out/help/l/filter_by_deck.jpg
    :target: ../raw/master/out/help/l/filter_by_deck.jpg
 
 To do this use ``Filter cards by deck`` menu in deck list tab. It supports two modes:
