@@ -3,7 +3,7 @@
 
 Mass import decks to ``deck list``
 
-- by selecting multiple files in ``Load decks from file`` dialog
+- by selecting multiple files in ``Load deck(s) from file(s)`` dialog
 - by drag-n-dropping multiple files into application window
 
 Open deck from ``deck list`` in new tab by ``Middle``-click ``open`` button
