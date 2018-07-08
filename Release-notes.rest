@@ -1,3 +1,11 @@
+3.7.0.2
+-------
+
+Supported mass-loading decks into ``deck list``
+
+- by selecting multiple files in ``Load decks from file`` dialog
+- by drag-n-dropping multiple files into application window
+
 3.7.0.0
 -------
 
