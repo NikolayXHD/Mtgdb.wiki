@@ -1,3 +1,8 @@
+3.7.0.4
+-------
+
+Legality field in deck list
+
 3.7.0.3
 -------
 
