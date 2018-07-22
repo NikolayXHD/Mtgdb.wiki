@@ -1,7 +1,9 @@
 3.7.0.5
 -------
 
-M19 - Core 2019 Set
+New set M19 - Core 2019
+
+Better zoom images from XLHQ Mega directory for recently released sets
 
 Fixed some bugs
 
