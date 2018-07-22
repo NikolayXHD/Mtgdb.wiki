@@ -1,3 +1,16 @@
+3.7.0.5
+-------
+
+M19 - Core 2019 Set
+
+Fixed some bugs
+
+Deck list
+~~~~~~~~~
+
+- Filter by any deck field
+- Sort
+
 3.7.0.4
 -------
 
