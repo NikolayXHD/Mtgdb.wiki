@@ -1,3 +1,12 @@
+3.7.0.6
+-------
+
+More relevant values of Deck fields in Deck List. Deck list fields are calculated against 
+transformed decks where cards are replaced by variants from player's collection and/or 
+with known price.
+
+Enabled sort and filter by Deck fields such as `CollectedCountPercent`, `CollectedPricePercent` and so on.
+
 3.7.0.5
 -------
 
