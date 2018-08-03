@@ -1,6 +1,6 @@
 Introduction
-    | `Overview < >`_
     | `Download link <https://py3j9.app.goo.gl/dl>`_
+    | `Feature list <NikolayXHD/Mtgdb/wiki>`_
     | `Get started <1.-Get-started>`_
     | `Using custom images <9.-Using-custom-images>`_
     | `Release notes <Release-notes>`_
