@@ -1,0 +1,17 @@
+Introduction
+    | `Overview </>`_
+    | `Download link <https://py3j9.app.goo.gl/dl>`_
+    | `Get started <1.-Get-started>`_
+    | `Using custom images <9.-Using-custom-images>`_
+    | `Release notes <Release-notes>`_
+Edit Collection and Decks
+    | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
+    | `Drag-n-drop or Paste to import decks from Websites <2.1-Drag-n-drop-or-paste-from-Clipboard-to-import-decks-from-websites>`_
+    | `Import Collection & Decks from Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
+    | `Buttons in window title <2.3.-Window-header-buttons>`_
+Search and analyze Cards database
+    | `Filter buttons <3.-Filter-buttons>`_
+    | `Search text <4.-Search-text>`_
+    | `Sort <5.-Sort>`_
+    | `Diagrams <7.-Statistics-charts>`_
+    | `Zoom <6.-Zoom>`_
