@@ -1,5 +1,5 @@
 Introduction
-    | `Overview </>`_
+    | `Overview <>`_
     | `Download link <https://py3j9.app.goo.gl/dl>`_
     | `Get started <1.-Get-started>`_
     | `Using custom images <9.-Using-custom-images>`_
