@@ -10,7 +10,7 @@ Edit Collection and Decks
     | `Buttons in window header <2.3.-Window-header-buttons>`_
     |
     | `Import Collection & Decks from Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
-Search and analyze Cards database
+Search and analyze Cards
     | `Filter buttons <3.-Filter-buttons>`_
     | `Search text <4.-Search-text>`_
     | `Sort <5.-Sort>`_
