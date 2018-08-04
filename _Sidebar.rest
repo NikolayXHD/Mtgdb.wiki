@@ -14,9 +14,9 @@ Search and analyze Cards
 Edit Collection and Decks
     | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
     | `Buttons in window header <2.3.-Window-header-buttons>`_
-Import collection / decks
-    | from `Files / folders <2.1.1-Mass-import-from-files>`_
-    | from `Clipboard / Paste menu <2.1.2-Paste-menu-&-clipboard>`_
-    | from `Forge <2.1.3-Paste-from-Forge>`_
-    | from `Websites <2.1.4-Paste-from-websites>`_
-    | from `Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
+Import collection / decks from…
+    | `…Files / folders <2.1.1-Mass-import-from-files>`_
+    | `…Clipboard / Paste menu <2.1.2-Paste-menu-&-clipboard>`_
+    | `…Forge <2.1.3-Paste-from-Forge>`_
+    | `…Websites <2.1.4-Paste-from-websites>`_
+    | `…Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
