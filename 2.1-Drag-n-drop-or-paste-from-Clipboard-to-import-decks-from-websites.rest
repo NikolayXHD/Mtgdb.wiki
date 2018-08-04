@@ -16,9 +16,10 @@ Drag-n-drop from websites
 
 The simplest and fastest way to import a bunch of cards into your collection or current deck is to
 simply select the text using mouse and then
-
 - Drag-n-drop it into Mtgdb.Gui or
 - Copy (``Ctrl`` + ``C``)  and Paste (`see details <2.1.2-Paste-menu-&-clipboard#paste-menu-in-window-header>`_)
+
+The screenshots below demostrate drag-n-drop approach.
 
 NOTE: Some MTG webistes let you download a deck in ``*.txt`` format. Then you can open it as MTGO .txt 
 deck. See for example `this webpage <https://magic.wizards.com/en/articles/archive/top-decks/what-we-
