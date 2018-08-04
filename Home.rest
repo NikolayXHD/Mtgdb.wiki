@@ -140,7 +140,7 @@ Feature list
 |                                              |    :target: ../raw/master/out/help/l/             |
 | `details <5.-Sort>`_                         |             sort.jpg                              |
 +----------------------------------------------+---------------------------------------------------+
-| Statistics charts                            | .. image::  ../raw/master/out/help/s/             |
+| Diagrams                                     | .. image::  ../raw/master/out/help/s/             |
 |                                              |             statisitcs_manacurve.jpg              |
 | `details <7.-Diagrams>`_                     |    :target: ../raw/master/out/help/l/             |
 |                                              |             statisitcs_manacurve.jpg              |
