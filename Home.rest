@@ -4,22 +4,23 @@ Overview
 | `Download link <https://py3j9.app.goo.gl/dl>`_
 | `Forum thread <https://py3j9.app.goo.gl/frm>`_ to get support or sumbit your feedback
 |
-**Mtgdb.Gui** is a *free* and *opensource* **Windows** application to help **Magic the Gathering** 
+**Mtgdb.Gui** is a *free* and *opensource* *Windows* application to help Magic the Gathering 
 players build decks. Card search features are well-thought, powerful and intutive. The search can be 
 limited to the cards from user's own collection. Search for *similar cards* shows you cards with 
 similar *text* and / or *generated mana*.
 
-Mtgdb.Gui supports several ways to input decks and collections. Some of them are blazingly fast like 
+Mtgdb.Gui supports several ways to input decks and collection. Some of them are blazingly fast like 
 *drag-n-drop* as well as *copy* and *paste* operations from other applications or websites.
 
 Decks can be saved in various formats compatible with other MTG-related applications such as Magic 
 the Gathering Online, Forge or XMage.
 
-Graphical diagrams give you a high-level understanding of what is your current workset like. The 
-simplest example of a diagram is *mana curve*.
+Diagrams give you a high-level understanding of what is your current workset like. The simplest example
+of a diagram is `mana curve <7.-Diagrams#deck-mana-curve>`_.
 
-You can analyze your deck or collection from different angles by *building your own diagram*. It is 
-conceptually the same as building *pivot table* or *pivot diagram* in Excel.
+You can analyze your deck or collection from different angles by `building your own diagram 
+<7.1-Custom-diagrams>`_. It is conceptually the same as building *pivot table* or *pivot diagram* in 
+Excel.
 
 Feature list
 ============
@@ -28,23 +29,23 @@ Feature list
 | Feature                                      | Illustration                                      |
 +==============================================+===================================================+
 | Database contains all MTG sets               | .. image::  ../raw/master/out/help/s/             |
-| up to **Core Set 2019**                      |             Ixalan_crop.jpg                       |
+| up to *Core Set 2019*                        |             Ixalan_crop.jpg                       |
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             Ixalan_crop.jpg                       |
 +----------------------------------------------+---------------------------------------------------+
-| **Built-in update.** Images,                 | .. image::  ../raw/master/out/help/s/             |
+| Built-in update. Images,                     | .. image::  ../raw/master/out/help/s/             |
 | data and the program itself are              |             update_window.jpg                     |
 | updated from `Update` window                 |    :target: ../raw/master/out/help/l/             |
 |                                              |             update_window.jpg                     |
 +----------------------------------------------+---------------------------------------------------+
-| Import collection from **Magic               | `details <2.2-Import-collection-&-decks-          |
-| The Gathering Online**. You can              | from-Magic-The-Gathering-Online>`_                |
+| Import collection from *Magic                | `details <2.2-Import-collection-&-decks-          |
+| The Gathering Online*. You can               | from-Magic-The-Gathering-Online>`_                |
 | also load and save *decks* in                |                                                   |
 | MTGO-compatible format.                      |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Drag-n-drop and copy-paste deck              | `details <2.1.4-Paste-from-websites>`_            |
-| to **instantly import deck from              |                                                   |
-| websites** and external                      |                                                   |
+| to *instantly* import deck from              |                                                   |
+| websites and external                        |                                                   |
 | applications                                 |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Deck editor                                  | `details <2.-Deck-and-Collection-Editor>`_        |
@@ -80,8 +81,8 @@ Feature list
 +----------------------------------------------+---------------------------------------------------+
 | **Filters**                                                                                      |
 +----------------------------------------------+---------------------------------------------------+
-| One-click **filter buttons**                 | .. image::  ../raw/master/out/help/s/             |
-| let you **instantly filter**                 |             filter_buttons.jpg                    |
+| One-click *filter buttons*                   | .. image::  ../raw/master/out/help/s/             |
+| let you *instantly* filter                   |             filter_buttons.jpg                    |
 | cards by common properties such              |    :target: ../raw/master/out/help/l/             |
 | as abilities ``Flying``,                     |             filter_buttons.jpg                    |
 | ``Haste``, type, manacost and                |                                                   |
@@ -89,7 +90,7 @@ Feature list
 |                                              |                                                   |
 | `details <3.-Filter-buttons>`_               |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| **Search by text** in `Lucene                | .. image::  ../raw/master/out/help/s/             |
+| Search by text in `Lucene                    | .. image::  ../raw/master/out/help/s/             |
 | query language <https://lucene.              |             search_intellisense.jpg               |
 | apache.org/core/2_9_4/querypars              |    :target: ../raw/master/out/help/l/             |
 | ersyntax.html>`_. Search string              |             search_intellisense.jpg               |
@@ -102,18 +103,18 @@ Feature list
 |                                              |                                                   |
 | `details <4.-Search-bar>`_                   |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| Filter by **legality**                       | .. image::  ../raw/master/out/help/s/             |
+| Filter by *legality*                         | .. image::  ../raw/master/out/help/s/             |
 |                                              |             filter_legality.jpg                   |
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             filter_legality.jpg                   |
 +----------------------------------------------+---------------------------------------------------+
-| Filter by                                    | .. image::  ../raw/master/out/help/s/             |
+| Filter by cards in your *collection*         | .. image::  ../raw/master/out/help/s/             |
 |                                              |             filter_manager.jpg                    |
-| **cards in your collection**                 |    :target: ../raw/master/out/help/l/             |
+|                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             filter_manager.jpg                    |
 +----------------------------------------------+                                                   |
-| Filter by                                    |                                                   |
-| **cards in your deck**                       |                                                   |
+| Filter by cards in your *deck*               |                                                   |
+|                                              |                                                   |
 |                                              |                                                   |
 |                                              |                                                   |
 +----------------------------------------------+                                                   |
@@ -123,7 +124,7 @@ Feature list
 |                                              |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Show or hide card                            | .. image::  ../raw/master/out/help/s/             |
-| **duplicates** in search                     |             show_duplicate.jpg                    |
+| *duplicates* in search                       |             show_duplicate.jpg                    |
 | result. Namesakes can be                     |    :target: ../raw/master/out/help/l/             |
 | confusing when creating a deck               |             show_duplicate.jpg                    |
 | or building some statistics.                 |                                                   |
@@ -135,8 +136,8 @@ Feature list
 | button to show all variants of               |                                                   |
 | a card.                                      |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| **Sort** by most fields, sort                | .. image::  ../raw/master/out/help/s/             |
-| by **multiple** fields                       |             sort.jpg                              |
+| Sort by most fields, sort                    | .. image::  ../raw/master/out/help/s/             |
+| by *multiple* fields                         |             sort.jpg                              |
 |                                              |    :target: ../raw/master/out/help/l/             |
 | `details <5.-Sort>`_                         |             sort.jpg                              |
 +----------------------------------------------+---------------------------------------------------+
@@ -154,7 +155,7 @@ Feature list
 | cards or *meld pair* / *melded*              |                                                   |
 | card for meld cards                          |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| **Undo / redo** changes in                   | .. image::  ../raw/master/out/help/s/             |
+| Undo / redo changes in                       | .. image::  ../raw/master/out/help/s/             |
 | deck, filters and so on. Works               |             undo.jpg                              |
 | even after closing the program               |    :target: ../raw/master/out/help/l/             |
 | and starting it again.                       |             undo.jpg                              |
@@ -162,28 +163,28 @@ Feature list
 | `details <2.3.-Window-header-buttons         |                                                   |
 | #undo--redo-buttons>`_                       |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| **Translations to all                        | .. image::  ../raw/master/out/help/s/             |
-| languages** supported by                     |             translations.jpg                      |
+| Translations to all                          | .. image::  ../raw/master/out/help/s/             |
+| languages supported by                       |             translations.jpg                      |
 | Gatherer. Including russian,                 |    :target: ../raw/master/out/help/l/             |
 | spanish, portugal and etc.                   |             translations.jpg                      |
 +----------------------------------------------+---------------------------------------------------+
-| **Printing proxies** on A4                   | .. image::  ../raw/master/out/help/s/             |
-| paper                                        |             proxy.jpg                             |
+| Printing proxies on A4 paper                 | .. image::  ../raw/master/out/help/s/             |
+|                                              |             proxy.jpg                             |
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             proxy.jpg                             |
 +----------------------------------------------+---------------------------------------------------+
-| **Tooltips** on most user                    | .. image::  ../raw/master/out/help/s/             |
-| interface elements                           |             sort.jpg                              |
+| Tooltips on most user interface elements     | .. image::  ../raw/master/out/help/s/             |
+|                                              |             sort.jpg                              |
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             sort.jpg                              |
 +----------------------------------------------+---------------------------------------------------+
-| Search result **highlighting**               | .. image::  ../raw/master/out/help/s/             |
+| Search result highlighting                   | .. image::  ../raw/master/out/help/s/             |
 |                                              |             Filter_example.jpg                    |
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             Filter_example.jpg                    |
 +----------------------------------------------+---------------------------------------------------+
 | Using images from Mtgdb.Gui in               | `details <9.-Using-custom-images#                 |
-| Forge. With High Quality images              | export-images-to-forge>`_                         |
+| *Forge*. With High Quality images            | export-images-to-forge>`_                         |
 | anything gets prettier :)                    |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Using card images you already                | `details <9.-Using-custom-images#                 |
@@ -197,7 +198,7 @@ Feature list
 |                                              | undo as the card disappears from search           |
 |                                              | result.                                           |
 +----------------------------------------------+---------------------------------------------------+
-| **This help** can also be                    |                                                   |
+| This help can also be                        |                                                   |
 | considered a feature worth                   |                                                   |
 | mentioning                                   |                                                   |
 +----------------------------------------------+---------------------------------------------------+
