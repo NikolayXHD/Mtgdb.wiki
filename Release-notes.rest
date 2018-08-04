@@ -649,7 +649,7 @@ Statistics
 
 Added ``Color`` field to **Statistics charts** and **Search text**
 
-Added new **Statistics charts**, `screenshot <7.-Statistics-charts#collection-color--type-breakdown>`_
+Added new **Statistics charts**, `screenshot <7.-Diagrams#collection-color--type-breakdown>`_
 
 - deck mana curve / color
 - deck color / type

@@ -100,7 +100,7 @@ Feature list
 | with similar *text* and / or                 |                                                   |
 | *generated mana*.                            |                                                   |
 |                                              |                                                   |
-| `details <4.-Search-text>`_                  |                                                   |
+| `details <4.-Search-bar>`_                  |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Filter by **legality**                       | .. image::  ../raw/master/out/help/s/             |
 |                                              |             filter_legality.jpg                   |
@@ -142,7 +142,7 @@ Feature list
 +----------------------------------------------+---------------------------------------------------+
 | Statistics charts                            | .. image::  ../raw/master/out/help/s/             |
 |                                              |             statisitcs_manacurve.jpg              |
-| `details <7.-Statistics-charts>`_            |    :target: ../raw/master/out/help/l/             |
+| `details <7.-Diagrams>`_            |    :target: ../raw/master/out/help/l/             |
 |                                              |             statisitcs_manacurve.jpg              |
 +----------------------------------------------+---------------------------------------------------+
 | Zoom                                         | .. image::  ../raw/master/out/help/s/             |

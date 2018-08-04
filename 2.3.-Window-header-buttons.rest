@@ -41,7 +41,7 @@ Supported are formats of
 
 Deck statistics
 ~~~~~~~~~~~~~~~
-Opens `statistics charts window <7.-Statistics-charts>`_. Use it to view mana curve, price breakdown,
+Opens `statistics charts window <7.-Diagrams>`_. Use it to view mana curve, price breakdown,
 or create a custom report by specifying ``argument``, ``series`` and ``summary`` fields.
 
 Print deck

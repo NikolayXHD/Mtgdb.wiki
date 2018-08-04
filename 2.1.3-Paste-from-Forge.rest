@@ -1,0 +1,33 @@
+Paste from Forge
+----------------
+
+Suppose you are playing Sealed Deck match in Forge. The first step is to build your deck from 90 
+cards in Forge deck editor. Forge developers took care for all of us by supporting ``Ctrl`` + ``C``
+to copy selected cards in List View mode from Deck editor. Now I took care too so you can ``paste``
+selected cards as **Collection** in Mtgdb.Gui. The next step is to enable ``Filter by Collection`` 
+and voila - you are working with the 90 cards from Sealed deck boosters to build your deck.
+
+- In Forge select and copy (``Ctrl`` + ``C``) cards in List View mode.
+
+  .. image::  ../raw/master/out/help/l/chart-copy-forge.jpg
+     :target: ../raw/master/out/help/l/chart-copy-forge.jpg
+
+- In Mtgdb.Gui 
+
+  - press ``Alt`` + ``V`` or pick ``Paste collection from Clipboard`` in ``Paste menu``
+  - filter by cards in collection
+
+Now you can effectively build your deck from 90 cards available to you in Forge Deck editor.
+For example you can quickly estimate color distribution within available cards:
+
+.. image::  ../raw/master/out/help/l/chart-collection-all.jpg
+   :target: ../raw/master/out/help/l/chart-collection-all.jpg
+
+You can further estimate color distribution within the cards that have the synergy you are looking
+for:
+
+.. image::  ../raw/master/out/help/l/chart-filter-collection.jpg
+   :target: ../raw/master/out/help/l/chart-filter-collection.jpg
+
+.. image::  ../raw/master/out/help/l/chart-collection-filtered.jpg
+   :target: ../raw/master/out/help/l/chart-collection-filtered.jpg

@@ -1,19 +1,21 @@
 Introduction
     | `Download link <https://py3j9.app.goo.gl/dl>`_
-    | `Feature list <https://github.com/NikolayXHD/Mtgdb/wiki>`_
+    | `Overview <https://github.com/NikolayXHD/Mtgdb/wiki>`_
     | `Get started <1.-Get-started>`_
     | `Using custom images <9.-Using-custom-images>`_
     | `Release notes <Release-notes>`_
 Search and analyze Cards
     | `Filter buttons <3.-Filter-buttons>`_
-    | `Search text <4.-Search-text>`_
+    | `Search bar <4.-Search-bar>`_
     | `Sort <5.-Sort>`_
-    | `Diagrams <7.-Statistics-charts>`_
+    | `Diagrams <7.-Diagrams>`_
     | `Zoom <6.-Zoom>`_
 Edit Collection and Decks
     | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
     | `Buttons in window header <2.3.-Window-header-buttons>`_
-    |
-    | `Import decks from Websites / other software <2.1-Drag-n-drop-or-paste-from-Clipboard-to-import-decks-from-websites>`_
-    |
-    | `Import Collection & Decks from Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
+Import collection / decks from
+    | `Files / folders <2.1.1-Mass-import-from-files>`_
+    | `Clipboard / Paste menu <2.1.2-Paste-menu-&-clipboard>`_
+    | `Forge <2.1.3-Paste-from-Forge>`_
+    | `Websites <2.1.4-Paste-from-websites>`_
+    | `Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
