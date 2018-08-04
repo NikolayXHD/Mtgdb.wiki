@@ -159,8 +159,8 @@ Feature list
 | even after closing the program               |    :target: ../raw/master/out/help/l/             |
 | and starting it again.                       |             undo.jpg                              |
 |                                              |                                                   |
-| `details <2.-Deck-and-Collectio              |                                                   |
-| n-Editor#undo--redo-buttons>`_               |                                                   |
+| `details <2.3.-Window-header-buttons         |                                                   |
+| #undo--redo-buttons>`_                       |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | **Translations to all                        | .. image::  ../raw/master/out/help/s/             |
 | languages** supported by                     |             translations.jpg                      |
