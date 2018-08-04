@@ -1,6 +1,3 @@
-Sorting search result
----------------------
-
 By default the cards are sorted in the same order they appear in ``data\AllSets-x.json`` file. 
 When you apply search text, the result is sorted by relevance to the query. Cards with same relevance
 follow the initial order from ``data\AllSets-x.json``.
