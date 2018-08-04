@@ -1,13 +1,3 @@
-Some MTG webistes let you download a deck in ``*.txt`` format. Then you can open it as MTGO .txt 
-deck. However the website ``download deck`` button is not always easy to find, and sometimes there 
-is none. Also it's not that fast to locate the downloaded file in ``Load deck`` dialog.
-
-I implemented Copy-paste & Drag-n-drop deck text features to cut down the hassle as much as I
-can.
-
-.. image::  ../raw/master/out/help/l/chart-paste-collection.jpg
-   :target: ../raw/master/out/help/l/chart-paste-collection.jpg
-
 Drag-n-drop files or folders
 ----------------------------
 
@@ -23,6 +13,16 @@ dialog.
 
 Drag-n-drop from websites
 -------------------------
+
+Some MTG webistes let you download a deck in ``*.txt`` format. Then you can open it as MTGO .txt 
+deck. However the website ``download deck`` button is not always easy to find, and sometimes there 
+is none. Also it's not that fast to locate the downloaded file in ``Load deck`` dialog.
+
+I implemented Copy-paste & Drag-n-drop deck text features to cut down the hassle as much as I
+can.
+
+.. image::  ../raw/master/out/help/l/chart-paste-collection.jpg
+   :target: ../raw/master/out/help/l/chart-paste-collection.jpg
 
 +------------------------------------+-------------------------------------------------------------+
 | Website                            | Screenshots                                                 |
