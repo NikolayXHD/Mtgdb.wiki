@@ -29,10 +29,11 @@ Simplified checking / unchecking
 --------------------------------
 
 When ``Left`` clicking a value in some ``Button filters`` Mtgdb.Gui applies complicated 
-*usability logic*. Use ``Right`` click to simply check / uncheck a value without affecting other values.
+*usability logic*. For example when ``left`` clicking ``{R}`` in filter by ``ManaCost`` 
+you also get checked phyrexian red ``{R/P}`` and mixed variants ``{R/2}``, ``{R/W}``
+and so on.
 
-For example when ``left`` clicking ``{R}`` in filter by ``ManaCost`` you also get checked phyrexian red ``{R/P}``
-and mixed variants ``{R/2}``, ``{R/W}`` and so on.
+Use ``Right`` click to simply check / uncheck a value without affecting other values.
 
 Resetting
 ---------
