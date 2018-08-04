@@ -12,6 +12,7 @@ Search and analyze Cards
     | `Sort <5.-Sort>`_
     | `Zoom <6.-Zoom>`_
     | `Diagrams <7.-Diagrams>`_
+    | `Custom diagrams <7.1-Custom-diagrams>`_
 Edit Collection and Decks
     | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
     | `Buttons in window header <2.3.-Window-header-buttons>`_
