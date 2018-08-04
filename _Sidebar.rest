@@ -9,8 +9,8 @@ Search and analyze Cards
     | `Filter buttons <3.-Filter-buttons>`_
     | `Search bar <4.-Search-bar>`_
     | `Sort <5.-Sort>`_
-    | `Diagrams <7.-Diagrams>`_
     | `Zoom <6.-Zoom>`_
+    | `Diagrams <7.-Diagrams>`_
 Edit Collection and Decks
     | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
     | `Buttons in window header <2.3.-Window-header-buttons>`_
