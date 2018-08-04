@@ -8,7 +8,7 @@ Introduction
 Search and analyze Cards
     | `Filter buttons <3.-Filter-buttons>`_
     | `Search bar <4.-Search-bar>`_
-    | `Search button over card text <4.1 Search button over card text>`_
+    | `Search button over card text <4.1-Search button over card text>`_
     | `Sort <5.-Sort>`_
     | `Zoom <6.-Zoom>`_
     | `Diagrams <7.-Diagrams>`_
