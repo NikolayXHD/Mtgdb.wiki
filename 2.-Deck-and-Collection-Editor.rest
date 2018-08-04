@@ -111,13 +111,3 @@ Deck as an arbitrary collection of cards
 You can think of decks as *tags* being put on cards to enable filtering by those tags by using search text input in
 deck list panel. For instance, you can create a deck called ``Wishlist``, then another one called ``For sale``. 
 Another example of an artificial deck would be ``Perfect conditon`` or ``Damaged``.
-
-Window header buttons
----------------------
-
-+-----------------------------------------------+---------------------------------------------------------+
-| .. image::  ../raw/master/out/help/s/undo.jpg | .. image::  ../raw/master/out/help/s/header_buttons.jpg |
-|    :target: ../raw/master/out/help/l/undo.jpg |    :target: ../raw/master/out/help/l/header_buttons.jpg |
-+-----------------------------------------------+---------------------------------------------------------+
-
-These are described in a `separate page <2.3.-Window-header-buttons>`_.
