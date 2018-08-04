@@ -42,9 +42,9 @@ Feature list
 | also load and save *decks* in                |                                                   |
 | MTGO-compatible format.                      |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| Drag-n-drop and copy-paste deck              | `details <2.1-Drag-n-drop-or-paste-               |
-| to **instantly import deck from              | from-Clipboard-to-import-decks-from               |
-| websites** and external                      | -websites>`_                                      |
+| Drag-n-drop and copy-paste deck              | `details <2.1.4-Paste-from-websites>`_            |
+| to **instantly import deck from              |                                                   |
+| websites** and external                      |                                                   |
 | applications                                 |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Deck editor                                  | `details <2.-Deck-and-Collection-Editor>`_        |
