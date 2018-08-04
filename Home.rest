@@ -4,7 +4,7 @@ Overview
 | `Download link <https://py3j9.app.goo.gl/dl>`_
 | `Forum thread <https://py3j9.app.goo.gl/frm>`_ to get support or sumbit your feedback
 |
-**Mtgdb.Gui** is a *free* and *opensource* *Windows* application to help Magic the Gathering 
+**Mtgdb.Gui** is a *free* and *opensource* application for Windows to help Magic the Gathering 
 players build decks. Card search features are well-thought, powerful and intutive. The search can be 
 limited to the cards from user's own collection. Search for *similar cards* shows you cards with 
 similar *text* and / or *generated mana*.
