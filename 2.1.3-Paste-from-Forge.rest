@@ -1,6 +1,6 @@
 Suppose you are playing Sealed Deck match in Forge. The first step is to build your deck from 90 
 cards in Forge deck editor. Forge developers took care for all of us by supporting ``Ctrl`` + ``C``
-to copy selected cards in List View mode from Deck editor. Now I took care too so you can ``paste``
+to copy selected cards in *List View* mode from Deck editor. Now I took care too so you can ``paste``
 selected cards as **Collection** in Mtgdb.Gui. The next step is to enable ``Filter by Collection`` 
 and voila - you are working with the 90 cards from Sealed deck boosters to build your deck.
 
