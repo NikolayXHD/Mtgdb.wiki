@@ -15,6 +15,7 @@ Search and analyze Cards
     | `Custom diagrams <7.1-Custom-diagrams>`_
 Edit Collection and Decks
     | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
+    | `Deck list <2.3-Deck-list>`_
     | `Buttons in window header <2.3.-Window-header-buttons>`_
 Import collection / decks from…
     | `Files / folders <2.1.1-Mass-import-from-files>`_
