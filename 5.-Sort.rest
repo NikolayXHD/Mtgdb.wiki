@@ -37,5 +37,5 @@ There are two ways to exclude a field from sorting.
 Cancel sorting on all fields
 ----------------------------
 
-Click sort button (*without* holding ``Shift``) on any field until it becomes not sorted. Because
+Click sort button (without holding ``Shift``) on any field until it becomes not sorted. Because
 ``Shift`` key is not down while clicking, other fields are excluded from sorting too.
