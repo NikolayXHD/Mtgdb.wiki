@@ -5,5 +5,5 @@ Windows Explorer.
    :target: ../raw/master/out/help/l/drag-n-drop-deck-files.jpg
 
 |
-|Another (less flexible) way is to select multiple deck files in ``Load deck(s) from from file(s)``
+| Another (less flexible) way is to select multiple deck files in ``Load deck(s) from from file(s)``
 dialog.
