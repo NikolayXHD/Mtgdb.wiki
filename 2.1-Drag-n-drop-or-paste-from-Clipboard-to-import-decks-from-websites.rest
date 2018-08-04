@@ -16,6 +16,7 @@ Drag-n-drop from websites
 
 The simplest and fastest way to import a bunch of cards into your collection or current deck is to
 simply select the text using mouse and then
+
 - Drag-n-drop it into Mtgdb.Gui or
 - Copy (``Ctrl`` + ``C``)  and Paste (`see details <2.1.2-Paste-menu-&-clipboard#paste-menu-in-window-header>`_)
 
