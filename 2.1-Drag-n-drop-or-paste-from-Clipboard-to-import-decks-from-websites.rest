@@ -1,3 +1,6 @@
+Drag-n-drop files or folders
+----------------------------
+
 The fastest way to import a lot of decks is ``drag-n-drop`` some files or directories from
 Windows Explorer.
 
@@ -7,3 +10,38 @@ Windows Explorer.
 |
 | Another (less flexible) way is to select multiple deck files in ``Load deck(s) from from file(s)``
 dialog.
+
+Drag-n-drop from websites
+-------------------------
+
++------------------------------------+-------------------------------------------------------------+
+| Website                            | Screenshots                                                 |
++====================================+=============================================================+
+| `deckbox.org                       | .. image::  ../raw/master/out/help/s/drag_deckbox.jpg       |
+| <https://deckbox.org/decks/mtg>`_  |    :target: ../raw/master/out/help/l/drag_deckbox.jpg       |
++------------------------------------+-------------------------------------------------------------+
+|                                      .. image::  ../raw/master/out/help/l/deck_deckbox.jpg       |
+|                                         :target: ../raw/master/out/help/l/deck_deckbox.jpg       |
++------------------------------------+-------------------------------------------------------------+
+| `www.mtggoldfish.com               | .. image::  ../raw/master/out/help/s/drag_mtggoldfish.jpg   |
+| <https://www.mtggoldfish.com/>`_   |    :target: ../raw/master/out/help/l/drag_mtggoldfish.jpg   |
++------------------------------------+-------------------------------------------------------------+
+|                                      .. image::  ../raw/master/out/help/l/deck_mtggoldfish.jpg   |
+|                                         :target: ../raw/master/out/help/l/deck_mtggoldfish.jpg   |
++------------------------------------+-------------------------------------------------------------+
+| `sales.starcitygames.com           | .. image::  ../raw/master/out/help/s/drag_starcitygames.jpg |
+| <http://sales.starcitygames.com/   |    :target: ../raw/master/out/help/l/drag_starcitygames.jpg |
+| deckdatabase/>`_                   |                                                             |
++------------------------------------+-------------------------------------------------------------+
+|                                      .. image::  ../raw/master/out/help/l/deck_starcitygames.jpg |
+|                                         :target: ../raw/master/out/help/l/deck_starcitygames.jpg |
++------------------------------------+-------------------------------------------------------------+
+| `magic.wizards.com                 | .. image::  ../raw/master/out/help/s/drag_magicwizards.jpg  |
+| <https://magic.wizards.com/en/     |    :target: ../raw/master/out/help/l/drag_magicwizards.jpg  |
+| articles/archive/top-decks/        |                                                             |
+| what-we-learned-world-championship |                                                             |
+| -2017-10-12>`_                     |                                                             |
++------------------------------------+-------------------------------------------------------------+
+|                                      .. image::  ../raw/master/out/help/l/deck_magicwizards.jpg  |
+|                                         :target: ../raw/master/out/help/l/deck_magicwizards.jpg  |
++------------------------------------+-------------------------------------------------------------+
