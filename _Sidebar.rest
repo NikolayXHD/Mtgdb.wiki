@@ -12,7 +12,8 @@ Search and analyze Cards
     | `Zoom <6.-Zoom>`_
 Edit Collection and Decks
     | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
-    | `Import decks from Websites <2.1-Drag-n-drop-or-paste-from-Clipboard-to-import-decks-from-websites>`_
     | `Buttons in window header <2.3.-Window-header-buttons>`_
+    |
+    | `Import decks from Websites / other software <2.1-Drag-n-drop-or-paste-from-Clipboard-to-import-decks-from-websites>`_
     |
     | `Import Collection & Decks from Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
