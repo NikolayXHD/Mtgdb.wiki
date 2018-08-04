@@ -14,15 +14,16 @@ dialog.
 Drag-n-drop from websites
 -------------------------
 
-Some MTG webistes let you download a deck in ``*.txt`` format. Then you can open it as MTGO .txt 
-deck. However the website ``download deck`` button is not always easy to find, and sometimes there 
-is none. Also it's not that fast to locate the downloaded file in ``Load deck`` dialog.
+The simplest and fastest way to import a bunch of cards into your collection or current deck is to
+simply select the text using mouse and then
 
-I implemented Copy-paste & Drag-n-drop deck text features to cut down the hassle as much as I
-can.
+- Drag-n-drop it into Mtgdb.Gui or
+- Copy (``Ctrl`` + ``C``)  and Paste (`see details <2.1.2-Paste-menu-&-clipboard#paste-menu-in-window-header>`_)
 
-.. image::  ../raw/master/out/help/l/chart-paste-collection.jpg
-   :target: ../raw/master/out/help/l/chart-paste-collection.jpg
+NOTE: Some MTG webistes let you download a deck in ``*.txt`` format. Then you can open it as MTGO .txt 
+deck. See for example `this webpage <https://magic.wizards.com/en/articles/archive/top-decks/what-we-
+learned-world-championship-2017-10-12>_`. If you try hard enough you will find a download button next to
+``twitter`` and ``facebook`` buttons in Deck title.
 
 +------------------------------------+-------------------------------------------------------------+
 | Website                            | Screenshots                                                 |
