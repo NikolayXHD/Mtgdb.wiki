@@ -1,6 +1,3 @@
-``Paste`` menu in window header
--------------------------------
-
 .. image::  ../raw/master/out/help/l/chart-paste-collection.jpg
    :target: ../raw/master/out/help/l/chart-paste-collection.jpg
 
