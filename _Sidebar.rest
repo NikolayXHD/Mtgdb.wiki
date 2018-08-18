@@ -19,7 +19,7 @@ Edit Collection and Decks
     | `Buttons in window header <2.3.-Window-header-buttons>`_
 Import collection / decks from…
     | `Files / folders <2.1.1-Mass-import-from-files>`_
-    | `Copy & Paste from Clipboard <2.1.2-Paste-menu-&-clipboard>`_
+    | `clipboard Copy & Paste <2.1.2-Paste-menu-&-clipboard>`_
     | `Forge <2.1.3-Paste-from-Forge>`_
     | `Websites <2.1.4-Paste-from-websites>`_
     | `Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
