@@ -1,12 +1,18 @@
 .. image::  ../raw/master/out/help/l/deck_list.jpg
    :target: ../raw/master/out/help/l/deck_list.jpg
 
-It is basically the list of decks saved within application. The first deck is the current opened deck.
+It is basically the list of decks saved within application. 
+
+Current deck
+------------
+The first deck in the list is the current opened deck.
 It changes whenever you add or remove cards from deck as shown `here <2.-Deck-and-Collection-Editor
 #deck-editing>`_. To save the current deck use ``save`` button below current deck's name field. This 
 will add a saved deck to the list.
 
-There is a separate search text input to filter the list of saved decks. Filtering decks can be used to 
+Filter decks
+------------
+There is a separate search bar to filter the list of saved decks. Filtering decks can be used to 
 search cards based on their presence in certain decks.
 
 .. image::  ../raw/master/out/help/l/filter_by_deck.jpg
