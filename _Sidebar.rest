@@ -11,13 +11,13 @@ Search and analyze Cards
     | `Search button over card text <4.1-Search-button-over-card-text>`_
     | `Sort <5.-Sort>`_
     | `Zoom <6.-Zoom>`_
-Visualize statistics
-    | `Diagrams <7.-Diagrams>`_
-    | `Custom diagrams <7.1-Custom-diagrams>`_
 Edit Collection and Decks
     | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
     | `Deck list <2.4.-Deck-list>`_
     | `Buttons in window header <2.3.-Window-header-buttons>`_
+Visual Deck / Collection statistics
+    | `Diagrams <7.-Diagrams>`_
+    | `Custom diagrams <7.1-Custom-diagrams>`_
 Import collection / decks from…
     | `Tables .xlsx, .csv, … <2.1.2.1-Import-from-tables-.csv,-.xlsx,-…>`_
     | `Deck files / folders <2.1.1-Mass-import-from-files>`_
