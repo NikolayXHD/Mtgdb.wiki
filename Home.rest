@@ -199,8 +199,8 @@ Feature list
 | card images have become way better rendering |                                                   |
 | this feature obsolete.                       |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| Using card images you already                | `details <9.-Using-custom-images#                 |
-| have with Mtgdb.Gui                          | i-already-have-card-images-somewhere-on-my-pc     |
+| Using card *images you already               | `details <9.-Using-custom-images#                 |
+| have* with Mtgdb.Gui                         | i-already-have-card-images-somewhere-on-my-pc     |
 |                                              | -how-do-i-make-mtgdbgui-use-them>`_               |
 +----------------------------------------------+---------------------------------------------------+
 | Showing the last card removed                | The people who used Magic Duel's online deck      |
