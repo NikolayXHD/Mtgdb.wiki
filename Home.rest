@@ -90,11 +90,11 @@ Feature list
 |                                              |                                                   |
 | `details <3.-Filter-buttons>`_               |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| Search by text in `Lucene                    | .. image::  ../raw/master/out/help/s/             |
-| query language <https://lucene.              |             search_intellisense.jpg               |
-| apache.org/core/2_9_4/querypars              |    :target: ../raw/master/out/help/l/             |
-| ersyntax.html>`_. Search string              |             search_intellisense.jpg               |
-| supports *syntax highlighting*               |                                                   |
+| Textual *search bar* with `Lucene syntax     | .. image::  ../raw/master/out/help/s/             |
+| <https://lucene.apache.org/core/2_9_4/       |             search_intellisense.jpg               |
+| queryparsersyntax.html>`_.                   |    :target: ../raw/master/out/help/l/             |
+|                                              |             search_intellisense.jpg               |
+| Supports *syntax highlighting*               |                                                   |
 | and *intellisense*.                          |                                                   |
 |                                              |                                                   |
 | Search for *similar cards* shows you cards   |                                                   |
@@ -120,21 +120,29 @@ Feature list
 +----------------------------------------------+                                                   |
 | Choose between AND / OR                      |                                                   |
 | operators to combine filters                 |                                                   |
-|                                              |                                                   |
-|                                              |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| Show or hide card                            | .. image::  ../raw/master/out/help/s/             |
-| *duplicates* in search                       |             show_duplicate.jpg                    |
-| result. Namesakes can be                     |    :target: ../raw/master/out/help/l/             |
-| confusing when creating a deck               |             show_duplicate.jpg                    |
-| or building some statistics.                 |                                                   |
-| But sometimes you want to put                |                                                   |
-| into your deck a specific                    |                                                   |
+| Show or hide card *duplicates* in search     | .. image::  ../raw/master/out/help/s/             |
+| result.                                      |             show_duplicate.jpg                    |
+|                                              |    :target: ../raw/master/out/help/l/             |
+| Namesakes can be confusing when creating a   |             show_duplicate.jpg                    |
+| deck or analyzing some deck or collection    |                                                   |
+| -related statistics.                         |                                                   |
+|                                              |                                                   |
+| However sometimes you need duplicates so     |                                                   |
+| that you can put into your deck a specific   |                                                   |
 | version of a beautiful island.               |                                                   |
 |                                              |                                                   |
 | Check ``Show duplicates``                    |                                                   |
 | button to show all variants of               |                                                   |
 | a card.                                      |                                                   |
++----------------------------------------------+---------------------------------------------------+
+| Search bar in deck list lets you *find decks*|  .. image::  ../raw/master/out/help/s/            |
+| by their properties e.g. ``LandCount``       |              filter_by_deck.jpg                   |
+|                                              |    :target: ../raw/master/out/help/l/             |
+| You can also *find cards* that belong to the |              filter_by_deck.jpg                   |
+| decks you've found.                          |                                                   |
+|                                              |                                                   |
+| `details <2.4.-Deck-list#filter-decks>`_     |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Sort by most fields, sort                    | .. image::  ../raw/master/out/help/s/             |
 | by *multiple* fields                         |             sort.jpg                              |
@@ -186,6 +194,10 @@ Feature list
 | Using images from Mtgdb.Gui in               | `details <9.-Using-custom-images#                 |
 | *Forge*. With High Quality images            | export-images-to-forge>`_                         |
 | anything gets prettier :)                    |                                                   |
+|                                              |                                                   |
+| UPDATE: as for year 2018 Forge's native      |                                                   |
+| card images have become way better rendering |                                                   |
+| this feature obsolete.                       |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Using card images you already                | `details <9.-Using-custom-images#                 |
 | have with Mtgdb.Gui                          | i-already-have-card-images-somewhere-on-my-pc     |
