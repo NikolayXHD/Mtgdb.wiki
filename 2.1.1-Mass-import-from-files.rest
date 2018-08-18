@@ -6,4 +6,4 @@ Windows Explorer.
 
 |
 | Another (less flexible) way is to select multiple deck files in ``Load deck(s) from from file(s)``
-dialog.
+dialog, see `details <2.3.-Window-header-buttons#load-or-save-deck-or-collection>`_
