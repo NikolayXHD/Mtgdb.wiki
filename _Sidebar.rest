@@ -5,17 +5,16 @@ Introduction
     | `Using custom images <9.-Using-custom-images>`_
     | `Support <https://py3j9.app.goo.gl/frm>`_
     | `Release notes <Release-notes>`_
-Search and analyze Cards
+Search Cards
     | `Filter buttons <3.-Filter-buttons>`_
     | `Search bar <4.-Search-bar>`_
     | `Search button over card text <4.1-Search-button-over-card-text>`_
     | `Sort <5.-Sort>`_
     | `Zoom <6.-Zoom>`_
-Edit Collection and Decks
+Edit Collection / Decks
     | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
-    | `Deck list <2.4.-Deck-list>`_
     | `Buttons in window header <2.3.-Window-header-buttons>`_
-Visual Deck / Collection statistics
+Analyze Collection / Deck
     | `Diagrams <7.-Diagrams>`_
     | `Custom diagrams <7.1-Custom-diagrams>`_
 Import collection / decks from…
@@ -25,3 +24,5 @@ Import collection / decks from…
     | `Forge <2.1.3-Paste-from-Forge>`_
     | `Websites <2.1.4-Paste-from-websites>`_
     | `Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
+Search decks
+    | `Deck list <2.4.-Deck-list>`_
