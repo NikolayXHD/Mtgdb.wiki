@@ -103,6 +103,14 @@ Feature list
 |                                              |                                                   |
 | `details <4.-Search-bar>`_                   |                                                   |
 +----------------------------------------------+---------------------------------------------------+
+| Search bar in *deck list* lets you *find     |  .. image::  ../raw/master/out/help/s/            |
+| decks* by their properties e.g. ``LandCount``|              filter_by_deck.jpg                   |
+|                                              |    :target: ../raw/master/out/help/l/             |
+| You can also *find cards* that belong to the |              filter_by_deck.jpg                   |
+| decks you've found.                          |                                                   |
+|                                              |                                                   |
+| `details <2.4.-Deck-list>`_                  |                                                   |
++----------------------------------------------+---------------------------------------------------+
 | Filter by *legality*                         | .. image::  ../raw/master/out/help/s/             |
 |                                              |             filter_legality.jpg                   |
 |                                              |    :target: ../raw/master/out/help/l/             |
@@ -135,14 +143,6 @@ Feature list
 | Check ``Show duplicates``                    |                                                   |
 | button to show all variants of               |                                                   |
 | a card.                                      |                                                   |
-+----------------------------------------------+---------------------------------------------------+
-| Search bar in *deck list* lets you *find     |  .. image::  ../raw/master/out/help/s/            |
-| decks* by their properties e.g. ``LandCount``|              filter_by_deck.jpg                   |
-|                                              |    :target: ../raw/master/out/help/l/             |
-| You can also *find cards* that belong to the |              filter_by_deck.jpg                   |
-| decks you've found.                          |                                                   |
-|                                              |                                                   |
-| `details <2.4.-Deck-list>`_                  |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Sort by most fields, sort                    | .. image::  ../raw/master/out/help/s/             |
 | by *multiple* fields                         |             sort.jpg                              |
