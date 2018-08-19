@@ -142,7 +142,7 @@ Feature list
 | You can also *find cards* that belong to the |              filter_by_deck.jpg                   |
 | decks you've found.                          |                                                   |
 |                                              |                                                   |
-| `details <2.4.-Deck-list#filter-decks>`_     |                                                   |
+| `details <2.4.-Deck-list>`_                  |                                                   |
 +----------------------------------------------+---------------------------------------------------+
 | Sort by most fields, sort                    | .. image::  ../raw/master/out/help/s/             |
 | by *multiple* fields                         |             sort.jpg                              |
