@@ -48,9 +48,9 @@ Collection editing
 |                                        | collection cards.                                       |
 |                                        |                                                         |
 |                                        | .. image::  ../raw/master/out/help/l/                   |
-|                                        |             filter_collection.jpg                       |
+|                                        |             filter_manager.jpg                          |
 |                                        |    :target: ../raw/master/out/help/l/                   |
-|                                        |             filter_collection.jpg                       |
+|                                        |             filter_manager.jpg                          |
 +----------------------------------------+---------------------------------------------------------+
 
 Sample hand, Draw and Mulligan simulation
