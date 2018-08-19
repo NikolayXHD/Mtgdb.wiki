@@ -136,8 +136,8 @@ Feature list
 | button to show all variants of               |                                                   |
 | a card.                                      |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| Search bar in deck list lets you *find decks*|  .. image::  ../raw/master/out/help/s/            |
-| by their properties e.g. ``LandCount``       |              filter_by_deck.jpg                   |
+| Search bar in *deck list* lets you *find     |  .. image::  ../raw/master/out/help/s/            |
+| decks* by their properties e.g. ``LandCount``|              filter_by_deck.jpg                   |
 |                                              |    :target: ../raw/master/out/help/l/             |
 | You can also *find cards* that belong to the |              filter_by_deck.jpg                   |
 | decks you've found.                          |                                                   |
