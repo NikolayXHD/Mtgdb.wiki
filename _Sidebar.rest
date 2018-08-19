@@ -23,6 +23,6 @@ Import collection / decks from…
     | `Tables .xlsx, .csv, .odt … <2.1.2.1-Import-from-tables-.csv,-.xlsx,-…>`_
     | `Other apps .dck, .dek, .txt … <2.1.1-Mass-import-from-files>`_
     | `Copy & Paste, drag & drop <2.1.2-Paste-menu-&-clipboard>`_
-    | `Forge user interface directly <2.1.3-Paste-from-Forge>`_
+    | `Forge user interface <2.1.3-Paste-from-Forge>`_
     | `Websites <2.1.4-Paste-from-websites>`_
     | `Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
