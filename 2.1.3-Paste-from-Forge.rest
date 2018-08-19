@@ -14,6 +14,9 @@ and voila - you are working with the 90 cards from Sealed deck boosters to build
   - press ``Alt`` + ``V`` or pick ``Paste collection from Clipboard`` in ``Paste menu``
   - filter by cards in collection
 
+.. image::  ../raw/master/out/help/l/filter_manager.jpg
+   :target: ../raw/master/out/help/l/filter_manager.jpg
+
 Now you can effectively build your deck from 90 cards available to you in Forge Deck editor.
 For example you can quickly estimate color distribution within available cards:
 
