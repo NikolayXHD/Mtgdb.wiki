@@ -20,8 +20,8 @@ Analyze Collection / Deck
     | `Diagrams <7.-Diagrams>`_
     | `Custom diagrams <7.1-Custom-diagrams>`_
 Import collection / decks from…
-    | `Tables .xlsx, .csv, .odt … <2.1.2.1-Import-from-tables-.csv,-.xlsx,-…>`_
-    | `Other apps .dck, .dek, .txt … <2.1.1-Mass-import-from-files>`_
+    | `Tables .xlsx .csv .odt … <2.1.2.1-Import-from-tables-.csv,-.xlsx,-…>`_
+    | `Other apps .dck .dec .txt … <2.1.1-Mass-import-from-files>`_
     | `Copy & Paste, drag & drop <2.1.2-Paste-menu-&-clipboard>`_
     | `Forge user interface <2.1.3-Paste-from-Forge>`_
     | `Websites <2.1.4-Paste-from-websites>`_
