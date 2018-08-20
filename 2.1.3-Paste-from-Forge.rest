@@ -1,5 +1,5 @@
 Import decks
-============
+------------
 
 Forge stores its `*.dck` deck files in following locations ::
 
@@ -17,33 +17,34 @@ with deck files into Mtgdb.Gui
 Import draft boosters as Mtgdb.Gui collection
 =============================================
 
-Scenario
---------
-Suppose you are playing a *Sealed Deck* match in Forge. The first step is to build your deck from 90 
-cards in Forge deck editor. Forge developers took care for all of us by supporting ``Ctrl`` + ``C``
-to copy selected cards in *List View* mode from Deck editor. Now I took care too so you can ``paste``
-selected cards as *Collection* in Mtgdb.Gui. The next step is to enable ``Filter by Collection`` 
+Suppose you are playing a *Sealed Deck* match in Forge. Before playing the match you build a deck 
+from 90 cards in Forge deck editor.
+
+What if you want to build the deck in Mtgdb.Gui instead? Forge developers took care, so it's possible.
+
+The list of cards available to you when building the deck in Forge can be copied to clipboard.
+Switch the list of available cards to *List View* mode, select all cards in it and copy them by hitting
+``Ctrl`` + ``C``.
+
+.. image::  ../raw/master/out/help/l/chart-copy-forge.jpg
+   :target: ../raw/master/out/help/l/chart-copy-forge.jpg
+
+*Paste* selected cards as *Collection* in Mtgdb.Gui, to do this
+press ``Alt`` + ``V`` or pick ``Paste collection from Clipboard`` in ``Paste menu``
+
+.. image::  ../raw/master/out/help/l/chart-paste-collection.jpg
+   :target: ../raw/master/out/help/l/chart-paste-collection.jpg
+
+The next step is to enable ``Filter by Collection`` 
 and voila - you are working with the 90 cards from Sealed deck boosters to build your deck.
 
-Instruction
------------
-#. In Forge select and copy (``Ctrl`` + ``C``) cards in List View mode.
-
-   .. image::  ../raw/master/out/help/l/chart-copy-forge.jpg
-      :target: ../raw/master/out/help/l/chart-copy-forge.jpg
-
-#. In Mtgdb.Gui 
-
-   #. press ``Alt`` + ``V`` or pick ``Paste collection from Clipboard`` in ``Paste menu``
-   #. filter by cards in collection
-
-      .. image::  ../raw/master/out/help/s/filter_manager.jpg
-         :target: ../raw/master/out/help/l/filter_manager.jpg
+.. image::  ../raw/master/out/help/s/filter_manager.jpg
+   :target: ../raw/master/out/help/l/filter_manager.jpg
 
 Benefits
---------
+~~~~~~~~
 
-Now you can effectively build your deck from 90 cards available to you in Forge Deck editor.
+You get access to all Mtgdb.Gui features while building your deck to play a *sealed deck* match in Forge.
 For example you can quickly estimate color distribution within available cards:
 
 .. image::  ../raw/master/out/help/l/chart-collection-all.jpg
