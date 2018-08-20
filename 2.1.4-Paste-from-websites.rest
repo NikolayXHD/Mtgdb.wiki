@@ -2,7 +2,7 @@ Below scrennshots illustrate drag-n-drop process for popular MTG-related website
 Select deck text using your mouse, then
 
 - drag it from the browser window and drop it into Mtgdb.Gui, or
-- copy ``Ctrl`` + ``C`` in browser after you selected deck text and paste ``Ctrl`` + ``V`` it in Mtgdb.Gui
+- copy ``Ctrl`` + ``C`` in browser and paste ``Ctrl`` + ``V`` it in Mtgdb.Gui
 
 +------------------------------------+-------------------------------------------------------------+
 | Website                            | Screenshots                                                 |
