@@ -1,4 +1,4 @@
-You can save and load decks and collection in ``plain-text *.txt`` format created by MTGO.
+In Mtgdb.Gui you can save/load deck/collection files in ``plain-text *.txt`` format created by MTGO.
 
 To export cards collection from MTGO
 ------------------------------------
