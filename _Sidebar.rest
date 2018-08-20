@@ -5,7 +5,7 @@ Introduction
     | `Using custom images <9.-Using-custom-images>`_
     | `Support <https://py3j9.app.goo.gl/frm>`_
     | `Release notes <Release-notes>`_
-Search Cards
+Search cards
     | `Filter buttons <3.-Filter-buttons>`_
     | `Search bar <4.-Search-bar>`_
     | `Search button over card text <4.1-Search-button-over-card-text>`_
@@ -13,10 +13,10 @@ Search Cards
     | `Zoom <6.-Zoom>`_
 Search decks
     | `Deck list <2.4.-Deck-list>`_
-Edit Collection / Decks
+Edit collection / decks
     | `Deck and collection editor <2.-Deck-and-Collection-Editor>`_
     | `Buttons in window header <2.3.-Window-header-buttons>`_
-Analyze Collection / Deck
+Analyze collection / deck
     | `Diagrams <7.-Diagrams>`_
     | `Custom diagrams <7.1-Custom-diagrams>`_
 Import collection / decks from…
