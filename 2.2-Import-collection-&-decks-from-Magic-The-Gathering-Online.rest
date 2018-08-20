@@ -1,7 +1,7 @@
 In Mtgdb.Gui you can save/load deck/collection files in ``plain-text *.txt`` format created by MTGO.
 
-To export cards collection from MTGO
-------------------------------------
+To export collection from MTGO
+------------------------------
 
 +-------------------------------------------------------+------------------------------------------+
 | action                                                | screenshot                               |
@@ -18,8 +18,8 @@ To export cards collection from MTGO
 | select ``Plain TXT format (*.txt)`` format            | |select plaintext format|                |
 +-------------------------------------------------------+------------------------------------------+
 
-To import cards collection to Mtgdb.Gui
----------------------------------------
+To import collection to Mtgdb.Gui
+---------------------------------
 
 +-------------------------------------------------------+------------------------------------------+
 | action                                                | screenshot                               |
@@ -77,10 +77,10 @@ To import a deck created in Mtgdb.Gui into MTGO
 |                                                       |                                          |
 +-------------------------------------------------------+------------------------------------------+
 
-To import collection of cards from Mtgdb.GUI into MTGO
-------------------------------------------------------
+To import collection from Mtgdb.GUI into MTGO
+---------------------------------------------
 
-That would be a hell of a feature, wouldn't it? :)
+Nope, not possible, that would be a killer feature though.
 
 .. |Select all cards| image:: ../raw/master/out/help/s/mtgo_select_all.jpg
    :target: ../raw/master/out/help/l/mtgo_select_all.jpg
