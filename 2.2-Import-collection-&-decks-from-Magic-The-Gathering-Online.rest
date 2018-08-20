@@ -77,11 +77,6 @@ To import a deck created in Mtgdb.Gui into MTGO
 |                                                       |                                          |
 +-------------------------------------------------------+------------------------------------------+
 
-To import collection from Mtgdb.GUI into MTGO
----------------------------------------------
-
-Nope, not possible, that would be a killer feature though.
-
 .. |Select all cards| image:: ../raw/master/out/help/s/mtgo_select_all.jpg
    :target: ../raw/master/out/help/l/mtgo_select_all.jpg
 .. |export mtgo collection| image:: ../raw/master/out/help/s/mtgo_export_collection.jpg
