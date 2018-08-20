@@ -10,7 +10,7 @@ Forge stores its `*.dck` deck files in following locations ::
    <forge installation directory>\res\quest\world\<subdirectories>
 
 Deck files can be opened by using `window header menu
-<2.3.-Window-header-buttons#load-or-save-deck-or-collection#https://github.com/NikolayXHD/Mtgdb/wiki/2.3.-Window-header-buttons#buttons-in-the-window-header-right-side>`_.
+<2.3.-Window-header-buttons#buttons-in-the-window-header-right-side>`_.
 You can also `drag-n-drop <2.1.1-Mass-import-from-files>`_ files and folders
 with deck files into Mtgdb.Gui
 
