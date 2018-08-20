@@ -14,8 +14,8 @@ Deck files can be opened by using ``Load`` button from `window header
 You can also `drag-n-drop <2.1.1-Mass-import-from-files>`_ files and folders
 with deck files into Mtgdb.Gui
 
-Import draft boosters as Mtgdb.Gui collection
-=============================================
+Import sealed deck cards as Mtgdb.Gui collection
+================================================
 
 Suppose you are playing a *Sealed Deck* match in Forge. Before playing the match you build a deck 
 from 90 cards in Forge deck editor.
