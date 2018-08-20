@@ -1,3 +1,23 @@
+Import decks
+------------
+
+Forge stores its `*.dck` deck files in following locations ::
+
+   C:\Users\<username>\AppData\Roaming\Forge\decks
+
+::
+
+   <forge installation directory>\res\quest\world\<subdirectories>
+
+Decks can be opened by using `window header menu
+<2.3.-Window-header-buttons#load-or-save-deck-or-collection>`_
+
+You can also `drag-n-drop <2.1.1-Mass-import-from-files>`_ files and folders
+with deck files into Mtgdb.Gui
+
+Import draft boosters as Mtgdb.Gui collection
+---------------------------------------------
+
 Suppose you are playing a *Sealed Deck* match in Forge. The first step is to build your deck from 90 
 cards in Forge deck editor. Forge developers took care for all of us by supporting ``Ctrl`` + ``C``
 to copy selected cards in *List View* mode from Deck editor. Now I took care too so you can ``paste``
