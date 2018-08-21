@@ -1,10 +1,10 @@
+| `Download link <https://py3j9.app.goo.gl/dl>`_
+| `Release notes <Release-notes>`_
+| `Support <https://py3j9.app.goo.gl/frm>`_
 Introduction
-    | `Download link <https://py3j9.app.goo.gl/dl>`_
     | `Overview <https://github.com/NikolayXHD/Mtgdb/wiki>`_
     | `Get started <1.-Get-started>`_
     | `Using custom images <9.-Using-custom-images>`_
-    | `Support <https://py3j9.app.goo.gl/frm>`_
-    | `Release notes <Release-notes>`_
 Search cards
     | `Filter buttons <3.-Filter-buttons>`_
     | `Search bar <4.-Search-bar>`_
