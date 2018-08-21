@@ -7,7 +7,7 @@ operations <2.1.2-Paste-menu-&-clipboard>`_.
 Steps to import
 ---------------
 
-#. Open your file in some table editor application like
+#. Open your file in some table editor:
 
    - Microsoft Excel
    - Libre Office Calc
