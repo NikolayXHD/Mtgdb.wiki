@@ -4,7 +4,7 @@ Drag-n-drop files or folders
 The fastest way to import a lot of decks is ``drag-n-drop`` some files or directories from
 Windows Explorer.
 
-.. image::  ../raw/master/out/help/s/drag-n-drop-deck-files.jpg
+.. image::  ../raw/master/out/help/l/drag-n-drop-deck-files.jpg
    :target: ../raw/master/out/help/l/drag-n-drop-deck-files.jpg
 
 |
@@ -49,7 +49,7 @@ learned-world-championship-2017-10-12>_`. If you try hard enough you will find a
 |                                      .. image::  ../raw/master/out/help/l/deck_starcitygames.jpg |
 |                                         :target: ../raw/master/out/help/l/deck_starcitygames.jpg |
 +------------------------------------+-------------------------------------------------------------+
-| `magic.wizards.com                 | .. image::  ../raw/master/out/help/s/drag_magicwizards.jpg  |
+| `magic.wizards.com                 | .. image::  ../raw/master/out/help/l/drag_magicwizards.jpg  |
 | <https://magic.wizards.com/en/     |    :target: ../raw/master/out/help/l/drag_magicwizards.jpg  |
 | articles/archive/top-decks/        |                                                             |
 | what-we-learned-world-championship |                                                             |

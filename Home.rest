@@ -116,7 +116,7 @@ Feature list
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             filter_legality.jpg                   |
 +----------------------------------------------+---------------------------------------------------+
-| Filter by cards in your *collection*         | .. image::  ../raw/master/out/help/s/             |
+| Filter by cards in your *collection*         | .. image::  ../raw/master/out/help/l/             |
 |                                              |             filter_manager.jpg                    |
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             filter_manager.jpg                    |
@@ -163,7 +163,7 @@ Feature list
 | cards or *meld pair* / *melded*              |                                                   |
 | card for meld cards                          |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| Undo / redo changes in                       | .. image::  ../raw/master/out/help/s/             |
+| Undo / redo changes in                       | .. image::  ../raw/master/out/help/l/             |
 | deck, filters and so on. Works               |             undo.jpg                              |
 | even after closing the program               |    :target: ../raw/master/out/help/l/             |
 | and starting it again.                       |             undo.jpg                              |
@@ -171,7 +171,7 @@ Feature list
 | `details <2.3.-Window-header-buttons         |                                                   |
 | #undo--redo-buttons>`_                       |                                                   |
 +----------------------------------------------+---------------------------------------------------+
-| Translations to all                          | .. image::  ../raw/master/out/help/s/             |
+| Translations to all                          | .. image::  ../raw/master/out/help/l/             |
 | languages supported by                       |             translations.jpg                      |
 | Gatherer. Including russian,                 |    :target: ../raw/master/out/help/l/             |
 | spanish, portugal and etc.                   |             translations.jpg                      |

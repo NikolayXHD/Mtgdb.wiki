@@ -38,7 +38,7 @@ press ``Alt`` + ``V`` or pick ``Paste collection from Clipboard`` in ``Paste men
 The next step is to enable ``Filter by Collection`` 
 and voila - you are working with the 90 cards from Sealed deck boosters to build your deck.
 
-.. image::  ../raw/master/out/help/s/filter_manager.jpg
+.. image::  ../raw/master/out/help/l/filter_manager.jpg
    :target: ../raw/master/out/help/l/filter_manager.jpg
 
 Benefits

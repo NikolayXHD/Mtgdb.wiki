@@ -1,7 +1,7 @@
 The fastest way to import a lot of decks is ``drag-n-drop`` some files or directories from
 Windows Explorer.
 
-.. image::  ../raw/master/out/help/s/drag-n-drop-deck-files.jpg
+.. image::  ../raw/master/out/help/l/drag-n-drop-deck-files.jpg
    :target: ../raw/master/out/help/l/drag-n-drop-deck-files.jpg
 
 |

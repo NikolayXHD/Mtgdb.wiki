@@ -26,7 +26,7 @@ Select deck text using your mouse, then
 |                                      .. image::  ../raw/master/out/help/l/deck_starcitygames.jpg |
 |                                         :target: ../raw/master/out/help/l/deck_starcitygames.jpg |
 +------------------------------------+-------------------------------------------------------------+
-| `magic.wizards.com                 | .. image::  ../raw/master/out/help/s/drag_magicwizards.jpg  |
+| `magic.wizards.com                 | .. image::  ../raw/master/out/help/l/drag_magicwizards.jpg  |
 | <https://magic.wizards.com/en/     |    :target: ../raw/master/out/help/l/drag_magicwizards.jpg  |
 | articles/archive/top-decks/        |                                                             |
 | what-we-learned-world-championship |                                                             |
