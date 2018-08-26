@@ -1,6 +1,9 @@
+3.7.1.1
+-------
+Click on deck zone tab opens closed deck panel
+
 3.7.1.0
 -------
-
 Fix a bug preventing adding to deck any card with empty text
 
 3.7.0.9
@@ -12,12 +15,10 @@ Fixed a bug in deck editor
 
 3.7.0.8
 -------
-
 Fixed a bug leading to constantly using 1 CPU core when application is doing nothing.
 
 3.7.0.6
 -------
-
 More relevant values of Deck fields in Deck List. Fields are calculated against transformed decks 
 where cards are replaced by variants from player's collection and/or with known price.
 
@@ -25,7 +26,6 @@ Enabled sort and filter by Deck fields such as `CollectedCountPercent`, `Collect
 
 3.7.0.5
 -------
-
 New set M19 - Core 2019
 
 Better zoom images from XLHQ Mega directory for recently released sets
@@ -40,17 +40,14 @@ Deck list
 
 3.7.0.4
 -------
-
 Legality field in deck list
 
 3.7.0.3
 -------
-
 Fix not working paste into deck list search input
 
 3.7.0.2
 -------
-
 Mass import decks to ``deck list``
 
 - by selecting multiple files in ``Load deck(s) from file(s)`` dialog
@@ -60,7 +57,6 @@ Open deck from ``deck list`` in new tab by ``Middle``-click ``open`` button
 
 3.7.0.0
 -------
-
 New ``Deck list`` tab in deck panel
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -95,13 +91,11 @@ These limitations are to be addressed in future releases of Mtgdb.Gui.
 
 3.6.0.6
 -------
-
 Fixed application crash when search text contains a phrase without specifying a field e. g.
 ``"exile target creature"``
 
 3.6.0.5
 -------
-
 New sets
 
 - BBD - Battlebond
@@ -117,12 +111,10 @@ Option to hide / show artworks in zoomed card's context menu
 
 3.6.0.3
 -------
-
 Button to hide / show vertical scroll
 
 3.6.0.0
 -------
-
 Complex phrase query
 ~~~~~~~~~~~~~~~~~~~~
 
@@ -154,12 +146,10 @@ Tooltip on Text field
 
 3.5.0.9
 -------
-
 Fix missing legality for DOM - Dominaria set
 
 3.5.0.8
 -------
-
 More accurate keyword patterns e.g. ``Megamorph`` is recognized as a ``Morph`` keyword variant.
 
 Some new keywords e.g. ``Can't be countered``, ``Can't be regenerated``.
@@ -170,17 +160,14 @@ In search text input ``Alt`` + ``Down`` / ``Up`` cycles field value in alphabeti
 
 3.5.0.7
 -------
-
 Dominaria translations
 
 3.5.0.6
 -------
-
 Changed image storage from Mega.nz to Google Drive to improve download speed.
 
 3.5.0.5
 -------
-
 New sets
 
 - DOM - Dominaria
@@ -188,7 +175,6 @@ New sets
 
 3.5.0.2
 -------
-
 Showing currently sorted fields in status bar below search result
 
 Reduced intellisense lag
@@ -199,7 +185,6 @@ Minor improvements in search input highlighting
 
 3.5.0.1
 -------
-
 Better support for searching by keyword abilities
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -213,12 +198,10 @@ Can be opened by a book icon at right boundary of search text input.
 
 3.5.0.0
 -------
-
 Buttons over card image to edit Deck and Collection
 
 3.4.0.0
 -------
-
 Search similar cards
 ~~~~~~~~~~~~~~~~~~~~
 
@@ -254,14 +237,12 @@ Due to this bug many relevant values would not be shown in intellisense, e.g. on
 
 3.3.1.0
 -------
-
 Intellisense suggests both fields and values when there is no field in input
 
 Fixed not loading collection on startup
 
 3.3.0.0
 -------
-
 Selectable text in Search result
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -284,7 +265,6 @@ When using ``Alt`` key to ease selecting text in small fields, it's also nice to
 
 3.2.1.5
 -------
-
 Multiple mana symbols in search query
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -303,18 +283,15 @@ For these instead of suggesting one word, complete value is shown. For instance 
 
 3.2.1.4
 -------
-
 Add new set A25 - Masters 25
 
 3.2.1.3
 -------
-
 Fixed not working ``Append to Deck from Clipboard`` button in Clipboard oprations menu.
 The corresponding keyboard shortcut ``Ctrl`` + ``Shift`` + ``V`` was not broken.
 
 3.2.1.2
 -------
-
 ``Drag-n-dropping`` the card between deck zones now removes the card from the zone it was dragged 
 from. The change does not apply when ``drag-n-dropping`` between different windows or to ``sample 
 hand`` zone.
@@ -325,12 +302,10 @@ saving to a file or copying to clipboard.
 
 3.2.1.1
 -------
-
 Now really fixed ``Attack each turn`` keyword
 
 3.2.1.0
 -------
-
 Preserve window positions betewen restarts
 
 Reduced lag when dragging a *tab* between windows
@@ -339,7 +314,6 @@ Fixed ``Attack each turn`` keyword definition to also match ``Attacks each comba
 
 3.2.0.0
 -------
-
 Multi-window support
 
 - A button in window title to open new window
@@ -347,45 +321,37 @@ Multi-window support
 
 3.1.0.9
 -------
-
 A warning when card count in main + sideboard exceeds maximum 4 or count in collection.
 
 3.1.0.8
 -------
-
 A button in window title to hide / show all the filters. Hiding the filters saves some space making 
 User Interface more compact. Useful for small screens.
 
 3.1.0.7
 -------
-
 Fix image variant mapping for UST - Untable set
 
 3.1.0.6
 -------
-
 Updated translations and prices
 
 3.1.0.5
 -------
-
 No need to restart Mtgdb.Gui to see new downloaded images
 
 3.1.0.4
 -------
-
 New set V17 - From the Vault: Transform
 
 Image variations for UST - Unstable
 
 3.0.1.3
 -------
-
 Fixed empty intellisense on explicit any field ``*:somevalue``
 
 3.1.0.2
 -------
-
 Deck visibility, Textual fields visibility, Partial cards visibility
 
 - apply to all tabs
@@ -398,12 +364,10 @@ Fixed incorrect intellisense for numeric fields such as ``cmc``, ``hand`` or ``l
 
 3.1.0.1
 -------
-
 Fixed not loading undo / redo history, including collection, on program startup since v3.0.9.6
 
 3.1.0.0
 -------
-
 Improved alignment in Search result and Deck
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -416,27 +380,22 @@ center.
 
 3.0.9.6
 -------
-
 New set RIX Rivals of Ixalan
 
 3.0.9.4
 -------
-
 New set E02 Explorers of Ixalan
 
 3.0.9.3
 -------
-
 Fixed incorrectly scaling images with high DPI since 3.0.8.0
 
 3.0.9.2
 -------
-
 Added Decked Builder deck file format
 
 3.0.8.0
 -------
-
 Fixed crash after downloading new version
 
 Buttons to hide / show
@@ -447,7 +406,6 @@ Buttons to hide / show
 
 3.0.7
 -----
-
 Added ``{C}`` to ``GeneratedMana`` for cards that create mana by copying it
 
 Added any color (``{any}``) button to filter by ``GeneratedMana``
@@ -458,19 +416,16 @@ too unusable.
 
 3.0.6
 -----
-
 Fixed an issue that possibly lead to faling Mtgdb.Gui upgrade to next version
 
 3.0.5
 -----
-
 Faster startup
 
 Improved intellisense sorting
 
 3.0.4
 -----
-
 Artwork scaling fix
 ~~~~~~~~~~~~~~~~~~~
 
@@ -500,19 +455,16 @@ Added ``{S}``, ``{hw}``, ``{hr}`` icons.
 
 3.0.3
 -----
-
 Small artworks are shown in their original size instead of being stretched to fill the screen.
 
 3.0.2
 -----
-
 Fixed printing proxy dialog design flaw.
 
 You wont't need to type some name in order to save the files.
 
 3.0.1
 -----
-
 Fixed performance issue introduced probably in 3.0.0. I hope it was not there all the time!
 
 With non-field-specific search text e.g. ``angel*`` scrolling search result was extremely slow - many seconds
@@ -520,7 +472,6 @@ per page.
 
 3.0.0
 -----
-
 Search text migrated from Lucene.Net 3.0.2 to 4.0.8
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -556,12 +507,10 @@ Card images for new sets
 
 2.4.0
 -----
-
 Fixed obsolete legalities for Standard format in mtgjson.com data
 
 2.3.9
 -----
-
 Clipboard operations
 ~~~~~~~~~~~~~~~~~~~~
 
@@ -592,17 +541,14 @@ when loading a deck in XMage format.
 
 2.3.8
 -----
-
 Added some missing card prices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 for ~700 cards including all aftermath cards. These cards have no ``mciNumber`` in data from 
 mtgjson.com, but they do have actual pages in `magiccards.info <http://magiccards.info>`_ with 
 urls derived from ``number`` field.
 
 Search input
 ~~~~~~~~~~~~
-
 Fixed wrong caret (user input) location on first click
 
 Fixed ``Esc`` not hiding intellisense
@@ -617,48 +563,39 @@ with * meaning literally star character.
 
 Redrawn zoom icon
 ~~~~~~~~~~~~~~~~~
-
 to make it more distinguishable over card pictures.
 
 2.3.7
 -----
-
 Updated prices
 
 Fixed minor intellisense bugs
 
 2.3.6
 -----
-
 Random hand and mulligan simulation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 ``Sample hand`` tab was added to the right of ``Sideboard`` zone selector. 
 `details <2.-Deck-and-Collection-Editor#sample-hand-draw-and-mulligan-simulation>`_
 
 Prohibit mode in Filter manager
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 For example if Filter buttons are in prohibited mode the search result will only show cards that 
 do *not* match filter buttons.
 
 Fixed replacing *aftermath* card images in Forge
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 In Forge these card images have ``»`` separating names.
 
 2.3.5
 -----
-
 More clipboard and Drag-n-drop commands
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 Helps build deck for Sealed Deck match format in Forge,
 `detais <2.1-Drag-n-drop-and-paste-from-Clipboard-to-import-decks-from-websites#paste-menu-in-window-header>`_
 
 Statistics
 ~~~~~~~~~~
-
 Added ``Color`` field to **Statistics charts** and **Search text**
 
 Added new **Statistics charts**, `screenshot <7.-Diagrams#collection-color--type-breakdown>`_
@@ -669,7 +606,6 @@ Added new **Statistics charts**, `screenshot <7.-Diagrams#collection-color--type
 
 2.3.4
 -----
-
 Updated **Ixalan** and **Commander 2017** images. Poor images from gatherer.wizards.com
 were replaced from XLHQ Mega directory.
 
@@ -678,7 +614,6 @@ downloading new images.
 
 2.3.3
 -----
-
 Updated cards database from mtgjson.com. Added ``Ixalan block`` to legality menu.
 
 Reduced download size back to 54 Mb from 95Mb after fixing missing translations problem in `2.3.1 <#231>`_.
@@ -688,20 +623,16 @@ Reduced download size back to 54 Mb from 95Mb after fixing missing translations 
 
 2.3.2
 -----
-
 Using Image Magick to scale icons instead of sloppy .NET Framework default implementation.
 
 2.3.1
 -----
-
 Fixed missing translations to other languages
 
 2.3.0
 -----
-
 Supported high DPI
 ~~~~~~~~~~~~~~~~~~
-
 Increasing screen DPI from default ``96dpi`` you can make Windows applications display larger fonts
 and scale up most user interface elements. Now Mtgdb.Gui will scale itself correctly proportional to
 DPI and the text will not become blurry as before.
@@ -728,14 +659,12 @@ With high DPI you should not use small LQ images, instead use zoomed MQ. To acco
 
 Fixed keyboard shortcuts
 ~~~~~~~~~~~~~~~~~~~~~~~~
-
 Fixed ``Ctrl`` + ``V`` not pasting into search input
 
 Fixed ``Enter`` not selecting search text intellisense
 
 Search text fields
 ~~~~~~~~~~~~~~~~~~
-
 Renamed 
 
 - ``SubtypesArr`` -> ``Subtypes`` 
@@ -749,10 +678,8 @@ Added
 
 2.2.9
 -----
-
 Pasting deck from Clipboard text
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 Added ``Paste`` menu to window header and corresponding keyboard shortcuts 
 
 - ``Ctrl`` + ``V`` to create a new deck from Clipboard text 
@@ -760,7 +687,6 @@ Added ``Paste`` menu to window header and corresponding keyboard shortcuts
 
 Drag-n-dropping deck text from websites and other applications.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 Works the same way as pasting.
 
 - Normal ``drag-n-drop`` to create new deck from dragged text
@@ -775,7 +701,6 @@ I tested copy-pasting and drag-n-dropping in following websites:
 
 2.2.7-2.2.8
 -----------
-
 Fixed not recognizing MTGO deck sideboard
 
 MTGO .txt deck format supports decks downloaded from magic.wizards.com
@@ -786,10 +711,8 @@ Use current deck name when saving file
 
 2.2.6
 -----
-
 Compatibility with MTGO (Magic The Gathering Online)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 You can save and load decks and collection in plain-text format created by MTGO.
 
 - To export cards collection from MTGO
@@ -831,14 +754,12 @@ manipulate your collection outside Mtgd.Gui because ``*.txt`` collection format 
 
 Filter button uncheck behaviour
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 Was slighlty changed filter to avoid accidentally creating a filter that excludes all cards by
 prohibiting all values of a certain property. Previosly I abandoned this approach as it did not work
 well with filtering by Mana Cost. Now I think I got the right way to do it.
 
 2.2.5
 -----
-
 Replaced plain-text help with locally stored help website which you can explore in your web-browser.
 Help website is generated from ``.txt`` files using Markdown syntax.
 
@@ -846,7 +767,6 @@ In case you need them you can find ``.txt`` help files in ``\help`` directory.
 
 2.1.9-2.2.4
 -----------
-
 Revised mapping XLHQ directories to Mtgjson.com set codes. Sets MMA, RQS, ITP, NMS, CST, CON, MD1
 have different codes in XLHQ Mega archive. Mtgdb.Gui images were updated correspondingly. You can
 download updated small and zoom images from Update window.
@@ -869,7 +789,6 @@ defects in zoom.
 
 2.1.5 - 2.1.9
 -------------
-
 Dropping deck file from explorer opens a deck. You can drop to deck area or search result. Supported
 dropping multiple (up to 10) deck files. Second and subsequent decks are opened in new tabs.
 
@@ -881,7 +800,6 @@ Fixed non-transparent zoomed image corners with some new images
 
 2.1.4
 -----
-
 Updated data
 
 - Added Commander 2017, Ixalan sets
@@ -920,7 +838,6 @@ images these custom set codes are taken into account.
 
 2.1.3
 -----
-
 Fixed the bug in hiding card duplicates algorithm
 
 Previously the card was considered duplicate when there were more recently released namesake. This
@@ -930,7 +847,6 @@ recent version only among other cards that comply to the search criterion.
 
 2.1.2
 -----
-
 In search string curly braces {,} are considered normal word characters
 
 As a result a query ``ManaCost: {W}`` yields only the cards with ManaCost exactly equal to {W}
@@ -947,7 +863,6 @@ required.
 
 2.1.1
 -----
-
 Tooltips on Sort and Search buttons
 
 Eliminated the need to rebuild search indexes after
@@ -965,7 +880,6 @@ The indexes will still be rebuilt when you download new data yourself using upda
 
 2.1.0
 -----
-
 Search icon over card text
 
 When you hover a mouse over card text you can see a Search icon. It is in most cases followed by
@@ -984,12 +898,10 @@ achieved by adding terms with ``+`` operator which is almost equivalent to AND
 
 2.0.9
 -----
-
 Fixed collection report unreadility when it cannot be well fit into one screen.
 
 2.0.8
 -----
-
 Statistics window
 
 - Added 'collection price' report
@@ -1020,7 +932,6 @@ Tooltips
 
 2.0.7
 -----
-
 Update window
 
 - Added button to update prices.
@@ -1037,7 +948,6 @@ maintained. I don't do it so the list gets obsolete.
 
 2.0.6
 -----
-
 Fine-tuned tokenization for search string index. +,-,/,½ are not considered word separators anymore.
 As a result you can search +1/-1 in text using a following query: ``text:+1/-1`` It wouldn't work in
 previous versions as +1/-1 was indexed as a sequence of two words "1" and "1" with +,-,/ characters
@@ -1058,7 +968,6 @@ Render icon for {CHAOS} symbol
 
 2.0.5
 -----
-
 Added images for 
 
 - CMA 
@@ -1078,7 +987,6 @@ Use Update window to download the most recent images
 
 2.0.4
 -----
-
 Not rechecking all buttons in filter by Mana cost when unchecking last button.
 
 Fixed N/A filter button not working for cards with empty mana cost.
@@ -1099,7 +1007,6 @@ Fixed hanging tooltip when the program window is suddenly overlapped by another.
 
 2.0.3
 -----
-
 Documented possibility to reset filter buttons by ``middle`` -clicking them. 
 Did you know this? :) It was allways there, but forgotten to mention in help files or tooltip.
 
@@ -1112,13 +1019,11 @@ Show total by cmc in deck Mana Curve report.
 
 2.0.2
 -----
-
 Search result and deck react to ``PageDown`` / ``PageUp`` / ``Home`` / ``End`` keys without having
 to click them to pass input focus.
 
 2.0.1
 -----
-
 Fixed weird behavior on maximizing window by ``Win`` + ``Up``
 
 Made fields PowerNum, ToughnessNum nullable. This way empty values do not mix with 0 when sorting by
@@ -1126,7 +1031,6 @@ these fields.
 
 2.0
 ---
-
 CJK (Chinese/Japanese/Korean) fixes 
 
 - Fixed not breaking lines in CJK text. 
@@ -1198,14 +1102,12 @@ document interface...
 
 1.3.7.7
 -------
-
 Possibility to create desktop shortcut from Update window.
 
 When installing next version desktop shortcut is modified.
 
 1.3.6.6
 -------
-
 Fixed a problem of 'purely negative' clauses in Lucene query language syntax.
 
 A pure negative clause is one that only prohibits values. Example: NOT (Angel OR Demon). Lucene
@@ -1234,7 +1136,6 @@ AND operator.
 
 1.3.6.5
 -------
-
 New options in new configuration file ``etc\Mtgdb.Gui.Display.xml``
 
 - ShowTextualFields Set this option to "False" to display only card images in search result. With
@@ -1254,7 +1155,6 @@ New options in new configuration file ``etc\Mtgdb.Gui.Display.xml``
 
 1.3.6.4
 -------
-
 Help button replaced by help menu.
 
 Multi-field sort (For more details see help menu -> Help on Sort) 
@@ -1283,7 +1183,6 @@ Updated card prices
 
 1.3.6.3
 -------
-
 Fixed crash on loading most recent cards data from mtgjson.com due to Loyalty 'X' instead of number
 
 Rebuilding full-text index after updating AllSets-x.json from Update window
@@ -1292,7 +1191,6 @@ Showing progress when rebuilding full-text index
 
 1.3.6.2
 -------
-
 Limiting Undo/redo history depth saved to file
 
 - The change only affects possibility of undo/redo after restarting. While using the program the
@@ -1311,23 +1209,19 @@ Added ``donate`` button in form header.
 
 1.3.6.1
 -------
-
 Syntax highlighting in search text
 
 1.3.6.0
 -------
-
 Side deck supported, as promised :) Use main deck/sideboard tab headers to switch between deck
 areas. Drag the card to a desired deck tab header to change deck area before dropping
 
 1.3.5.38
 --------
-
 Dragging card to 'Add tab' button opens a new tab where you can drop dragged card
 
 1.3.5.37
 --------
-
 Considered string Lucene query syntax escaping/unescaping when higlighting search result and
 selecting intellisense value
 
@@ -1337,21 +1231,18 @@ NOTE: As a consequence when first running this version full-text index is rebuil
 
 1.3.5.36
 --------
-
 Further improved wildcard term higlighting. query ``s??????????n`` results in whole 'Subterranean'
 highlighted with 'S' and 'n' emphasized so they can be visually distinguished from the rest of the
 word.
 
 1.3.5.35
 --------
-
 Changed the way wildcard search results are highlighted. Now whe searching ``s??????????n`` the
 entire word 'Subterranean' will be higlighted. Previously only starting 'S' and trailing 'n' were
 highlighted.
 
 1.3.5.34
 --------
-
 Fine-tuning search string suggest behavior
 
 Fixed fulltext-index loading delay ~15sec on application startup when full-text index is already
@@ -1359,7 +1250,6 @@ built
 
 1.3.5.33
 --------
-
 Fixed highlighting word parts in search result that actually do not match search because of
 wildcards
 
@@ -1367,7 +1257,6 @@ Fixed application startup crash in v1.35.5.32
 
 1.3.5.32
 --------
-
 Fixed not searching by generated mana {E}
 
 Fixed not entering to edit mode when clicking by card's text
@@ -1419,42 +1308,35 @@ OR Demon`` such query is parsed and executed correctly but ^3 booster to Angel t
 
 1.3.5.31
 --------
-
 Drag-n-drop between tabs. While dragging the card you can switch to another tab an drop the card to
 the deck area.
 
 1.3.5.30
 --------
-
 Cycling 3 states of sort buttons on fields None, Asecnding, Descending. Previously there was no way
 to clear sorting.
 
 1.3.5.22 - 1.3.5.29
 -------------------
-
 Migrating artwork metadata from file attributes to file name because NTFS extended file attributes
 reading is extremely slow.
 
 1.3.5.21
 --------
-
 Added temporary images small and zoomed for AHK and MPS_AHK sets
 
 Supported flip cards from AHK set (like Heaven/Earth) naming to find matching images.
 
 1.3.5.20
 --------
-
 Excluding [some metainfo] from cardname for image files with name like card name.[some metainfo].jpg
 
 1.3.5.19
 --------
-
 Detecting new version with same name. Useful if I forget to increase version number
 
 1.3.5.18
 --------
-
 Replaced token images for non-token cards when non-token image was available
 
 Fixed applying search text bug when more than one field was specified
@@ -1463,7 +1345,6 @@ Fixed a bug causing application crash introduced in previous release
 
 1.3.5.17
 --------
-
 Saving / loading deck fixes. In some cases cards from Forge or XMage were not matched because of
 diacritics in card name or similar problems.
 
@@ -1471,17 +1352,14 @@ Image to card matching fixes. Added 309 card images. Now all cards have an image
 
 1.3.5.16
 --------
-
 XMage deck format supported
 
 1.3.5.15
 --------
-
 Windows XP compatibility
 
 1.3.5.9
 -------
-
 Update from within the application. The update window can 
 
 - Download and install new version
@@ -1490,7 +1368,6 @@ Update from within the application. The update window can
 
 1.3.5.8
 -------
-
 Added filter by generated mana
 
 It filters card by color of generated mana and also by possibility to generate engergy. It is more
@@ -1504,7 +1381,6 @@ Search string intellisense bugfixes Increased size of artwork image in zoom
 
 1.3.5.7
 -------
-
 Search text 
 
 - Added SetName, SetCode, ManaCost to fields looked up when field name not specified in
@@ -1535,7 +1411,6 @@ NOTE #3 Artwork directory was added to config ``\etc\Mtgdb.Gui.xml``. If you hav
 
 1.3.5.6
 -------
-
 Search text 
 
 - Fixed not applying + or - operator when field name specified
@@ -1547,12 +1422,10 @@ Tabs
 
 1.3.5.5
 -------
-
 Fixed incorrectly applying search text when more than 1 search field specified.
 
 1.3.5.4
 -------
-
 Filtering lags
 
 - Reduced User Interface lag when applying filter.
@@ -1578,7 +1451,6 @@ Search text
 
 1.3.5.3
 -------
-
 Legality
 
 - Manually added AER (Aether Revolt) legalities to custom legalities file, until mtgjson sets
@@ -1597,7 +1469,6 @@ Filtering speed
 
 1.3.5.2
 -------
-
 Legality 
 
 - Added separate group of filters by Legality
@@ -1615,7 +1486,6 @@ Duplicates
 
 1.3.5.1
 -------
-
 Search string fixes
 
 - Fixed searh not working without specifying field name.
@@ -1634,7 +1504,6 @@ Search string fixes
 
 1.3.5
 -----
-
 Editing collection cards that are available to you.
 
 - ``Alt``  + ``right`` click to add card to collection 
@@ -1664,7 +1533,6 @@ Fixed bug of deck editing not properly working with multiple tabs.
 
 1.3.4.1
 -------
-
 Showing symbols of mana, tap / untap and energy in text
 
 ``drag-n-drop`` from and to search result to add / remove cards from deck
@@ -1678,7 +1546,6 @@ Fixed not refreshing statistics diagram after customizing statistics table
 
 1.3.4
 -----
-
 Image downloader now targets compact image package consisting of LQ and MQ (for zoom) images.
 
 Added Energy {E}, any amount {X}, tap {T}, untap {Q} to mana filters.
@@ -1718,7 +1585,6 @@ Fixed ``Ctrl`` + ``Backspace`` behaviour in search string, now removes only curr
 
 1.3.3
 -----
-
 Added a filter by mana color in card text
 
 Context menu in zoomed card 
@@ -1732,23 +1598,19 @@ Tooltips
 
 1.3.2
 -----
-
 The Forge pictures replacer will crop the images, as Forge draws the frame itself
 
 1.3.1
 -----
-
 Improved Forge pictures replacement. Previously only existing pictures were replaced. Current
 version also adds pictures missing from forge pics directory.
 
 1.3
 ---
-
 Image downloader
 
 1.2.9
 -----
-
 Faster startup and scrolling.
 
 Possibility to replace pictures in Forge by those you use with Mtgdb.Gui
@@ -1757,14 +1619,12 @@ Scroll on zoomed card to see other variants of card image.
 
 1.2.8
 -----
-
 Supporting Magarena deck format
 
 Translations to non-english languages for new sets Aether Revolt and Commander 2016
 
 1.2.7
 -----
-
 Aether Revolt set included.
 
 Better support for manually updating data from mtgjson.com. Just replace
@@ -1772,29 +1632,24 @@ Better support for manually updating data from mtgjson.com. Just replace
 
 1.2.6
 -----
-
 Configurable location of directories with card images
 
 1.2.5
 -----
-
 Supporting Forge deck format
 
 1.2.2
 -----
-
 Deck reordering by ``drag-n-drop``
 
 1.2.1
 -----
-
 TDI - tabbed document interface
 
 Improved printing
 
 1.1
 ---
-
 Changing cards language is undo / redo -able
 
 Search result / keywords highlighting was slightly mispositioned in some rare cases
@@ -1803,7 +1658,6 @@ Renamed fields to use in filter and search: ``Name`` -> ``NameEn``, ``NameLocal`
 
 1.0
 ---
-
 One click to filter by keyword abilities (such as Flying) and other card properties
 
 Cost semantics of filtering by colors in mana cost
