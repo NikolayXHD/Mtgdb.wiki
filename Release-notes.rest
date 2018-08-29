@@ -1,3 +1,8 @@
+3.7.1.2
+-------
+Bugfix: diagram was not showing cards added to deck until something
+causes re-applying the filters.
+
 3.7.1.1
 -------
 Click on deck zone tab opens closed deck panel
