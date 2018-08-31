@@ -1,3 +1,7 @@
+3.7.1.3
+-------
+Bugfix: artworks were not loaded because of a file name ending with a very large number
+
 3.7.1.2
 -------
 Bugfix: diagram was not showing cards added to deck until something
