@@ -1,5 +1,5 @@
 | `Download link <https://py3j9.app.goo.gl/dl>`_
-| `Support <https://py3j9.app.goo.gl/frm>`_
+| `Support & feedback <https://py3j9.app.goo.gl/frm>`_
 Introduction
     | `Overview <https://github.com/NikolayXHD/Mtgdb/wiki>`_
     | `Get started <1.-Get-started>`_
