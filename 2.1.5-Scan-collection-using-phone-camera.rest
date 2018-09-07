@@ -1,0 +1,10 @@
+What if you want to use your phone camera to input collection into Mtgdb.Gui?
+
+#. | Use `TCGplayer phone app <https://app.tcgplayer.com/>`_ to scan cards using phone camera.
+   | `details  <https://help.tcgplayer.com/hc/en-us/articles/115009674788-Tips-for-Accurate-Scanning>`_
+
+#. | After you've done scanning, export card list to .csv table. 
+   | `details <https://help.tcgplayer.com/hc/en-us/articles/115009506287-Saving-and-Sharing-Lists>`_
+
+#. | Import from .csv to Mtgdb.Gui collection or deck.
+   | `details <https://github.com/NikolayXHD/Mtgdb/wiki/2.1.2.1-Import-from-tables-.csv,-.xlsx,-%E2%80%A6>`_
