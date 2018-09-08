@@ -7,4 +7,4 @@ What if you want to use your phone camera to input collection into Mtgdb.Gui?
    | `details <https://help.tcgplayer.com/hc/en-us/articles/115009506287-Saving-and-Sharing-Lists>`_
 
 #. | Import from .csv to Mtgdb.Gui collection or deck.
-   | `details <2.1.2.1-Import-from-tables-.csv,-.xlsx,-…>`_
+   | `details <2.1.2.1-Import-from-tables-.csv,-.xlsx>`_
