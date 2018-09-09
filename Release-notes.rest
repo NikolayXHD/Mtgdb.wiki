@@ -1,3 +1,7 @@
+3.7.1.6
+-------
+Remember settings from context menu in zoomed card
+
 3.7.1.5
 -------
 Improved local help navigation menu to match online wiki
