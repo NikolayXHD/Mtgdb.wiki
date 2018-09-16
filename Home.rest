@@ -65,6 +65,7 @@ Feature list
 |                                              | | `Magic The Gathering Online                     |
 |                                              |   <2.2-Import-collection-&-decks-from-Magic-The-  |
 |                                              |   Gathering-Online>`_                             |
+|                                              | | `MTGArena <2.2-MTGArena-deck-compatibility>`_   |
 |                                              | | `Decked Builder <https://windows.deckedbuilder  |
 |                                              |   .com>`_                                         |
 |                                              | |                                                 |
