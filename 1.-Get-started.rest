@@ -12,7 +12,7 @@ You may also need to apply the latest `patch <https://www.microsoft.com/en-us/do
 Extract Mtgdb.Gui.zip
 ---------------------
 
-Use `7zip <https://www.7-zip.org/>`_ or any other .zip file manager supporting advanced compression algorithms.
+Use `7-zip <https://www.7-zip.org/>`_ or any other .zip file manager supporting advanced compression algorithms.
 
 If you try extracting with default Windows .zip file manager, you will face this:
 
