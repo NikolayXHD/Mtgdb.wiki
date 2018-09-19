@@ -19,6 +19,9 @@ If you try extracting with default Windows .zip file manager, you will face this
 .. image::  https://www.slightlymagic.net/forum/download/file.php?id=37348&mode=view
    :target: https://www.slightlymagic.net/forum/download/file.php?id=37348&mode=view
 
+Screenshot above courtesy of user `parkoro <https://www.slightlymagic.net/forum/memberlist.php?mode=viewprofile&u=94591>`_
+who `reported <https://www.slightlymagic.net/forum/viewtopic.php?f=62&t=19299&start=330#p227272>`_ this issue.
+
 Running Mtgdb.Gui
 -----------------
 
