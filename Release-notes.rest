@@ -1,3 +1,7 @@
+3.7.1.9
+-------
+Use system colors to comply with custom Windows skins
+
 3.7.1.8
 -------
 Fixed missing image for card UNH Richard Garfield, Ph.D
