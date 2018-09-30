@@ -1,3 +1,7 @@
+3.7.2.0
+-------
+User interface color schemes
+
 3.7.1.9
 -------
 Use system colors to comply with custom Windows skins
