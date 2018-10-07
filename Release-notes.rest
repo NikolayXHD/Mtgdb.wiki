@@ -2,9 +2,9 @@
 -------
 New set GRN Guilds of Ravnica
 
-New keywords `Historic`, `Jump-start`, `Mentor`, `Manifest`, `Surveil`, `Undergrowth`
+New keywords ``Historic``, ``Jump-start``, ``Mentor``, ``Manifest``, ``Surveil``, ``Undergrowth``
 
-New format `Brawl`
+New format ``Brawl``
 
 Minor bug fixes
 
