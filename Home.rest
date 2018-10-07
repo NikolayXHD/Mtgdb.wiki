@@ -189,6 +189,11 @@ Feature list
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             Filter_example.jpg                    |
 +----------------------------------------------+---------------------------------------------------+
+| Customizable color scheme                    | .. image::  ../raw/master/out/help/s/             |
+|                                              |             color-schemes.jpg                     |
+|                                              |    :target: ../raw/master/out/help/l/             |
+|                                              |             color-schemes.jpg                     |
++----------------------------------------------+---------------------------------------------------+
 | Using images from Mtgdb.Gui in               | `details <9.-Using-custom-images#                 |
 | *Forge*. With High Quality images            | export-images-to-forge>`_                         |
 | anything gets prettier :)                    |                                                   |
