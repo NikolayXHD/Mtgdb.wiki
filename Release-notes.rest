@@ -1,3 +1,13 @@
+3.7.2.1
+-------
+New set GRN Guilds of Ravnica
+
+New keywords `Historic`, `Jump-start`, `Mentor`, `Manifest`, `Surveil`, `Undergrowth`
+
+New format `Brawl`
+
+Minor bug fixes
+
 3.7.2.0
 -------
 User interface color schemes
