@@ -25,6 +25,6 @@ To do this use ``Filter cards by deck`` menu in deck list tab. It supports two m
 
 Deck as an arbitrary collection of cards
 ----------------------------------------
-You can think of decks as *tags* being put on cards to enable filtering by those tags by using search text input in
+You can think of decks as *tags* being put on cards to enable filtering by those tags by using search bar in
 deck list panel. For instance, you can create a deck called ``Wishlist``, then another one called ``For sale``. 
 Another example of an artificial deck would be ``Perfect conditon`` or ``Damaged``.
