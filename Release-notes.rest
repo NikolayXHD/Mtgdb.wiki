@@ -3,7 +3,7 @@
 When drag-n-drop directory with deck files to Mtgdb.Gui, search deck files in nested
 directories too.
 
-Fix not working rename on current deck in Deck list
+Fix not working rename on current deck in Deck List
 
 3.7.2.1
 -------
