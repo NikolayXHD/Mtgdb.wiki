@@ -3,6 +3,8 @@
 When drag-n-drop directory with deck files to Mtgdb.Gui, search deck files in nested
 directories too.
 
+Fix not working rename on current deck in Deck list
+
 3.7.2.1
 -------
 New set GRN Guilds of Ravnica
