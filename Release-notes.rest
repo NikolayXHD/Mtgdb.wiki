@@ -5,7 +5,7 @@ directories too.
 
 Fix not working rename on current deck in Deck List
 
-Fix delete in Deck List
+Fix delete from Deck List
 
 3.7.2.1
 -------
