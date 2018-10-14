@@ -1,5 +1,5 @@
 3.7.2.3
---------------------------
+-------
 Import collection from Magic The Gathering Arena
 
 Enable search card by Number (in set) from Search bar
