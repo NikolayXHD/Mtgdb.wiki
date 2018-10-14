@@ -1,3 +1,7 @@
+3.7.2.3 (not yet released)
+--------------------------
+enable search card by Number (in set) from Search bar
+
 3.7.2.2
 -------
 When drag-n-drop directory with deck files to Mtgdb.Gui, search deck files in nested
