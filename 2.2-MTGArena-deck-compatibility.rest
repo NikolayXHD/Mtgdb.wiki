@@ -7,6 +7,12 @@
 Mtgdb.Gui support for MTGArena decks
 ====================================
 
+Import collection from MTGArena
+-------------------------------
+Use corresponding button in Open File menu in window title.
+
+TODO: add screenshot.
+
 Open deck from MTGArena
 -----------------------
 
