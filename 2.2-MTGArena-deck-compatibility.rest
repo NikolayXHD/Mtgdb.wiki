@@ -1,11 +1,8 @@
-`MTGArena <https://magic.wizards.com/en/mtgarena>`_ import / export
-===================================================================
+`MTGArena <https://magic.wizards.com/en/mtgarena>`_ import / export deck
+------------------------------------------------------------------------
 
 .. image::  ../raw/master/out/help/l/mtgarena.jpg
    :target: ../raw/master/out/help/l/mtgarena.jpg
-
-Mtgdb.Gui support for MTGArena decks
-====================================
 
 Import collection from MTGArena
 -------------------------------
