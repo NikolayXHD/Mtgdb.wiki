@@ -1,5 +1,5 @@
-`MTGArena <https://magic.wizards.com/en/mtgarena>`_ import / export support for decks
-=====================================================================================
+`MTGArena <https://magic.wizards.com/en/mtgarena>`_ import / export
+===================================================================
 
 .. image::  ../raw/master/out/help/l/mtgarena.jpg
    :target: ../raw/master/out/help/l/mtgarena.jpg
