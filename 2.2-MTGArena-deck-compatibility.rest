@@ -9,9 +9,9 @@ Mtgdb.Gui support for MTGArena decks
 
 Import collection from MTGArena
 -------------------------------
-Use corresponding button in Open File menu in window title, available since version 3.7.2.3
 
-TODO: add screenshot.
+.. image::  ../raw/master/out/help/l/mtgarena_import_collection.jpg
+   :target: ../raw/master/out/help/l/mtgarena_import_collection.jpg
 
 Open deck from MTGArena
 -----------------------
