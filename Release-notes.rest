@@ -1,3 +1,7 @@
+3.7.2.5
+-------
+Fix not working image download for ``MPS`` and ``MPS_AKH`` sets
+
 3.7.2.4
 -------
 More precise image matching for old sets ``ME4``, ``pARL``, ``S00`` and others
