@@ -1,3 +1,13 @@
+3.7.2.6
+-------
+
+Fixed some MTG Arena import / export issues
+- ``DOM`` set code is exported as ``DAR``
+- trailing letter in ``Number`` of Split / Double-faced card is truncated
+
+I was not able to do thorough testing, because a successfull import into MTGA requires having all 
+the cards in your collection so there might still be undiscovered import / export issues left.
+
 3.7.2.5
 -------
 Fix not working image download for ``MPS`` and ``MPS_AKH`` sets
