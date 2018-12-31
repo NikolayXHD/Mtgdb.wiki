@@ -3,7 +3,7 @@
 New mtgjson v4 data file
 
 - because future sets will only appear in v4 data
-- many sets were added some sets were splitm some were renamed
+- many sets were added some sets were split, some were renamed
 - due to massive changes most small and zoom images will have to be downloaded again
 - the IDs of card in new data changed, so the collections and decks you have will be 
   converted to use new IDs.
