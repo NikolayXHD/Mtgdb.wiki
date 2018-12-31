@@ -32,9 +32,9 @@ Scale user interface
 Reset filters
 
 - a button with Home icon in bottom right corner to reset all filters to default state
-- search bar and legality filters support resetting by moddle mouse click the same way as filter buttons
+- search bar and legality filters support resetting by middle mouse click the same way as filter buttons
 
-Fixed zoomed size for card images rotated +/- 90
+Fixed zoomed size for card images rotated +/- 90 degrees
 
 3.7.2.6
 -------
