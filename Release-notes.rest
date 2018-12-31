@@ -1,6 +1,43 @@
+3.8.0.0
+-------
+New mtgjson v4 data file
+
+- because future sets will only appear in v4 data
+- many sets were added some sets were splitm some were renamed
+- due to massive changes most small and zoom images will have to be downloaded again
+- the IDs of card in new data changed, so the collections and decks you have will be 
+  converted to use new IDs.
+
+Color schemes
+
+- color schemes menu to apply one of availabe color schemes without Open File Dialog
+- no need to restart Mtgdb.Gui after applying new color scheme
+- dark theme was refined
+
+Charts
+
+- possibility to save and load custom charts
+- charts menu to open one of saved charts without Open File Dialog
+
+Menus
+
+- no more menus appear or close on mouse hover, now it only happens by mouse click
+
+Scale user interface
+
+- configuration menu lets you make image size and fonts larger
+- added an option to use large (MQ) images instead to show non zoomed cards to void blurness
+  when UI scale >100% is selected
+
+Reset filters
+
+- a button with Home icon in bottom right corner to reset all filters to default state
+- search bar and legality filters support resetting by moddle mouse click the same way as filter buttons
+
+Fixed zoomed size for card images rotated +/- 90
+
 3.7.2.6
 -------
-
 Fixed some MTG Arena import / export issues
 
 - ``DOM`` set code is exported as ``DAR``
