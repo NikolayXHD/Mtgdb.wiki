@@ -26,8 +26,8 @@ Menus
 Scale user interface
 
 - configuration menu lets you make image size and fonts larger
-- added an option to use large (MQ) images instead to show non zoomed cards to void blurness
-  when UI scale >100% is selected
+- added an option to use large (MQ) images for non-zoomed cards to avoid blurness when UI scale > 100%
+  is selected
 
 Reset filters
 
