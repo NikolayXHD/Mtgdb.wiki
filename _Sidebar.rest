@@ -27,5 +27,5 @@ Import collection / decks from…
     | `Tables .xlsx .csv .odt … <2.1.2.1-Import-from-tables-.csv,-.xlsx>`_
     | `Deck files .dck .dec .txt … <2.1.1-Mass-import-from-files>`_
     | `Copy & Paste, drag & drop <2.1.2-Paste-menu-&-clipboard>`_
-    | `Phone camera <2.1.5-Import-collection-using-phone-camera>`_
     | `mtg.gamepedia.com decks <2.1.6-Import-mtg.gamepedia.com-decks>`_
+    | `Phone camera <2.1.5-Import-collection-using-phone-camera>`_
