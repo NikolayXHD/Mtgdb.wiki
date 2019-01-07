@@ -1,10 +1,10 @@
-3.8.0.1
--------
+4.0.0.1 (future)
+----------------
 Set images for GK1, UMA, PUMA sets
 
 Mtgdb.Gui updates from Google Drive instead of Mega.nz to achieve better speed
 
-3.8.0.0
+4.0.0.0
 -------
 New mtgjson v4 data file
 
