@@ -1,5 +1,10 @@
-4.0.0.1 (future)
-----------------
+4.0.0.2
+-------
+Used standard tooltips in filter buttons to avoid vertical tooltip text in vertical 
+button groups.
+
+4.0.0.1
+-------
 Set images for GK1, UMA, PUMA sets
 
 Mtgdb.Gui updates from Google Drive instead of Mega.nz to achieve better speed
