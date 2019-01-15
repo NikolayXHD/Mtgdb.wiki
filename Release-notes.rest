@@ -3,6 +3,8 @@
 Used standard tooltips in filter buttons to avoid vertical tooltip text in vertical 
 button groups.
 
+mtgjson.com data file from 2018-01-12
+
 4.0.0.1
 -------
 Set images for GK1, UMA, PUMA sets
