@@ -1,4 +1,4 @@
-4.0.0.2
+4.0.0.3
 -------
 Used standard tooltips in filter buttons to avoid vertical tooltip text in vertical 
 button groups.
