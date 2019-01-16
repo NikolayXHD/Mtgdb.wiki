@@ -14,28 +14,6 @@ Solution
 
 Edit the configuration file ``\etc\Mtgdb.Gui.xml``. You will find more details in XML comments within the file.
 
-Export images to Forge
-----------------------
-
-In console window (``Win`` + ``R`` cmd.exe ``Enter``) navigate to ``\bin\<Latest version>\`` subdirectory
-of Mtgdb.Gui
-
-and execute:
-
-::
-
-    Mtgdb.Util.exe -forge
-
-or
-
-::
-
-    Mtgdb.Util.exe -forge -set AKH
-
-to replace images in a specific set
-
-`Forge <http://www.slightlymagic.net/forum/viewforum.php?f=26>`_ is a very feature-rich application to play Magic The Gaghering.
-
 Using www.slightlymagic.net card image collections
 --------------------------------------------------
 
