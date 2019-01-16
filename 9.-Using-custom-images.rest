@@ -15,7 +15,7 @@ Solution
 Edit the configuration file ``\etc\Mtgdb.Gui.xml``. You will find more details in XML comments within the file.
 
 Using www.slightlymagic.net card image collections
---------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  Open ``etc\Mtgdb.Gui.xml``
 -  Find the section ``<ImageLocations>``
