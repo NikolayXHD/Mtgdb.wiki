@@ -9,6 +9,8 @@ mtgjson.com data file from 2019-01-12 with new sets
 - PRW2 RNA Ravnica Weekend
 - PRNA Ravnica Allegiance Promos
 
+Restored import collection from MTG Arena
+
 4.0.0.1
 -------
 Set images for GK1, UMA, PUMA sets
