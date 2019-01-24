@@ -1,6 +1,6 @@
 4.0.0.5
 -------
-Fix import / export decks in Magic the Gathering Online format
+Fix import / export in Magic the Gathering Online format
 
 4.0.0.3
 -------
