@@ -1,3 +1,7 @@
+4.0.0.5
+-------
+Fix import / export decks in Magic the Gathering Online format
+
 4.0.0.3
 -------
 Used standard tooltips in filter buttons to avoid vertical tooltip text in vertical 
