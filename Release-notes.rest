@@ -1,3 +1,7 @@
+4.0.0.6
+-------
+Fix aftermath images orientation
+
 4.0.0.5
 -------
 Fix import / export in Magic the Gathering Online format
