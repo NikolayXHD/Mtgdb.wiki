@@ -60,3 +60,12 @@ panel.
 Just like with filter buttons checking in the *top row* corresponds to AND, in the *bottom* to OR.
 
 If neither top or bottom is checked, the filter type is ignored when filtering cards.
+
+Filter by negative condition
+----------------------------
+
+Suppose you are adding cards to your deck. You enable filter by collection to hide cards you don't
+own. Now how do you also hide the cards already added to the deck?
+
+.. image::  ../raw/master/out/help/l/negative_filter_buttons.jpg
+   :target: ../raw/master/out/help/l/negative_filter_buttons.jpg
