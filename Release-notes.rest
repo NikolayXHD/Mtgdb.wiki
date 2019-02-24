@@ -1,7 +1,8 @@
 4.0.0.8
 -------
 
-Possibility to restore previous collection in 1 click after MTGArena collection was imported
+Possibility to restore previous collection after MTGArena collection was imported without having
+to create and load collection backup file.
 
 New deck zone Maybeboard to keep cards close to your deck without polluting sideboard
 
