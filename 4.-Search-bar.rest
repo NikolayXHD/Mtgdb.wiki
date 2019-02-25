@@ -1,16 +1,16 @@
 Basic examples
 --------------
 +-------------------------------+------------------------------------------------------------------+
-| ``llanowar elves``            | yields cards that have *either* **llanowar** *OR* **elves**  in  |
-|                               | *any field*                                                      |
+| ``llanowar elves``            | yields cards that have *both* ``llanowar`` *AND* ``elves`` in    |
+|                               | a field, same or different                                       |
 +-------------------------------+------------------------------------------------------------------+
-| ``"llanowar elves"``          | in contrast yelds cards that contain *both words in exactly      |
-|                               | same order* in *some field*                                      |
+| ``"llanowar elves"``          | yelds cards that contain *both* words in *specified order*       |
+|                               | in the *same* field                                              |
 +-------------------------------+------------------------------------------------------------------+
 | ``name:"llanowar elves"``     | restricts the search to *name* field only                        |
 +-------------------------------+------------------------------------------------------------------+
-| ``llanowar AND elves``        | requires both words to be present without restricting the order  |
-|                               | of words nor requiring them to appear in the same field          |
+| ``llanowar OR elves``         | yields cards that have *either* ``llanovar`` *or* ``elves`` or   |
+|                               | both in any field                                                |
 +-------------------------------+------------------------------------------------------------------+
 
 Intellisense
@@ -18,7 +18,7 @@ Intellisense
 
 +----------------------------------+---------------------------------------------------------------+
 | Hit ``Ctrl`` + ``Space`` within  | .. image::  ../raw/master/out/help/s/search_intellisense.jpg  |
-| search input to get a list of    |     :target: ../raw/master/out/help/l/search_intellisense.jpg |
+| search bar to get a list of      |     :target: ../raw/master/out/help/l/search_intellisense.jpg |
 | suggested values.                |                                                               |
 |                                  |                                                               |
 | The hint shows                   |                                                               |
@@ -31,15 +31,16 @@ Caveats
 -------
 
 +-------------------------------+------------------------------------------------------------------+
-| ``name: shivan dragon``       | *will not* search cards with name **shivan dragon** because the  |
-|                               | query is equivalent to ``name: shivan OR *:dragon`` where ``*``  |
-|                               | means **any field**.                                             |
+| ``name: shivan dragon``       | *will not* search cards with name ``shivan dragon`` because the  |
+|                               | query is equivalent to ``name: shivan AND *:dragon`` where ``*`` |
+|                               | means *any field*.                                               |
 |                               |                                                                  |
-|                               | Each unquoted word is a separate term joined to others by ``OR`` |
-|                               | unless you write ``AND`` between them.                           |
+|                               | Each unquoted word is a separate term joined to others by ``AND``|
+|                               | unless you write ``OR`` between them.                            |
 |                               |                                                                  |
-|                               | Correct queries would be ``name: "shivan dragon"`` or            |
-|                               | ``name:(shivan OR dragon)``                                      |
+|                               | Correct queries would be ``name: "shivan dragon"``,              |
+|                               | ``name:(shivan AND dragon)`` equivalent to a shorter             |
+|                               | ``name:(shivan dragon)``                                         |
 +-------------------------------+------------------------------------------------------------------+
 | ``angel``                     | *will not* match words like ``angelic``. Use wildcards ``*`` and |
 |                               | ``?`` to search by partial word, e.g. ``angel*``                 |
@@ -106,8 +107,8 @@ Query language used in search text is `Lucene
 +--------------------------+--------------------------------------+--------------------------------+
 | Search the entire phrase | ``"Llanowar elves"``                 | using quotes                   |
 +--------------------------+--------------------------------------+--------------------------------+
-| Default operator is OR   | ``Type:(Rogue Rat)``                 | matches any card of types      |
-|                          |                                      | Rogue OR Rat                   |
+| Default operator is AND  | ``Type:(Rogue Rat)``                 | matches a card of both types   |
+|                          |                                      | ``Rogue`` *and* ``Rat``        |
 +--------------------------+--------------------------------------+--------------------------------+
 | ``*`` means 0 or more    | ``Subtype:(*ngel OR dem*             | control whether you search by  |
 | characters               | OR human)``                          | word's prefix, suffix or you   |
