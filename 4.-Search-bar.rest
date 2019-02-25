@@ -1,7 +1,7 @@
 Basic examples
 --------------
 +-------------------------------+------------------------------------------------------------------+
-| ``llanowar elves``            | yields cards that have *both* ``llanowar`` *AND* ``elves`` in    |
+| ``llanowar elves``            | yields cards that have *both* ``llanowar`` *and* ``elves`` in    |
 |                               | a field, same or different                                       |
 +-------------------------------+------------------------------------------------------------------+
 | ``"llanowar elves"``          | yelds cards that contain *both* words in *specified order*       |
