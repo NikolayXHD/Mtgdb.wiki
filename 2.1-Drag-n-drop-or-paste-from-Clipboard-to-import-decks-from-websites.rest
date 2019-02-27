@@ -24,7 +24,7 @@ The screenshots below demostrate drag-n-drop approach.
 
 NOTE: Some MTG webistes let you download a deck in ``*.txt`` format. Then you can open it as MTGO .txt 
 deck. See for example `this webpage <https://magic.wizards.com/en/articles/archive/top-decks/what-we-
-learned-world-championship-2017-10-12>_`. If you try hard enough you will find a download button next to
+learned-world-championship-2017-10-12>`_. If you try hard enough you will find a download button next to
 ``twitter`` and ``facebook`` buttons in Deck title.
 
 +------------------------------------+-------------------------------------------------------------+
