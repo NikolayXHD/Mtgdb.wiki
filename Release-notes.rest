@@ -1,5 +1,9 @@
 4.0.1.2
 -------
+Fix filters broken in 4.0.1.2
+
+4.0.1.2
+-------
 Updated cards from mtgjson.com
 
 4.0.0.8
