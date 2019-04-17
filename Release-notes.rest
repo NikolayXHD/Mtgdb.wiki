@@ -1,3 +1,7 @@
+4.0.1.8
+-------
+Card images for WAR, PWAR, MH1 sets
+
 4.0.1.7
 -------
 Fix not showing sample hand buttons ``new hand``, ``mulligan``, ``draw``.
