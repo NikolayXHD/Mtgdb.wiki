@@ -7,7 +7,6 @@ New keyword `Amass`
 
 Updated images for ``war``, ``pwar``, ``ss2``, ``htr17`` sets
 
-
 fixed bugs
 ~~~~~~~~~~
 *Scroll inactive window feature* in *Win10* causing Mtgdb.Gui to scroll 2 search result pages per 1 
