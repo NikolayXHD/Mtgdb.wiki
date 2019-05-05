@@ -1,3 +1,24 @@
+4.0.2.0
+-------
+Use price from Mtgjson.com available since v4.4.0. There is no need to separately download
+prices anymore.
+
+New keyword `Amass`
+
+Updated images for ``war``, ``pwar``, ``ss2``, ``htr17`` sets
+
+
+fixed bugs
+~~~~~~~~~~
+*Scroll inactive window feature* in *Win10* causing Mtgdb.Gui to scroll 2 search result pages per 1 
+mouse wheel rotation
+
+The text added to search bar by *Search button* in search result was not separated by whitespace
+
+Broken sort functionality in Diagrams
+
+Incorrectly scaled Diagram window title
+
 4.0.1.8
 -------
 Card images for WAR, PWAR, MH1 sets
