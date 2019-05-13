@@ -1,3 +1,8 @@
+4.0.2.1
+-------
+Fix unusable distorted buttons when Classic Windows theme selected in  ``Control Panel\All Control 
+Panel Items\Personalization``
+
 4.0.2.0
 -------
 Use price from Mtgjson.com available since v4.4.0. There is no need to separately download
