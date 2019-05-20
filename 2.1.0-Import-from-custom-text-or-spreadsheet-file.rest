@@ -1,8 +1,11 @@
-Suppose you are keeping track of your physical cards collection in a text file or a spreadsheet.
+Suppose you keep track of your physical cards collection in a text file or a spreadsheet.
 
-How do you make Mtgdb.Gui not only read card names, but also set codes and card numbers?
+Suppose you track your collection so carefully that you have specified set code and / or
+card number for some of your cards.
 
-You will need a \*.txt file in MTG Arena format with lines following patterns below: ::
+How do you make Mtgdb.Gui keep this information?
+
+You will need a \*.txt file in MTG Arena format, where line follow the patterns below: ::
 
   2 Counsel of the Soratami (CHK)
   1 Boros Guildgate (GRN) 243
