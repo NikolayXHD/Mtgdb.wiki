@@ -14,8 +14,8 @@ You will need a \*.txt file in MTG Arena format, where line follow the patterns 
 - Notice that (SETCODE) is mandatory. If you don't want to specify it, use nonexisting code like ``(xxx)``
 - Card number following set code is optional
 
-How do I convert the data I have to MTGArena format described above
-===================================================================
+How do I convert the data I have to MTGArena format?
+====================================================
 Normally the task can be solved using a text editor supporting Find & Replace with regular expression patterns.
 
 If you don't have one, there is an excellent online tool `regex101.com <http://regex101.com>`_.
