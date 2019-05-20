@@ -41,3 +41,8 @@ after you hit ``Ctrl`` + ``C``. After that you will be able to succesfully paste
 How to import csv to Google Docs Spreadsheet
 --------------------------------------------
 Create new Spreadsheet, then from menu: File -> Import -> Upload tab -> Select your csv file.
+
+I want ``set code`` and / or card ``number`` to be preserved
+------------------------------------------------------------
+Convert your data to a .txt file in MTG Arena format as described 
+`here <2.1.0-Import-from-custom-text-or-spreadsheet file>`_.
