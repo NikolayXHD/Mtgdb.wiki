@@ -20,7 +20,7 @@ Analyze collection / deck
     | `Diagrams <7.-Diagrams>`_
     | `Custom diagrams <7.1-Custom-diagrams>`_
 Import collection / decks from…
-    | `Your custom file <2.1.0-Import-from-custom-text-or-spreadsheet file>`_
+    | `Your custom file <2.1.0-Import-from-custom-text-or-spreadsheet-file>`_
     | `Websites <2.1.4-Paste-from-websites>`_
     | `Magic The Gathering Online <2.2-Import-collection-&-decks-from-Magic-The-Gathering-Online>`_
     | `MTGArena <2.2-MTGArena-deck-compatibility>`_
