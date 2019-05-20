@@ -19,6 +19,6 @@ How do I convert the data I have to MTGArena format?
 Normally the task can be solved using a text editor supporting Find & Replace with regular expression patterns.
 
 If you don't have one, there is an excellent online tool `regex101.com <http://regex101.com>`_.
-Replace can be done using *SUBSTITUTION* box in the bottom of the page, it's collapsed by default.
+Replace can be done using **SUBSTITUTION** box in the bottom of the page, it's collapsed by default.
 
 If you can't handle Regular Expression yourself, then ask my help in `Support <https://py3j9.app.goo.gl/frm>`_.
