@@ -1,0 +1,21 @@
+Suppose you are keeping track of your physical cards collection in a text file or a spreadsheet.
+
+How do you make Mtgdb.Gui not only read card names, but also set codes and card numbers?
+
+You will need a \*.txt file in MTG Arena format with lines following patterns below: ::
+
+  2 Counsel of the Soratami (CHK)
+  1 Boros Guildgate (GRN) 243
+  1 Pledge of Unity (xxx)
+
+- Notice that (SETCODE) is mandatory. If you don't want to specify it, use nonexisting code like ``(xxx)``
+- Card number following set code is optional
+
+How do I convert the data I have to MTGArena format described above
+===================================================================
+Normally the task can be solved using a text editor supporting Find & Replace with regular expression patterns.
+
+If you don't have one, there is an excellent online tool `regex101.com <http://regex101.com>`_.
+Replace can be done using *SUBSTITUTION* box in the bottom of the page, it's collapsed by default.
+
+If you can't handle Regular Expression yourself, then ask my help in `Support <https://py3j9.app.goo.gl/frm>`_.
