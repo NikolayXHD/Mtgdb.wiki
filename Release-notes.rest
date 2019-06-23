@@ -1,3 +1,8 @@
+4.0.2.2
+-------
+add cards and images for MH1 Modern Horizons set
+add keywords ``Fateful hour``, ``Hellbent``, ``Monstrosity``, ``Morbid``, ``Proliferate``, ``Threshold``
+
 4.0.2.1
 -------
 Fix unusable distorted buttons when Classic Windows theme selected in  ``Control Panel\All Control 
