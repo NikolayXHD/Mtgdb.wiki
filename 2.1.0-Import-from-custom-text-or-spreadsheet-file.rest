@@ -5,7 +5,7 @@ card number for some of your cards.
 
 How do you make Mtgdb.Gui keep this information?
 
-You will need a \*.txt file in MTG Arena format, where line follow the patterns below: ::
+You will need a \*.txt file in MTG Arena format, where lines follow the patterns below: ::
 
   2 Counsel of the Soratami (CHK)
   1 Boros Guildgate (GRN) 243
