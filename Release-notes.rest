@@ -1,3 +1,7 @@
+4.0.2.3
+-------
+Add missing images for M20 - Core Set 2020
+
 4.0.2.2
 -------
 Add cards and images for MH1 Modern Horizons set
