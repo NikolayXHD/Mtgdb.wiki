@@ -1,15 +1,15 @@
 Overview
 ========
+**Mtgdb.Gui** is a Magic the Gathering *deck builder* application with collection tracking and pricing.
 
-**Mtgdb.Gui** is a Windows desktop application to help build Magic the Gathering decks. It's *free*
-and *open source*.
+It's *free*, *open source* and requires Windows operating system to run.
 
-Search features are easy to use and powerful. Search can be limited to user's own collection.
+Search features are easy to use and powerful. Search can be limited to user's own collection. 
 Lookup for `similar alternatives <4.-Search-bar#search-similar-cards>`_ to a given card is a matter
 of 1 click.
 
-Mtgdb.Gui supports several ways to input decks and collection. Some are very fast like 
-*drag-n-drop* or *copy / paste* from other applications or websites.
+Mtgdb.Gui supports several ways to input decks or collection, The fastest are *drag-n-drop* and
+*copy / paste* from another application or website.
 
 Decks can be saved in formats compatible with other MTG-related applications such as Magic 
 the Gathering Online, Magic the Gathering Arena, Forge or XMage.
