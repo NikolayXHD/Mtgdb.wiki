@@ -9,8 +9,8 @@ shows you cards with similar *text* and / or *generated mana*.
 Mtgdb.Gui supports several ways to input decks and collection. Some of them are blazingly fast like 
 *drag-n-drop* or *copy / paste* from other applications or websites.
 
-Decks can be saved in various formats compatible with other MTG-related applications such as Magic 
-the Gathering Online, Forge or XMage.
+Decks can be saved in formats compatible with other MTG-related applications such as Magic 
+the Gathering Online, Magic the Gathering Arena, Forge or XMage.
 
 Diagrams give you a high-level understanding of what is your current workset like. The simplest example
 of a diagram is `mana curve <7.-Diagrams#deck-mana-curve>`_.
