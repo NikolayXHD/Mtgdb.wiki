@@ -29,9 +29,9 @@ Feature list
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             Ixalan_crop.jpg                       |
 +----------------------------------------------+---------------------------------------------------+
-| Built-in update. Images,                     | .. image::  ../raw/master/out/help/s/             |
-| data and the program itself are              |             update_window.jpg                     |
-| updated from `Update` window                 |    :target: ../raw/master/out/help/l/             |
+| Built-in update of images, card properties   | .. image::  ../raw/master/out/help/s/             |
+| and the program itself                       |             update_window.jpg                     |
+|                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             update_window.jpg                     |
 +----------------------------------------------+---------------------------------------------------+
 | Import collection from *Magic                | `details <2.2-Import-collection-&-decks-          |
