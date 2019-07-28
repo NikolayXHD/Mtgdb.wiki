@@ -6,7 +6,7 @@ players build decks. Card search features are well-thought, powerful and intutiv
 limited to the cards from user's own collection. Search for `similar cards <4.-Search-bar#search-similar-cards>`_
 shows you cards with similar *text* and / or *generated mana*.
 
-Mtgdb.Gui supports several ways to input decks and collection. Some of them are blazingly fast like 
+Mtgdb.Gui supports several ways to input decks and collection. Some are very fast like 
 *drag-n-drop* or *copy / paste* from other applications or websites.
 
 Decks can be saved in formats compatible with other MTG-related applications such as Magic 
