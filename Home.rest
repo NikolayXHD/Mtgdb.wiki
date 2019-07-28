@@ -7,7 +7,7 @@ limited to the cards from user's own collection. Search for `similar cards <4.-S
 shows you cards with similar *text* and / or *generated mana*.
 
 Mtgdb.Gui supports several ways to input decks and collection. Some of them are blazingly fast like 
-*drag-n-drop* as well as *copy* and *paste* operations from other applications or websites.
+*drag-n-drop* or *copy / paste* from other applications or websites.
 
 Decks can be saved in various formats compatible with other MTG-related applications such as Magic 
 the Gathering Online, Forge or XMage.
