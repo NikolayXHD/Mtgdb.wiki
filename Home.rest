@@ -12,12 +12,9 @@ Mtgdb.Gui supports several ways to input decks and collection. Some of them are 
 Decks can be saved in formats compatible with other MTG-related applications such as Magic 
 the Gathering Online, Magic the Gathering Arena, Forge or XMage.
 
-Diagrams give you a high-level understanding of what is your current workset like. The simplest example
-of a diagram is `mana curve <7.-Diagrams#deck-mana-curve>`_.
-
-You can analyze your deck or collection from different angles by `building your own diagram 
-<7.1-Custom-diagrams>`_. It is conceptually the same as building *pivot table* or *pivot diagram* in 
-Excel.
+*Diagrams* like `mana curve <7.-Diagrams#deck-mana-curve>`_ provide high-level perspective on
+a given deck or collection. You can `build custom diagrams <7.1-Custom-diagrams>`_ conceptually the
+same way as *pivot table* or *pivot diagram* in Excel.
 
 Feature list
 ============
