@@ -23,7 +23,7 @@ Feature list
 | Feature                                      | Illustration                                      |
 +==============================================+===================================================+
 | Database contains all MTG sets               | .. image::  ../raw/master/out/help/s/             |
-| up to *War of the Spark*                     |             Ixalan_crop.jpg                       |
+| up to *Core Set 2020*                        |             Ixalan_crop.jpg                       |
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             Ixalan_crop.jpg                       |
 +----------------------------------------------+---------------------------------------------------+
