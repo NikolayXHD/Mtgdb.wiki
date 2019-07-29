@@ -9,7 +9,7 @@ Search features are easy to use and powerful. Search can be limited to user's ow
 Lookup for `similar alternatives <4.-Search-bar#search-similar-cards>`_ to a given card is a matter
 of 1 click.
 
-Mtgdb.Gui supports several ways to input decks or collection, The fastest are *drag-n-drop* and
+Mtgdb.Gui supports several ways to input decks or collection, the fastest are *drag-n-drop* and
 *copy / paste* from another application or website.
 
 Decks can be saved in formats compatible with other MTG-related applications such as Magic 
