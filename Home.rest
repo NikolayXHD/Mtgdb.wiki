@@ -1,6 +1,7 @@
 Overview
 ========
-**Mtgdb.Gui** is a Magic the Gathering *deck builder* application with collection tracking and pricing.
+**Mtgdb.Gui** is a Magic the Gathering *deck builder* application with collection tracking and card
+prices.
 
 It's *free*, *open source* and requires Windows operating system to run.
 
