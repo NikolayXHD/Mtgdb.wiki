@@ -1,3 +1,8 @@
+4.0.3.2
+-------
+new set C19 - Commander 2019
+preview ELD - Throne of Eldraine
+
 4.0.3.1
 -------
 - Insert the card dragged into deck at the position of mouse cursor instead of adding it to the end of deck
