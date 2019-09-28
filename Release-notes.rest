@@ -1,3 +1,10 @@
+4.0.3.4
+-------
+Complete collection of images images for new sets
+
+- ELD - Throne of Eldraine
+- CELD - ELD Collector Boosters
+
 4.0.3.2
 -------
 new set C19 - Commander 2019
