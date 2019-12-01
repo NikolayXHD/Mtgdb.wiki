@@ -26,7 +26,7 @@ Feature list
 | Feature                                      | Illustration                                      |
 +==============================================+===================================================+
 | Database contains all MTG sets               | .. image::  ../raw/master/out/help/s/             |
-| up to *Core Set 2020* and *Commander 2019*   |             Ixalan_crop.jpg                       |
+| up to *Throne of Eldraine*                   |             Ixalan_crop.jpg                       |
 |                                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             Ixalan_crop.jpg                       |
 +----------------------------------------------+---------------------------------------------------+
