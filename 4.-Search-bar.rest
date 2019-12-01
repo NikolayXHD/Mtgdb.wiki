@@ -27,6 +27,14 @@ Intellisense
 | specified                        |                                                               |
 +----------------------------------+---------------------------------------------------------------+
 
+Auto apply changes
+------------------
+
+Search bar applies changes 1 second after you stop typing. This can be turned on / off:
+
+.. image::  ../raw/master/out/help/l/search_apply_config.jpg
+    :target: ../raw/master/out/help/l/search_apply_config.jpg
+
 Caveats
 -------
 
