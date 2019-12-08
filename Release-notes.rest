@@ -2,7 +2,7 @@
 -------
 Show card number
 
-Card has only 1 ``Price`` field, fields ``PricingLow``, ``PricingHigh`` were removed
+Card has only 1 ``Price`` field instead of ``PricingMid``, ``PricingLow``, ``PricingHigh``
 
 4.0.4
 -----
