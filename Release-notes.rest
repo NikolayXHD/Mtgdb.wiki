@@ -1,3 +1,9 @@
+4.0.4.1
+-------
+Show card number
+
+Card has only 1 price field, fields PricingLow, PricingHigh were removed
+
 4.0.4
 -----
 Show card legality in Pioneer format
