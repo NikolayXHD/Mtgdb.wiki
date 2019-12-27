@@ -1,3 +1,7 @@
+4.0.4.2
+-------
+Fixed bug with search bar selection
+
 4.0.4.1
 -------
 Show card number
