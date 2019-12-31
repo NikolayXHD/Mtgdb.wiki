@@ -1,3 +1,14 @@
+4.0.5.0
+-------
+Added "non-card" cards such as tokens, emblems, morph card, manifest card and so on.
+
+Can be printed with deck proxies.
+
+Can be searched by query:
+```
+type: (token OR emblem OR card) OR name: (morph OR manifest)
+```
+
 4.0.4.2
 -------
 Fixed bug with search bar selection
