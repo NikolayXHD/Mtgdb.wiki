@@ -1,3 +1,10 @@
+4.0.5.4
+-------
+fix searching by complex phrase query such as
+```
+text: "under (your OR its owner's) control"
+```
+
 4.0.5.1
 -------
 Do not treat +/- as word separators, to enable Search bar queries:
