@@ -1,6 +1,6 @@
 4.0.5.4
 -------
-fix searching by complex phrase query with boolean clauses of different length. Consider query:
+Fix searching by complex phrase query with boolean clauses of different length. Consider query:
 ```
 text: "under (your OR its owner's) control"
 ```
