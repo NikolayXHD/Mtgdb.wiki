@@ -2,8 +2,8 @@
 -------
 New sets 
 
-- THB - Theros Beyond Death,
-- PTHB,
+- THB - Theros Beyond Death
+- PTHB
 - UND - Unsanctioned
 
 4.0.6.7
