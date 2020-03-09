@@ -1,3 +1,11 @@
+4.0.7.0
+-------
+New sets 
+
+- THB - Theros Beyond Death,
+- PTHB,
+- UND - Unsanctioned
+
 4.0.6.7
 -------
 Tokens have been assigned special layout values: token, emblem, manifest, card
