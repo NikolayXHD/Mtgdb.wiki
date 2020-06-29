@@ -1,5 +1,5 @@
-Suppose you have your collection (or maybe a deck) in a file of some tabular format like ``.csv``,
-``.xlsx``, ``.odt`` or any oter like these.
+Suppose you have your collection (or maybe a deck) in a file of some tabular format like e.g. ``.csv``,
+``.xlsx``, ``.odt``.
 
 The simplest and the most robust way to make Mtgdb.Gui use it is by using `Clipboard Copy & Paste 
 operations <2.1.2-Paste-menu-&-clipboard>`_.
