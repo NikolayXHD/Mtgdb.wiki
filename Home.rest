@@ -13,7 +13,7 @@ Mtgdb.Gui offers several ways to input decks or collection, the fastest are drag
 copy / paste from another application or website.
 
 Decks can be saved in formats compatible with other MTG-related applications such as Magic 
-the Gathering Online, Magic the Gathering Arena, Forge or XMage.
+the Gathering Online, Magic the Gathering Arena, Forge, XMage or Magarena.
 
 Diagrams like `mana curve <7.-Diagrams#deck-mana-curve>`_ provide high-level perspective on
 a given deck or collection. You can `build custom diagrams <7.1-Custom-diagrams>`_ conceptually the
