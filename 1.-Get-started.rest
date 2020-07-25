@@ -1,18 +1,46 @@
-Prerequisites
--------------
-
-- **Windows** operating system, at least **Windows 7 SP1** 
-- **.NET Framework**, at least **v4.6.1**.
-
-**Windows XP** is not supported.
-
-Running Mtgdb.Gui
+Microsoft Windows
 -----------------
+
+**.NET Framework v4.6.1** or above is required to run Mtgdb.Gui. It normally comes preinstalled with Windows.
+Old versions of Windows, namely Windows XP and down to the past do not support .NET 4.6.1. For reference see 
+`.NET Framework system requirements 
+<https://docs.microsoft.com/en-us/dotnet/framework/get-started/system-requirements
+#supported-client-operating-systems>`_
 
 Run Mtgdb.Gui shortcut in the root of extracted .zip
 
 .. image::  ../raw/master/out/help/s/shortcut.jpg
    :target: ../raw/master/out/help/l/shortcut.jpg
+
+GNU/Linux desktops
+------------------
+
+**Mono runtime 6.10.0** or above is required to run Mtgdb.Gui. Older versions may work, but I haven't 
+tested it.
+
+Tested environment: 
+
+- Kubuntu 20.04
+- Mono 6.10.0.104
+
+.. code:: bash
+
+   # install mono runtime
+   sudo apt install mono-complete
+  
+   # unzip downloaded .zip to home directory or elsewhere  
+   unzip ~/Downloads/Mtgdb.Gui.zip -d ~/mtgdb.gui
+   cd ~/mtgdb.gui
+
+   # allow execution of script
+   chmod ug+x start.sh
+
+   # run application
+   ./start.sh
+
+
+In case of any trouble with Mono runtime, see instructions at `Mono download page 
+<https://www.mono-project.com/download/stable/#download-lin>`_
 
 Downloading Images
 ------------------
