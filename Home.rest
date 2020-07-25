@@ -5,11 +5,11 @@ prices.
 
 It is free and open source. Supported operating systems are Windows and GNU/Linux desktops.
 
-Search features are easy to use and powerful. Search can be limited to user's own collection. 
-Lookup for `similar alternatives <4.-Search-bar#search-similar-cards>`_ to a given card is a matter
-of 1 click.
+Search related features are easy to use and powerful. Search can be limited in scope to the collection
+owned by user. Search for `similar cards <4.-Search-bar#search-similar-cards>`_ lets user lookup the 
+cards resembling in text or generated mana in 1 click.
 
-Mtgdb.Gui supports several ways to input decks or collection, the fastest are *drag-n-drop* and
+Mtgdb.Gui offers several ways to input decks or collection, the fastest are *drag-n-drop* and
 *copy / paste* from another application or website.
 
 Decks can be saved in formats compatible with other MTG-related applications such as Magic 
