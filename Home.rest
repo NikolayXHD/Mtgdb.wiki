@@ -9,15 +9,15 @@ Search related features are easy to use and powerful. Search can be limited in s
 owned by user. Search for `similar cards <4.-Search-bar#search-similar-cards>`_ lets user lookup the 
 cards resembling in text or generated mana in 1 click.
 
-Mtgdb.Gui offers several ways to input decks or collection, the fastest are *drag-n-drop* and
-*copy / paste* from another application or website.
+Mtgdb.Gui offers several ways to input decks or collection, the fastest are drag-n-drop and
+copy / paste from another application or website.
 
 Decks can be saved in formats compatible with other MTG-related applications such as Magic 
 the Gathering Online, Magic the Gathering Arena, Forge or XMage.
 
-*Diagrams* like `mana curve <7.-Diagrams#deck-mana-curve>`_ provide high-level perspective on
+Diagrams like `mana curve <7.-Diagrams#deck-mana-curve>`_ provide high-level perspective on
 a given deck or collection. You can `build custom diagrams <7.1-Custom-diagrams>`_ conceptually the
-same way as *pivot table* or *pivot diagram* in Excel.
+same way as pivot table or pivot diagram in Excel.
 
 Feature list
 ============
