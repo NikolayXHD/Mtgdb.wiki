@@ -5,7 +5,7 @@ Microsoft Windows
 Old versions of Windows, namely Windows XP and down to the past do not support .NET 4.6.1. For reference see 
 `.NET Framework system requirements 
 <https://docs.microsoft.com/en-us/dotnet/framework/get-started/system-requirements
-#supported-client-operating-systems>`_
+#supported-client-operating-systems>`_.
 
 Run Mtgdb.Gui shortcut in the root of extracted .zip
 
@@ -40,7 +40,7 @@ Tested environment:
 
 
 In case of any trouble with Mono runtime, see instructions at `Mono download page 
-<https://www.mono-project.com/download/stable/#download-lin>`_
+<https://www.mono-project.com/download/stable/#download-lin>`_.
 
 Downloading Images
 ------------------
