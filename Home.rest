@@ -24,7 +24,6 @@ Links
 
 | `Download <https://py3j9.app.goo.gl/dl>`_
 | `Support & feedback <https://py3j9.app.goo.gl/frm>`_
-| `Wiki <https://py3j9.app.goo.gl/wiki>`_
 
 Feature list
 ============
