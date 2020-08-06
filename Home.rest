@@ -19,6 +19,13 @@ Diagrams like `mana curve <7.-Diagrams#deck-mana-curve>`_ provide high-level per
 a given deck or collection. You can `build custom diagrams <7.1-Custom-diagrams>`_ conceptually the
 same way as pivot table or pivot diagram in Excel.
 
+Links
+-----
+
+| `Download <https://py3j9.app.goo.gl/dl>`_
+| `Support & feedback <https://py3j9.app.goo.gl/frm>`_
+| `Wiki <https://py3j9.app.goo.gl/wiki>`_
+
 Feature list
 ============
 
