@@ -1,4 +1,4 @@
-| `Download link <https://py3j9.app.goo.gl/dl>`_ |Download link|_
+| `Download link <https://py3j9.app.goo.gl/dl>`_
 | `Support & feedback <https://py3j9.app.goo.gl/frm>`_
 | `Release notes <Release-notes>`_
 Introduction
@@ -31,7 +31,3 @@ Import collection / decks from…
     | `Copy & Paste, drag & drop <2.1.2-Paste-menu-&-clipboard>`_
     | `Phone camera <2.1.5-Import-collection-using-phone-camera>`_
     | `A tip to make manual input faster <2.1.7-Input-collection-manually>`_
-
-.. |Download link| image:: https://user-images.githubusercontent.com/12046452/89583070-5b559d00-d842-11ea-86bf-6b7c878c9fa5.png
-                   :align: bottom
-
