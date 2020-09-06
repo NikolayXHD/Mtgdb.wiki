@@ -32,8 +32,8 @@ Feature list
 | Feature                                      | Illustration                                      |
 +==============================================+===================================================+
 | Database contains all MTG sets               | .. image::  ../raw/master/out/help/s/             |
-| up to *Ikoria: Lair of Behemoths* and        |             Ixalan_crop.jpg                       |
-| *Commander 2020*                             |    :target: ../raw/master/out/help/l/             |
+| up to *Amonkhet Remastered* and              |             Ixalan_crop.jpg                       |
+| *Core Set 2021*                              |    :target: ../raw/master/out/help/l/             |
 |                                              |             Ixalan_crop.jpg                       |
 +----------------------------------------------+---------------------------------------------------+
 | Built-in update of images, card properties   | .. image::  ../raw/master/out/help/s/             |
