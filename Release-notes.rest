@@ -1,3 +1,7 @@
+4.1.0.4
+-------
+fix non-transparent image corners in Linux
+
 4.1.0.3
 -------
 Support Mtgjson v5 schemas
