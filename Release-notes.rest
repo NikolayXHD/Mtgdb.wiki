@@ -1,3 +1,8 @@
+4.1.0.7
+-------
+Fix inorrect numbers in deck list, reported by Heris
+https://www.slightlymagic.net/forum/viewtopic.php?f=62&t=19299&start=525#p246251
+
 4.1.0.6
 -------
 Mtgdb.Gui currently cannot open the latest Mtgjson.com file.
