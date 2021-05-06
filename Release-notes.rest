@@ -7,6 +7,8 @@ Contributed by @AaronLS, thank you Aaron!
 This opens possibility to use phone camera to input collection. First to TCGPlayer 
 app, then export csv, then consume it in Mtgdb.Gui.
 
+https://github.com/NikolayXHD/Mtgdb/wiki/2.1.5-Import-collection-using-phone-camera
+
 Images for new sets
 
 4.1.0.8
