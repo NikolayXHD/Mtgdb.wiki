@@ -10,4 +10,4 @@ What if you want to use your phone camera to input collection into Mtgdb.Gui?
    | `details <2.1.2.1-Import-from-tables-.csv,-.xlsx>`_
 
 Update: before 4.1.0.9 Mtgdb.Gui is actually able to import .csv from TCGPlayer mobile app.
-Contributed by @AaronLS.
+Contributed by [@AaronLS](https://github.com/AaronLS).
