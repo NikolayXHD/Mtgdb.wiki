@@ -1,3 +1,14 @@
+4.1.0.9
+-------
+
+Compatibility with collection .csv format from TCGPlayer mobile app.
+
+Contributed by @AaronLS, thank you Aaron!
+This opens possibility to use phone camera to input collection. First to TCGPlayer 
+app, then export csv, then consume it in Mtgdb.Gui.
+
+Images for new sets
+
 4.1.0.8
 -------
 Fix loading most recent mtgjson.com data file, reported by aidscoi168.
