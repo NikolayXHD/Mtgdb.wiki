@@ -1,3 +1,7 @@
+4.1.1.0
+-------
+Fix downloading images not working in Windows since 4.1.0.9
+
 4.1.0.9
 -------
 Support .csv collection format from TCGPlayer mobile app.
