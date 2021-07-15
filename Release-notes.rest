@@ -1,3 +1,8 @@
+4.1.1.2
+-------
+Fix application crashing due to duplicate IDs in mtgjson.com data
+Thanks to robertmarkbram for reporting the issue.
+
 4.1.1.0
 -------
 Fix downloading images not working in Windows since 4.1.0.9
