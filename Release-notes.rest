@@ -1,3 +1,7 @@
+4.1.1.4
+-------
+Update data and prices from Mtgjson.com, 2023-04-20
+
 4.1.1.2
 -------
 Fix application crashing due to duplicate IDs in mtgjson.com data
