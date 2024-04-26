@@ -16,14 +16,14 @@ Select deck text using your mouse, then
 | `www.mtggoldfish.com <https://www.mtggoldfish.com/>`_                                                                             | .. image:: ../raw/master/out/help/s/drag_mtggoldfish.jpg     |
 |                                                                                                                                   |    :target: ../raw/master/out/help/l/drag_mtggoldfish.jpg    |
 +-----------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------+
-|                                                                                                                                   |  .. image:: ../raw/master/out/help/l/deck_mtggoldfish.jpg    |
-|                                                                                                                                   |     :target: ../raw/master/out/help/l/deck_mtggoldfish.jpg   |
+|                                                                                                                                   | .. image:: ../raw/master/out/help/l/deck_mtggoldfish.jpg     |
+|                                                                                                                                   |    :target: ../raw/master/out/help/l/deck_mtggoldfish.jpg    |
 +-----------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------+
 | `sales.starcitygames.com <http://sales.starcitygames.com/deckdatabase/>`_                                                         | .. image:: ../raw/master/out/help/s/drag_starcitygames.jpg   |
 |                                                                                                                                   |    :target: ../raw/master/out/help/l/drag_starcitygames.jpg  |
 +-----------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------+
-|                                                                                                                                   |  .. image:: ../raw/master/out/help/l/deck_starcitygames.jpg  |
-|                                                                                                                                   |     :target: ../raw/master/out/help/l/deck_starcitygames.jpg |
+|                                                                                                                                   | .. image:: ../raw/master/out/help/l/deck_starcitygames.jpg   |
+|                                                                                                                                   |    :target: ../raw/master/out/help/l/deck_starcitygames.jpg  |
 +-----------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------+
 | `magic.wizards.com <https://magic.wizards.com/en/articles/archive/top-decks/what-we-learned-world-championship-2017-10-12>`_      | .. image:: ../raw/master/out/help/l/drag_magicwizards.jpg    |
 |                                                                                                                                   |    :target: ../raw/master/out/help/l/drag_magicwizards.jpg   |
