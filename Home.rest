@@ -123,16 +123,11 @@ Feature list
 +----------------------------------------------+--------------------------------------------------------------+
 | Filter by cards in your *collection*         | .. image:: ../raw/master/out/help/l/filter_manager.jpg       |
 |                                              |    :target: ../raw/master/out/help/l/filter_manager.jpg      |
-|                                              |                                                              |
-|                                              |                                                              |
-+----------------------------------------------+--------------------------------------------------------------+
 | Filter by cards in your *deck*               |                                                              |
 |                                              |                                                              |
+| Choose between AND / OR operators            |                                                              |
+| to combine filters                           |                                                              |
 |                                              |                                                              |
-|                                              |                                                              |
-+----------------------------------------------+--------------------------------------------------------------+
-| Choose between AND / OR                      |                                                              |
-| operators to combine filters                 |                                                              |
 +----------------------------------------------+--------------------------------------------------------------+
 | Show or hide card *duplicates* in search     | .. image:: ../raw/master/out/help/s/show_duplicate.jpg       |
 | result.                                      |    :target: ../raw/master/out/help/l/show_duplicate.jpg      |
@@ -204,7 +199,6 @@ Feature list
 |                                              | undo as the card disappears from search                      |
 |                                              | result.                                                      |
 +----------------------------------------------+--------------------------------------------------------------+
-
 
 SEO phrases
 -----------
