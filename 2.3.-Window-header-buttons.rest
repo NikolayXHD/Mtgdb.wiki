@@ -16,8 +16,8 @@ Buttons in the window header right side
 Clipboard operations
 ~~~~~~~~~~~~~~~~~~~~
 
-Opens a menu to copy / paste deck or collection cards, see `detalis <2.1.2-Paste-menu-&-clipboard
-#paste-menu-in-window-header>`_.
+Opens a menu to copy / paste deck or collection cards, see
+`detalis <2.1.2-Paste-menu-&-clipboard#paste-menu-in-window-header>`_.
 
 Load or save deck or collection
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
