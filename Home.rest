@@ -80,7 +80,7 @@ Feature list
 |                                                                                     |                                                                                                                      |
 | `details <4.-Search-bar>`_                                                          |                                                                                                                      |
 +-------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
-| Search bar in *deck list* lets you find *decks* by their properties e.g.            |  .. image:: ../raw/master/out/help/s/filter_by_deck.jpg                                                              |
+| Search bar in *deck list* lets you find *decks* by their properties e.g.            | .. image:: ../raw/master/out/help/s/filter_by_deck.jpg                                                               |
 | ``LandCount``                                                                       |    :target: ../raw/master/out/help/l/filter_by_deck.jpg                                                              |
 |                                                                                     |                                                                                                                      |
 | You can also fliter to *cards* from to the decks you've found.                      |                                                                                                                      |
