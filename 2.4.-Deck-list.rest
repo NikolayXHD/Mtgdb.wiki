@@ -6,8 +6,9 @@ It is basically the list of decks saved within application.
 Current deck
 ------------
 The first deck in the list is the current opened deck.
-It changes whenever you add or remove cards from deck as shown `here <2.-Deck-and-Collection-Editor
-#deck-editing>`_. To save the current deck use ``save`` button below current deck's name field. This 
+It changes whenever you add or remove cards from deck as shown
+`here <2.-Deck-and-Collection-Editor#deck-editing>`_.
+To save the current deck use ``save`` button below current deck's name field. This 
 will add a saved deck to the list.
 
 Filter decks
