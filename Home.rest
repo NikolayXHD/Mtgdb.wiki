@@ -42,7 +42,7 @@ Feature list
 |                                              |                                                              |
 |                                              |                                                              |
 +----------------------------------------------+--------------------------------------------------------------+
-| Import collection from *Magic                | `details <2.2-Import-collection-&-decks-                     |
+| Import collection from *Magic                |`details <2.2-Import-collection-&-decks-                      |
 | The Gathering Online*. You can               |from-Magic-The-Gathering-Online>`_                            |
 | also load and save *decks* in                |                                                              |
 | MTGO-compatible format.                      |                                                              |
