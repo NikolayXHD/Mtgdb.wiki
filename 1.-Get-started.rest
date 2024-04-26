@@ -3,8 +3,7 @@ Microsoft Windows
 
 **.NET Framework v4.6.1** or above is required to run Mtgdb.Gui. It normally comes preinstalled with Windows.
 Old versions of Windows, namely Windows XP and down to the past do not support .NET 4.6.1. For reference see 
-`.NET Framework system requirements 
-<https://docs.microsoft.com/en-us/dotnet/framework/get-started/system-requirements#supported-client-operating-systems>`_.
+`.NET Framework system requirements <https://docs.microsoft.com/en-us/dotnet/framework/get-started/system-requirements#supported-client-operating-systems>`_.
 
 Run Mtgdb.Gui shortcut in the root of extracted .zip
 
