@@ -203,7 +203,7 @@ Search input keyboard shortcuts
 | apply modified query                 | ``ENTER`` or wait 1 second                                |
 +--------------------------------------+-----------------------------------------------------------+
 | Intellisense on field name           | ``Ctrl``\ +\ ``SPACE`` when caret is to the left of ``:`` |
-|                                      +-----------------------------------------------------------+
++--------------------------------------+-----------------------------------------------------------+
 |                                      | ``Ctrl``\ +\ ``SPACE`` when search text is empty          |
 +--------------------------------------+-----------------------------------------------------------+
 | Intellisense on value                | Type something, press ``Ctrl+SPACE``                      |
