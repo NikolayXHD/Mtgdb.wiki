@@ -140,7 +140,7 @@ Query language used in search text is `Lucene
 | Proximity search         | ``"Mana color"~2``                   | searches for text where words  |
 |                          |                                      | mana and color have 2 or less  |
 |                          |                                      | words between them             |
-|                          +--------------------------------------+--------------------------------+
++--------------------------+--------------------------------------+--------------------------------+
 |                          | ``"dealt damage"~2.5``               | Use fractional modifier to     |
 |                          |                                      | allow reverse words order in   |
 |                          |                                      | matched text.                  |
@@ -148,10 +148,10 @@ Query language used in search text is `Lucene
 | Range search             | ``powerNum:[1 TO 4]``                | correctly filters number       |
 |                          |                                      | fields. No power 11 cards will |
 |                          |                                      | appear between 1 and 4         |
-|                          +--------------------------------------+--------------------------------+
++--------------------------+--------------------------------------+--------------------------------+
 |                          | ``PricingMid:{100 TO *}``            | searches cards with price      |
 |                          |                                      | strictly > than 100$           |
-|                          +--------------------------------------+--------------------------------+
++--------------------------+--------------------------------------+--------------------------------+
 |                          | ``Cmc:{0 TO 2]``                     | curly brace ``{`` makes non-   |
 |                          |                                      | inclusive boundary. square     |
 |                          |                                      | ``]`` brace makes it inclusive:|
