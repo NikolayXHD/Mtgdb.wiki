@@ -26,8 +26,9 @@ Done, your collection should be loaded into Mtgdb.Gui by now.
 
 Inspect imported cards in Mtgdb.Gui
 -----------------------------------
-Enable *filter by collection* by using `Filter manager <3.-Filter-buttons#combining-buttons-
-with-other-filters>`_. You may also want to clear all other filters that may be hiding your cards by 
+Enable *filter by collection* by using 
+`Filter manager <3.-Filter-buttons#combining-buttons-with-other-filters>`_.
+You may also want to clear all other filters that may be hiding your cards by 
 unchecking all *filter manager* buttons except the *filter by collection*, like in screenshot below.
 
 .. image:: ../raw/master/out/help/l/filter_manager.jpg
