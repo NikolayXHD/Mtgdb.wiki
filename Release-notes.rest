@@ -1,3 +1,12 @@
+4.1.1.6
+-------
+Fix broken search
+
+4.1.1.5
+-------
+Save to XMage format now use the correct card number, contributed by @cberetta
+https://github.com/NikolayXHD/Mtgdb/pull/85
+
 4.1.1.4
 -------
 Update data and prices from Mtgjson.com, 2023-04-20
